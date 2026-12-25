@@ -25,10 +25,9 @@ The megapascal is commonly used in various applications, including:
 
 ### Usage Guide
 To effectively use the Megapascal conversion tool on our website, follow these simple steps:
-1. **Input Value**: Enter the pressure value you wish to convert in the designated input field.
-2. **Select Units**: Choose the appropriate unit from the dropdown menu (e.g., pascal, bar).
-3. **Convert**: Click the "Convert" button to see the equivalent value in megapascals (MPa).
-4. **Review Results**: The converted value will be displayed instantly, allowing you to use it for your calculations or projects.
+1. **Enter the Value**: Type the number you wish to convert in MPa.
+2. **Select the Unit**: Choose the unit you want to convert to, such as GPa. For a force such as kN, you also need the area.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - **Double-Check Input Values**: Ensure that the values you input are accurate to avoid errors in conversion.

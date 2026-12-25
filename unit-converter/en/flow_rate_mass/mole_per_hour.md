@@ -7,7 +7,7 @@ The mole per hour (mol/h) is a unit of measurement that quantifies the flow rate
 The mole is a fundamental unit in the International System of Units (SI), representing a specific quantity of particles, typically atoms or molecules. The standardization of the mole allows for consistent and accurate measurements across various scientific disciplines.
 
 ### History and Evolution
-The concept of the mole was introduced in the early 20th century as chemists sought a way to relate atomic and molecular masses to macroscopic quantities. Over time, the mole became an essential part of stoichiometry, enabling scientists to calculate reactants and products in chemical reactions efficiently.
+The term "mole" was introduced by Wilhelm Ostwald in the 1890s as chemists sought a way to relate atomic and molecular masses to macroscopic quantities. Over time, the mole became an essential part of stoichiometry, enabling scientists to calculate reactants and products in chemical reactions efficiently.
 
 ### Example Calculation
 To illustrate the use of the mole per hour, consider a chemical reaction where 2 moles of reactant A produce 1 mole of product B. If the flow rate of reactant A is 4 mol/h, the production rate of product B can be calculated as follows:
@@ -23,10 +23,10 @@ Mole per hour is widely used in various applications, including:
 
 ### Usage Guide
 To utilize the mole per hour conversion tool effectively, follow these steps:
-1. Visit the [Mole Per Hour Converter](https://www.inayam.co/unit-converter/flow_rate_mass).
-2. Input the desired flow rate in moles per hour.
-3. Select the appropriate conversion option if needed (e.g., converting to other flow rate units).
-4. Click "Convert" to see the results instantly.
+1. **Open the Tool**: Visit [Mole Per Hour Converter](https://www.inayam.co/unit-converter/flow_rate_mass).
+2. **Enter the Value**: Type the number you wish to convert in mol/h.
+3. **Select the Unit**: Choose the unit you want to convert to, such as mol/s. For mass units such as kg/h, you also need the molar mass of the substance.
+4. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - Ensure that you are familiar with the context of your measurements, as different fields may have specific requirements for flow rates.
@@ -40,7 +40,7 @@ To utilize the mole per hour conversion tool effectively, follow these steps:
 Mole per hour is a unit of measurement that indicates the flow rate of a substance in terms of moles per hour, commonly used in chemistry and engineering.
 
 **2. How do I convert mole per hour to other flow rate units?**
-You can use the mole per hour conversion tool available on our website, which allows for easy conversions to various flow rate units.
+Divide by 3,600 to get moles per second. For mass units you need the molar mass: g/h = mol/h × molar mass (g/mol). For example, 10 mol/h of water (18.015 g/mol) is 180.15 g/h.
 
 **3. Why is the mole an important unit in chemistry?**
 The mole provides a bridge between the atomic scale and macroscopic quantities, allowing chemists to calculate reactants and products in chemical reactions accurately.

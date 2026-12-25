@@ -10,19 +10,18 @@ The micromole is a standard unit in the International System of Units (SI), defi
 The concept of measuring concentrations in micromoles has evolved alongside advancements in analytical chemistry. As scientists sought more precise methods to quantify substances in solutions, the use of micromoles became increasingly prevalent. This evolution has led to the widespread adoption of µmol/L in laboratories and research institutions around the world, enhancing the accuracy of experimental results.
 
 ### Example Calculation
-To illustrate how to convert concentrations to µmol/L, consider a solution containing 0.1 moles of sodium chloride (NaCl) in 1 liter of water. To convert this to micromoles:
+To illustrate how to convert concentrations to µmol/L, consider a solution containing 0.1 moles of sodium chloride (NaCl) in 1 liter of solution. To convert this to micromoles:
 - 0.1 moles = 100,000 micromoles
 - Therefore, the concentration of NaCl in this solution is 100,000 µmol/L.
 
 ### Use of the Units
-Micromole per liter is particularly useful in fields such as pharmacology, where precise concentrations of drugs are critical for efficacy and safety. It is also widely used in environmental science to measure pollutant levels in water and air, ensuring compliance with safety regulations.
+Micromole per liter is particularly useful in fields such as pharmacology, where precise concentrations of drugs are critical for efficacy and safety. It is also widely used in environmental science to measure pollutant levels in water, ensuring compliance with safety regulations.
 
 ### Usage Guide
 To utilize the micromole per liter conversion tool effectively, follow these steps:
-1. **Input the Value**: Enter the concentration you wish to convert into the provided field.
-2. **Select the Unit**: Choose the appropriate unit for conversion (e.g., from moles to µmol/L).
-3. **Calculate**: Click the "Convert" button to obtain the result.
-4. **Review the Output**: The tool will display the converted concentration in µmol/L, allowing you to use this information in your research or applications.
+1. **Enter the Value**: Type the number you wish to convert in µmol/L.
+2. **Select the Unit**: Choose the unit you want to convert to, such as mmol/L. For mass units such as mg/L, you also need the molar mass of the substance.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - **Double-Check Your Inputs**: Ensure that the values entered are accurate and in the correct format to avoid calculation errors.

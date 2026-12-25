@@ -35,10 +35,9 @@ Percent mass is commonly used in various applications, including:
 
 To utilize the Percent Mass tool effectively, follow these steps:
 
-1. **Input the Mass of the Component**: Enter the mass of the substance you wish to measure.
-2. **Input the Total Mass of the Mixture**: Enter the total mass of the mixture containing the component.
-3. **Calculate**: Click the calculate button to obtain the percent mass value.
-4. **Interpret the Results**: Use the calculated percent mass for your specific application, whether it be in research, quality control, or educational purposes.
+1. **Enter the Value**: Type the number you wish to convert in %mass.
+2. **Select the Unit**: Choose the unit you want to convert to, such as mg/kg. For g/L, you also need the density of the mixture.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 

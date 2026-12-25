@@ -7,7 +7,7 @@ The millirem (mrem) is a unit of measurement used to quantify the biological eff
 The millirem is standardized based on the biological effects of radiation, taking into account the type of radiation and the sensitivity of different tissues. This standardization is crucial for ensuring that measurements are consistent and comparable across different studies and applications.
 
 ### History and Evolution
-The concept of measuring radiation exposure dates back to the early 20th century when scientists began to understand the harmful effects of ionizing radiation. The rem was introduced in the 1950s as a way to quantify these effects, and the millirem became a practical subunit for everyday use. Over the decades, advancements in radiation safety and measurement techniques have refined the understanding of how to best protect individuals from radiation exposure.
+The concept of measuring radiation exposure dates back to the early 20th century when scientists began to understand the harmful effects of ionizing radiation. The rem was developed in the 1940s as a way to quantify these effects, and the millirem became a practical subunit for everyday use. Over the decades, advancements in radiation safety and measurement techniques have refined the understanding of how to best protect individuals from radiation exposure.
 
 ### Example Calculation
 To illustrate the use of the millirem, consider a scenario where a person is exposed to a radiation source that delivers a dose of 0.1 rem. To convert this to millirems, simply multiply by 1,000:
@@ -24,10 +24,9 @@ Millirems are commonly used in various fields, including:
 
 ### Usage Guide
 To effectively use the Millirem Unit Converter Tool, follow these steps:
-1. **Input the Value:** Enter the radiation dose you wish to convert in either rem or millirem.
-2. **Select the Unit:** Choose the unit you are converting from and to (rem or mrem).
-3. **View the Result:** Click on the "Convert" button to see the converted value instantly.
-4. **Explore Additional Resources:** Use the tool to access related information on radiation safety and measurement.
+1. **Enter the Value**: Type the number you wish to convert in mrem.
+2. **Select the Unit**: Choose the unit you want to convert to, such as rem or mSv.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices
 - **Understand Context:** Always consider the context of radiation exposure when interpreting millirem values. Different scenarios may have varying safety thresholds.
@@ -44,10 +43,10 @@ Millirem is a subunit of rem, where 1 rem equals 1,000 millirems. Millirems are 
 In healthcare, millirems are used to measure the radiation dose patients receive during diagnostic imaging procedures, ensuring that exposure remains within safe limits.
 
 **3. What is considered a safe level of radiation exposure in millirems?**
-The safe level of radiation exposure varies based on guidelines from health organizations, but generally, exposure should be kept as low as reasonably achievable (ALARA).
+Exposure should be kept as low as reasonably achievable (ALARA). In the United States, the limit for a member of the public is 100 mrem (1 mSv) per year in addition to natural background radiation. Natural sources alone give about 310 mrem per year in the United States.
 
 **4. Can I convert millirem to other units of radiation?**
-Yes, the Millirem Unit Converter Tool allows you to convert between millirem, rem, and other related units of radiation measurement.
+Yes, the Millirem Unit Converter Tool allows you to convert between millirem, rem and sievert (1 mrem = 0.001 rem = 0.00001 Sv).
 
 **5. How can I ensure accurate readings when using the millirem converter?**
 To ensure accuracy, input precise values and double-check the units you are converting from and to. Always refer to credible sources for radiation safety guidelines.

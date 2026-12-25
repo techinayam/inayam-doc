@@ -10,7 +10,7 @@ The gram per liter is part of the metric system and is widely accepted in scient
 The concept of measuring concentration dates back to the early days of chemistry when scientists sought to quantify the amount of substances in solutions. Over time, various units were developed, but the gram per liter has emerged as a standard due to its simplicity and ease of use. Its adoption has facilitated advancements in fields such as pharmacology, where accurate dosing is critical.
 
 ### Example Calculation
-To illustrate how to use the gram per liter measurement, consider a scenario where you have 5 grams of salt dissolved in 2 liters of water. The concentration in g/L can be calculated as follows:
+To illustrate how to use the gram per liter measurement, consider a scenario where you have 5 grams of salt in 2 liters of solution. The concentration in g/L can be calculated as follows:
 
 $$
 \text{Concentration (g/L)} = \frac{\text{mass of solute (g)}}{\text{volume of solution (L)}}
@@ -26,10 +26,10 @@ The g/L unit is commonly used in laboratory settings for preparing solutions, an
 ### Usage Guide
 To use the gram per liter conversion tool effectively, follow these steps:
 
-1. **Access the Tool**: Visit our [Gram per Liter Conversion Tool](https://www.inayam.co/unit-converter/concentration_molar).
-2. **Input Values**: Enter the mass of the solute in grams and the volume of the solution in liters.
-3. **Calculate**: Click on the "Calculate" button to obtain the concentration in g/L.
-4. **Interpret Results**: Review the output, which will provide you with the concentration value and any relevant conversions.
+1. **Open the Tool**: Visit [Gram per Liter Conversion Tool](https://www.inayam.co/unit-converter/concentration_molar).
+2. **Enter the Value**: Type the number you wish to convert in g/L.
+3. **Select the Unit**: Choose the unit you want to convert to, such as mg/L. For mole units such as mol/L, you also need the molar mass of the substance.
+4. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - **Accuracy**: Ensure that measurements of mass and volume are precise to achieve accurate results.

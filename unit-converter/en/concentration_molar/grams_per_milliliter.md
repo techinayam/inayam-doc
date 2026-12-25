@@ -10,7 +10,7 @@ The grams per milliliter unit is standardized internationally, ensuring consiste
 The concept of measuring concentration dates back to the early days of chemistry. As scientific methods evolved, so did the need for precise measurements. The grams per milliliter unit became a standard in the 19th century, allowing scientists to communicate their findings effectively and replicate experiments with accuracy.
 
 ### Example Calculation
-To illustrate how to use the grams per milliliter unit, consider a solution containing 10 grams of salt dissolved in 100 milliliters of water. The concentration can be calculated as follows:
+To illustrate how to use the grams per milliliter unit, consider 100 milliliters of a solution that contains 10 grams of salt. The concentration can be calculated as follows:
 
 $$
 \text{Concentration (g/mL)} = \frac{\text{Mass of solute (g)}}{\text{Volume of solution (mL)}}
@@ -28,10 +28,9 @@ Grams per milliliter is commonly used in various applications, including:
 
 ### Usage Guide
 To interact with the grams per milliliter tool, follow these simple steps:
-1. **Input the Mass**: Enter the mass of the solute in grams.
-2. **Input the Volume**: Enter the volume of the solution in milliliters.
-3. **Calculate**: Click on the "Calculate" button to obtain the concentration in grams per milliliter.
-4. **Review Results**: The tool will display the concentration, allowing you to use it for further calculations or experiments.
+1. **Enter the Value**: Type the number you wish to convert in g/mL.
+2. **Select the Unit**: Choose the unit you want to convert to, such as g/L. For mole units such as mol/L, you also need the molar mass of the substance.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices
 For optimal usage of the grams per milliliter tool, consider the following tips:

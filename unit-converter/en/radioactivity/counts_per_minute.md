@@ -1,10 +1,10 @@
 ## Counts Per Minute (CPM) Tool Description
 
 ### Definition
-Counts Per Minute (CPM) is a unit of measurement that quantifies the number of occurrences of a specific event in a minute. It is commonly used in fields such as radioactivity, where it measures the rate of decay of radioactive materials, and in various scientific and industrial applications. Understanding CPM is crucial for accurate data analysis and effective decision-making.
+Counts Per Minute (CPM) is the number of events that a detector registers in one minute. In radioactivity, it is the reading of instruments such as Geiger counters. It is not the number of atoms that decay, because a detector registers only a part of the decays. Understanding CPM is crucial for accurate data analysis and effective decision-making.
 
 ### Standardization
-CPM is a standardized unit that allows for consistent measurement across different contexts. By using this unit, professionals can compare data from various sources and ensure that their findings are reliable and valid. The symbol for Counts Per Minute is "cpm," which is widely recognized in scientific literature and industry standards.
+CPM is not an SI unit. The symbol is "cpm". The same source can give different cpm values on two detectors, because the reading depends on the detector, the distance and the type of radiation. To compare results, convert them to becquerel (Bq) with the efficiency of the detector: Bq = cpm ÷ 60 ÷ efficiency.
 
 ### History and Evolution
 The concept of measuring events per minute has evolved significantly over the years. Initially used in the field of physics to measure radioactivity, CPM has expanded its applications to include various scientific, medical, and industrial fields. The development of advanced counting technologies has further refined the accuracy and reliability of CPM measurements.
@@ -25,16 +25,15 @@ $$
 ### Use of the Units
 CPM is used in various applications, including:
 - Monitoring radiation levels in nuclear facilities.
-- Assessing the effectiveness of radiation therapy in medical settings.
+- Finding radioactive contamination on surfaces, skin or clothing.
 - Evaluating the performance of industrial processes that involve counting events over time.
 
 ### Usage Guide
 To interact with the Counts Per Minute tool, follow these steps:
-1. Navigate to the tool via [this link](https://www.inayam.co/unit-converter/radioactivity).
-2. Input the total number of counts detected.
-3. Enter the total time duration in minutes.
-4. Click on the "Calculate" button to obtain the CPM value.
-5. Review the results and utilize them for your specific application.
+1. **Open the Tool**: Visit [the converter](https://www.inayam.co/unit-converter/radioactivity).
+2. **Enter the Value**: Type the number you wish to convert in cpm.
+3. **Select the Unit**: Choose the unit you want to convert to, such as cps. For becquerel, you also need the detector efficiency. For a dose, you need the calibration value of the detector and the time.
+4. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - Ensure accurate counting by using calibrated instruments.
@@ -52,10 +51,10 @@ To interact with the Counts Per Minute tool, follow these steps:
    To calculate CPM, divide the total counts by the total time in minutes. For example, 300 counts in 5 minutes equals 60 cpm.
 
 3. **What are the applications of CPM?**
-   CPM is used in monitoring radiation levels, assessing radiation therapy effectiveness, and evaluating industrial processes.
+   CPM is used to monitor radiation levels, to find radioactive contamination, and to count events in laboratories and industry.
 
 4. **Is CPM standardized?**
-   Yes, CPM is a standardized unit that allows for consistent measurement across various contexts, ensuring reliable data comparison.
+   No. It is not an SI unit, and the reading depends on the detector. For a comparable value, convert cpm to becquerel with the detector efficiency, or to a dose rate with the calibration value of the detector.
 
 5. **Where can I find the CPM calculator?**
    You can access the Counts Per Minute calculator [here](https://www.inayam.co/unit-converter/radioactivity).

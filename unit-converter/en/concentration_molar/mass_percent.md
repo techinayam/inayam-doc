@@ -18,7 +18,7 @@ This standardization allows for reliable comparisons and calculations in both ac
 
 ### History and Evolution
 
-The concept of mass percent has evolved over centuries as chemistry has advanced. Initially used in alchemical practices, it became a fundamental aspect of modern chemistry in the 19th century. The need for precise measurements and formulations led to the widespread adoption of mass percent calculations in laboratories and manufacturing processes.
+Mass percent became a fundamental aspect of modern chemistry in the 19th century, when chemists began to describe substances by the mass of their parts. The need for precise measurements and formulations led to the widespread adoption of mass percent calculations in laboratories and manufacturing processes.
 
 ### Example Calculation
 
@@ -42,9 +42,9 @@ Mass percent is widely used in various applications, including:
 
 To interact with the Mass Percent tool effectively, follow these steps:
 
-1. **Input the Mass of Solute**: Enter the mass of the solute you wish to analyze.
-2. **Input the Mass of Solution**: Enter the total mass of the solution, including both solute and solvent.
-3. **Calculate**: Click the calculate button to obtain the mass percent.
+1. **Enter the Value**: Type the number you wish to convert in %mass.
+2. **Select the Unit**: Choose the unit you want to convert to, such as ppm. For g/L, you also need the density of the solution.
+3. **Read the Result**: The converted value appears while you type.
 
 For more detailed calculations, visit our [Mass Percent Tool](https://www.inayam.co/unit-converter/concentration_molar).
 

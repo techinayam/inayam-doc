@@ -7,10 +7,10 @@ Lux (lx) is the SI unit of illuminance, measuring the amount of light that falls
 The lux unit is standardized under the International System of Units (SI). It is widely recognized and utilized across various industries, ensuring consistency in measuring light levels. This standardization allows professionals to communicate effectively about lighting conditions, making it easier to design spaces that meet specific lighting requirements.
 
 ### History and Evolution
-The concept of measuring light has evolved significantly over the years. The term "lux" was introduced in the early 20th century as part of the metric system. Before the adoption of lux, light intensity was often measured in foot-candles, which is still used in some regions. The transition to lux has provided a more precise and universally accepted method for measuring illuminance, facilitating advancements in lighting technology and design.
+The concept of measuring light has evolved significantly over the years. The term "lux" is the Latin word for light and was proposed in the late 19th century. Today it is the SI unit. The foot-candle, an older unit, is still used in the United States. Both measure the same quantity, and only the size is different.
 
 ### Example Calculation
-To illustrate how lux is calculated, consider a scenario where a light source emits 1000 lumens over an area of 10 square meters. The illuminance in lux can be calculated as follows:
+To illustrate how lux is calculated, consider a scenario where 1000 lumens fall evenly on an area of 10 square meters. The illuminance in lux can be calculated as follows:
 
 $$
 \text{Illuminance (lx)} = \frac{\text{Total Lumens}}{\text{Area (m}^2\text{)}}
@@ -33,10 +33,9 @@ Lux is widely used in various applications, including:
 ### Usage Guide
 To interact with the Lux Illuminance Unit Converter, follow these simple steps:
 
-1. **Input Value**: Enter the value in lux that you wish to convert.
-2. **Select Unit**: Choose the desired unit for conversion (e.g., lumens, foot-candles).
-3. **Convert**: Click the "Convert" button to see the results.
-4. **Review Results**: The tool will display the converted value along with any relevant information.
+1. **Enter the Value**: Type the number you wish to convert in lx.
+2. **Select the Unit**: Choose the unit you want to convert to, such as foot-candles. For lumens, you also need the area. For nits, you need the reflectance of the surface.
+3. **Read the Result**: The converted value appears while you type.
 
 For more detailed conversions, visit our [Lux Illuminance Unit Converter](https://www.inayam.co/unit-converter/illuminance).
 
@@ -50,7 +49,7 @@ For more detailed conversions, visit our [Lux Illuminance Unit Converter](https:
 ### Frequently Asked Questions (FAQs)
 
 **1. What is lux in lighting?**  
-Lux is the unit of illuminance that measures the amount of light that falls on a surface per square meter.
+Lux is the unit of illuminance that measures how much light falls on each square meter of a surface.
 
 **2. How do I convert lux to lumens?**  
 To convert lux to lumens, multiply the lux value by the area in square meters. The formula is:  

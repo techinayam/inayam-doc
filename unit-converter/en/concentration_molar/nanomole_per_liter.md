@@ -8,11 +8,11 @@ A nanomole per liter (nmol/L) is defined as one billionth of a mole of a substan
 
 ### Standardization
 
-The use of nanomoles per liter is standardized under the International System of Units (SI). It is essential for ensuring consistency and accuracy in scientific communication and research. The mole itself is a fundamental unit in chemistry, representing a specific quantity of particles, typically atoms or molecules.
+The mole is an SI base unit, and the liter is accepted for use with the SI. Standard units are essential for ensuring consistency and accuracy in scientific communication and research. The mole itself is a fundamental unit in chemistry, representing a specific quantity of particles, typically atoms or molecules.
 
 ### History and Evolution
 
-The concept of measuring concentration dates back to the early days of chemistry. The mole was introduced in the 19th century and has since evolved into a crucial unit for quantifying substances. The nanomole, being a subunit of the mole, allows for more precise measurements, especially in biological contexts where concentrations can be extremely low.
+The concept of measuring concentration dates back to the early days of chemistry. The name "mole" was introduced by the chemist Wilhelm Ostwald in the 1890s, and the mole became an SI base unit in 1971. The nanomole, being a subunit of the mole, allows for more precise measurements, especially in biological contexts where concentrations can be extremely low.
 
 ### Example Calculation
 
@@ -29,18 +29,17 @@ Thus, 0.5 nmol/L = 0.5 * 0.001 = 0.0005 µmol/L.
 Nanomole per liter is widely used in various scientific fields, including:
 
 - **Pharmacology**: To measure drug concentrations in blood or plasma.
-- **Biochemistry**: For quantifying enzyme activity or substrate concentrations.
+- **Biochemistry**: For measuring hormones and vitamins in blood, such as testosterone or vitamin D.
 - **Environmental Science**: To assess pollutant levels in water samples.
 
 ### Usage Guide
 
 To interact with the nanomole per liter converter tool, follow these simple steps:
 
-1. **Access the Tool**: Visit our [Nanomole per Liter Converter](https://www.inayam.co/unit-converter/concentration_molar).
-2. **Input Values**: Enter the concentration value you wish to convert in the designated input field.
-3. **Select Units**: Choose the units you want to convert from and to (e.g., nmol/L to µmol/L).
-4. **Perform Conversion**: Click the "Convert" button to view the results instantly.
-5. **Review Results**: The converted value will be displayed, allowing you to utilize it in your calculations.
+1. **Open the Tool**: Visit [Nanomole per Liter Converter](https://www.inayam.co/unit-converter/concentration_molar).
+2. **Enter the Value**: Type the number you wish to convert in nmol/L.
+3. **Select the Unit**: Choose the unit you want to convert to, such as µmol/L. For mass units such as mg/L, you also need the molar mass of the substance.
+4. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 
@@ -61,7 +60,7 @@ To interact with the nanomole per liter converter tool, follow these simple step
    - In pharmacology, nmol/L is crucial for measuring drug concentrations in biological fluids, ensuring accurate dosing and efficacy.
 
 4. **Can I convert nmol/L to grams per liter (g/L)?**
-   - Yes, you can convert nmol/L to g/L by using the molecular weight of the substance in question. Our tool can assist with this conversion.
+   - Yes, you can convert nmol/L to g/L by using the molar mass of the substance: g/L = nmol/L × molar mass (g/mol) ÷ 1,000,000,000. For example, 100 nmol/L of a substance with 400 g/mol is 0.00004 g/L, or 0.04 mg/L.
 
 5. **What are the typical applications of nmol/L in environmental science?**
    - In environmental science, nmol/L is used to measure low concentrations of pollutants in water, helping assess environmental health and compliance with regulations.

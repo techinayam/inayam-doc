@@ -4,7 +4,7 @@
 The kilovolt (kV) is a unit of electrical potential equal to 1,000 volts. It is commonly used in high-voltage applications, such as power transmission and distribution systems. Understanding kilovolts is essential for engineers, electricians, and anyone involved in electrical work, as it helps in assessing the safety and efficiency of electrical systems.
 
 ### Standardization
-The kilovolt is part of the International System of Units (SI) and is standardized for use in electrical engineering. It is derived from the base unit of voltage, the volt (V), which is defined as the potential difference that will drive one ampere of current against one ohm of resistance.
+The kilovolt is part of the International System of Units (SI) and is standardized for use in electrical engineering. It is derived from the SI unit of voltage, the volt (V), which is defined as the potential difference that will drive one ampere of current against one ohm of resistance.
 
 ### History and Evolution
 The concept of voltage has evolved since the early days of electricity. The term "kilovolt" emerged as electrical systems expanded, particularly in the 20th century, when high-voltage transmission lines became necessary to transport electricity over long distances. The kilovolt has since become a standard measurement in electrical engineering, facilitating the design and operation of electrical systems worldwide.
@@ -23,9 +23,9 @@ Kilovolts are crucial in various applications, including:
 
 ### Usage Guide
 To use the kilovolt converter tool effectively, follow these steps:
-1. **Input the Value**: Enter the voltage value in volts (V) that you wish to convert into kilovolts (kV).
-2. **Select the Conversion**: The tool will automatically convert the entered value into kilovolts.
-3. **Review the Results**: The converted value will be displayed instantly, allowing you to utilize this information for your electrical calculations.
+1. **Enter the Value**: Type the number you wish to convert in kV.
+2. **Select the Unit**: Choose the unit you want to convert to, such as MV. For ohms, you also need the current.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - **Double-Check Input Values**: Ensure that the voltage value entered is accurate to avoid conversion errors.

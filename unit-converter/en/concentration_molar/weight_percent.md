@@ -28,9 +28,9 @@ Weight percent is widely used in various applications, including:
 
 ### Usage Guide
 To use the Weight Percent Converter Tool effectively, follow these steps:
-1. **Input Mass of Solute**: Enter the mass of the solute in grams.
-2. **Input Total Mass of Solution**: Enter the total mass of the solution in grams.
-3. **Calculate**: Click the "Calculate" button to obtain the weight percent.
+1. **Enter the Value**: Type the number you wish to convert in %wt.
+2. **Select the Unit**: Choose the unit you want to convert to, such as ppm. For g/L, you also need the density of the solution.
+3. **Read the Result**: The converted value appears while you type.
 
 You can access the tool [here](https://www.inayam.co/unit-converter/concentration_molar).
 
@@ -54,6 +54,6 @@ You can access the tool [here](https://www.inayam.co/unit-converter/concentratio
    Weight percent is commonly used in pharmaceuticals, food production, and environmental science.
 
 5. **Can I convert weight percent to other concentration units?**
-   Yes, weight percent can be converted to other concentration units, such as molarity or molality, using appropriate conversion formulas.
+   Yes. 1% by weight equals 10,000 ppm. For grams per liter you need the density of the solution: g/L = %wt × 10 × density (kg/L). For molarity, divide this by the molar mass.
 
 By utilizing the Weight Percent Converter Tool, you can enhance your understanding of concentration measurements and ensure accuracy in your calculations. For more information and to access the tool, visit [here](https://www.inayam.co/unit-converter/concentration_molar).

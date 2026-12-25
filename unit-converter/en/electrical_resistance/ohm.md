@@ -4,7 +4,7 @@
 The ohm (Ω) is the standard unit of electrical resistance in the International System of Units (SI). It quantifies how much a material opposes the flow of electric current. One ohm is defined as the resistance that allows one ampere of current to flow when a voltage of one volt is applied across it. This fundamental unit plays a crucial role in electrical engineering, physics, and various applications in everyday life.
 
 ### Standardization
-The ohm is standardized based on the physical properties of materials and is defined by the relationship between voltage, current, and resistance as described by Ohm's Law. This law states that the current (I) through a conductor between two points is directly proportional to the voltage (V) across the two points and inversely proportional to the resistance (R). The formula is expressed as:
+The ohm is a derived SI unit: one ohm equals one volt per ampere. The relationship between voltage, current, and resistance is described by Ohm's Law. This law states that the current (I) through a conductor between two points is directly proportional to the voltage (V) across the two points and inversely proportional to the resistance (R). The formula is expressed as:
 $$
 V = I \times R
 $$
@@ -24,11 +24,10 @@ Ohms are widely used in various applications, including electrical circuits, ele
 
 ### Usage Guide
 To interact with our Ohm conversion tool, follow these simple steps:
-1. **Access the Tool**: Visit [this link](https://www.inayam.co/unit-converter/electrical_resistance).
-2. **Input Values**: Enter the resistance value you wish to convert in the designated input field.
-3. **Select Units**: Choose the units you want to convert from and to (e.g., ohms to kilo-ohms).
-4. **Calculate**: Click the "Convert" button to see the results instantly.
-5. **Review Results**: The converted value will be displayed, allowing you to use it in your calculations or projects.
+1. **Open the Tool**: Visit [the converter](https://www.inayam.co/unit-converter/electrical_resistance).
+2. **Enter the Value**: Type the number you wish to convert in Ω.
+3. **Select the Unit**: Choose the unit you want to convert to, such as kΩ. For a voltage, you also need the current.
+4. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - **Double-Check Inputs**: Ensure that the values you input are accurate to avoid conversion errors.

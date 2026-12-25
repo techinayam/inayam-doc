@@ -12,7 +12,7 @@ The Pascal-Second is standardized under the International System of Units (SI), 
 
 ### History and Evolution
 
-The concept of viscosity dates back to the early studies of fluid mechanics. The term "viscosity" was first introduced in the 17th century, with significant contributions from scientists like Sir Isaac Newton. The Pascal-Second was adopted as a standard unit in the 20th century, reflecting advancements in measurement techniques and the need for precision in scientific research.
+The concept of viscosity dates back to the early studies of fluid mechanics. Sir Isaac Newton described the internal friction of fluids in the 17th century. The older unit poise is named after Jean Poiseuille, who studied the flow in thin pipes in the 19th century. The Pascal-Second is the SI unit, and 1 Pa·s equals 10 poise. The name pascal for the unit of pressure dates from 1971.
 
 ### Example Calculation
 
@@ -36,10 +36,10 @@ The Pascal-Second is widely used in various industries, including:
 
 To interact with the Pascal-Second conversion tool, follow these simple steps:
 
-1. **Access the Tool**: Visit [Pascal-Second Converter](https://www.inayam.co/unit-converter/viscosity_dynamic).
-2. **Input Values**: Enter the viscosity value you wish to convert in the designated input field.
-3. **Select Units**: Choose the units you are converting from and to (e.g., from centipoise to Pascal-Second).
-4. **Calculate**: Click on the 'Convert' button to obtain your results instantly.
+1. **Open the Tool**: Visit [Pascal-Second Converter](https://www.inayam.co/unit-converter/viscosity_dynamic).
+2. **Enter the Value**: Type the number you wish to convert in Pa·s.
+3. **Select the Unit**: Choose the unit you want to convert to, such as cP. For stokes, you also need the density of the fluid.
+4. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 

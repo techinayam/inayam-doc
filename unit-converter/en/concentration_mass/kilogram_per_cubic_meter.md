@@ -7,7 +7,7 @@ The kilogram per cubic meter (kg/m³) is a unit of density that expresses the ma
 The kilogram per cubic meter is part of the International System of Units (SI) and is widely accepted in scientific literature and industry standards. It is essential for ensuring consistency and accuracy in measurements across various fields, including physics, chemistry, and engineering.
 
 ### History and Evolution
-The concept of density has been studied since ancient times, but the formalization of units like kg/m³ emerged with the development of the metric system in the late 18th century. The kilogram was defined as the mass of a specific physical object, while the cubic meter was established as a standard volume measurement. Over time, the kg/m³ unit has become integral in fields such as material science, fluid dynamics, and environmental studies.
+The concept of density has been studied since ancient times, but the formalization of units like kg/m³ emerged with the development of the metric system in the late 18th century. The kilogram was first based on the mass of one liter of water, and later on a metal cylinder. Since 2019 it is defined by a constant of nature, the Planck constant. Over time, the kg/m³ unit has become integral in fields such as material science, fluid dynamics, and environmental studies.
 
 ### Example Calculation
 To illustrate the use of kg/m³, consider a substance with a mass of 500 kilograms occupying a volume of 2 cubic meters. The density can be calculated as follows:
@@ -24,10 +24,9 @@ The kilogram per cubic meter is used extensively in various applications, includ
 
 ### Usage Guide
 To utilize the kg/m³ tool effectively, follow these steps:
-1. **Input Mass**: Enter the mass of the substance in kilograms.
-2. **Input Volume**: Enter the volume of the substance in cubic meters.
-3. **Calculate**: Click the "Calculate" button to obtain the density in kg/m³.
-4. **Interpret Results**: Review the output to understand the density of the material you are analyzing.
+1. **Enter the Value**: Type the number you wish to convert in kg/m³.
+2. **Select the Unit**: Choose the unit you want to convert to, such as g/L.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - Ensure accurate measurements of mass and volume to obtain reliable density calculations.

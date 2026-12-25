@@ -1,13 +1,13 @@
 ## Mole per Kilogram (mol/kg) Tool Description
 
 ### Definition
-Mole per kilogram (mol/kg) is a unit of measurement that expresses the concentration of a substance in a solution. It quantifies the number of moles of solute present in one kilogram of solvent. This metric is crucial in various scientific fields, including chemistry, biology, and environmental science, as it allows researchers and professionals to accurately assess the concentration of solutions.
+Mole per kilogram (mol/kg) is a unit of measurement that expresses the concentration of a substance in a solution. This kind of concentration is called molality. It quantifies the number of moles of solute present in one kilogram of solvent. This metric is crucial in various scientific fields, including chemistry, biology, and environmental science, as it allows researchers and professionals to accurately assess the concentration of solutions.
 
 ### Standardization
-The mole is a fundamental unit in the International System of Units (SI), defined as the amount of substance that contains as many elementary entities (atoms, molecules, ions, etc.) as there are atoms in 12 grams of carbon-12. The mole per kilogram standardizes concentration measurements, making it easier to compare and replicate results across different experiments and studies.
+The mole is a fundamental unit in the International System of Units (SI), defined since 2019 as exactly 6.02214076 × 10^23 elementary entities (atoms, molecules, ions, etc.). The older definition used the number of atoms in 12 grams of carbon-12. The mole per kilogram standardizes concentration measurements, making it easier to compare and replicate results across different experiments and studies.
 
 ### History and Evolution
-The concept of molarity dates back to the early 20th century when chemists sought a standardized way to express concentrations. The mole was introduced as a fundamental unit in 1971, and since then, mol/kg has become a standard unit for expressing concentration in scientific literature and laboratory practices.
+The term "mole" was introduced by Wilhelm Ostwald in the 1890s, and the mole became an SI base unit in 1971. Unlike mol/L, mol/kg does not change with temperature, because it uses the mass and not the volume. For this reason, mol/kg has become a standard unit for expressing concentration in scientific literature and laboratory practices.
 
 ### Example Calculation
 To illustrate how to use the mole per kilogram unit, consider a solution containing 0.5 moles of sodium chloride (NaCl) dissolved in 1 kilogram of water. The concentration of the solution can be expressed as:
@@ -20,10 +20,9 @@ Mole per kilogram is widely used in chemistry for preparing solutions, conductin
 
 ### Usage Guide
 To use the mole per kilogram conversion tool effectively, follow these steps:
-1. **Input the Amount**: Enter the number of moles of the solute you wish to convert.
-2. **Select the Solvent Mass**: Specify the mass of the solvent in kilograms.
-3. **Calculate**: Click the "Calculate" button to obtain the concentration in mol/kg.
-4. **Review Results**: The tool will display the concentration, allowing you to use this information in your research or experiments.
+1. **Enter the Value**: Type the number you wish to convert in mol/kg.
+2. **Select the Unit**: Choose the unit you want to convert to, such as molality. For mol/L, you also need the density of the solution and the molar mass of the substance.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices
 - **Accuracy**: Ensure that the measurements of solute and solvent are precise to obtain accurate results.

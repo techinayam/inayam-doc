@@ -7,7 +7,7 @@ The microsievert (μSv) is a unit of measurement used to quantify the biological
 The microsievert is standardized under the International System of Units (SI) and is widely accepted in scientific and medical communities. It allows for consistent communication and understanding of radiation exposure levels across various disciplines.
 
 ### History and Evolution
-The concept of measuring radiation exposure dates back to the early 20th century. The sievert was introduced in the 1950s as a way to quantify the biological impact of radiation. The microsievert emerged as a practical subunit to express lower doses, making it easier for professionals and the public to understand radiation exposure in everyday contexts.
+The concept of measuring radiation exposure dates back to the early 20th century. The sievert was adopted as an SI unit in 1979 as a way to quantify the biological impact of radiation. The microsievert emerged as a practical subunit to express lower doses, making it easier for professionals and the public to understand radiation exposure in everyday contexts.
 
 ### Example Calculation
 To illustrate the use of the microsievert, consider a person who undergoes a chest X-ray, which typically delivers a dose of about 0.1 mSv. This translates to 100 μSv. Understanding this measurement helps patients and healthcare providers assess the risks associated with diagnostic imaging.
@@ -15,16 +15,15 @@ To illustrate the use of the microsievert, consider a person who undergoes a che
 ### Use of the Units
 Microsieverts are commonly used in various applications, including:
 - Medical imaging assessments
-- Radiation therapy planning
+- Dose rates on radiation meters, usually in μSv per hour
 - Monitoring environmental radiation levels
 - Occupational exposure assessments for workers in nuclear facilities
 
 ### Usage Guide
 To use the microsievert tool effectively, follow these steps:
-1. **Input Your Values**: Enter the radiation dose you wish to convert into the designated input field.
-2. **Select Units**: Choose the appropriate units for conversion, such as from millisieverts (mSv) to microsieverts (μSv).
-3. **View Results**: Click on the "Convert" button to see the results displayed instantly.
-4. **Interpret Results**: Use the output to understand your radiation exposure in a more relatable context.
+1. **Enter the Value**: Type the number you wish to convert in μSv.
+2. **Select the Unit**: Choose the unit you want to convert to, such as mSv. For gray, you also need the type of radiation.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - **Stay Informed**: Familiarize yourself with common radiation doses associated with medical procedures to better understand your exposure.
@@ -47,6 +46,6 @@ A chest X-ray typically delivers a dose of about 0.1 mSv, which is equivalent to
 Measuring radiation exposure in microsieverts allows for a clearer understanding of low-dose radiation effects, which is crucial for patient safety and occupational health.
 
 **5. How can I use the microsievert tool on your website?**  
-Simply enter the radiation dose you wish to convert, select the appropriate units, and click "Convert" to see your results instantly.
+Enter the radiation dose you wish to convert and select the units. The result appears while you type.
 
 For more information and to access the microsievert tool, visit our [Microsievert Converter](https://www.inayam.co/unit-converter/radioactivity). This tool is designed to enhance your understanding of radiation exposure and ensure you make informed decisions regarding your health and safety.
