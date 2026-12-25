@@ -1,53 +1,54 @@
-## Square Inch (in²) Unit Converter
+## Square inch (sq in): size, conversions and examples
 
-### Definition
-A square inch (symbol: in²) is a unit of area measurement that is defined as the area of a square with sides measuring one inch in length. This unit is commonly used in the United States and other countries that utilize the imperial system for various applications, including real estate, manufacturing, and design.
+A **square inch** (symbol **sq in** or **in²**) is the area of a square with sides of one inch. It equals exactly **6.4516 square centimeters**. There are 144 square inches in one square foot.
 
-### Standardization
-The square inch is part of the imperial system of measurements, which is widely used in the United States. It is standardized in relation to other area measurements, such as square feet, square yards, and square meters, allowing for easy conversions between different units of area.
+### Square inch conversion table
 
-### History and Evolution
-The concept of measuring area dates back to ancient civilizations, but the square inch as a specific unit emerged with the development of the imperial measurement system. Over time, the square inch has remained relevant, especially in industries where precise measurements are crucial, such as architecture and engineering.
+| Square inches (sq in) | Square centimeters (cm²) | Square millimeters (mm²) | Square feet (sq ft) | Square meters (m²) |
+| ---: | ---: | ---: | ---: | ---: |
+| 1 | 6.4516 | 645.16 | 0.00694444 | 0.00064516 |
+| 10 | 64.516 | 6,451.6 | 0.0694444 | 0.0064516 |
+| 50 | 322.58 | 32,258 | 0.347222 | 0.032258 |
+| 100 | 645.16 | 64,516 | 0.694444 | 0.064516 |
+| 144 | 929.03 | 92,903 | 1 | 0.092903 |
+| 500 | 3,225.8 | 322,580 | 3.47222 | 0.32258 |
 
-### Example Calculation
-To illustrate the use of square inches, consider a rectangular area measuring 5 inches in length and 3 inches in width. The area can be calculated using the formula:
+### How to convert square inches
 
-Area = Length × Width  
-Area = 5 in × 3 in = 15 in²
+- **Square inches to cm²:** multiply by 6.4516
+- **Square inches to square feet:** divide by 144
+- **Square inches to mm²:** multiply by 645.16
+- **Square inches to m²:** divide by 1,550
 
-### Use of the Units
-Square inches are particularly useful in various fields, including:
-- **Interior Design**: Calculating the area of flooring, wall space, or furniture.
-- **Manufacturing**: Determining material requirements for production.
-- **Real Estate**: Assessing property sizes and dimensions.
+**Example:** a photo print of 5 in × 7 in in square centimeters:
 
-### Usage Guide
-To use the square inch converter tool effectively, follow these steps:
-1. **Access the Tool**: Visit [Inayam's Area Converter](https://www.inayam.co/unit-converter/area).
-2. **Input Values**: Enter the area measurement you wish to convert in square inches.
-3. **Select Units**: Choose the desired output unit (e.g., square feet, square meters).
-4. **Convert**: Click the convert button to see the equivalent area in the selected unit.
+$$
+5 \text{ in} \times 7 \text{ in} = 35 \text{ sq in}
+$$
 
-### Best Practices for Optimal Usage
-- **Double-Check Inputs**: Always verify the values you enter to ensure accurate conversions.
-- **Understand Context**: Familiarize yourself with the context in which square inches are used to make better decisions based on the converted values.
-- **Utilize Additional Tools**: Explore other conversion tools available on the Inayam website for comprehensive measurements.
+$$
+35 \text{ sq in} \times 6.4516 \text{ cm}^2/\text{sq in} = 225.806 \text{ cm}^2
+$$
 
-### Frequently Asked Questions (FAQs)
+### Where square inches are used
 
-1. **What is a square inch?**
-   A square inch (in²) is a unit of area measurement defined as the area of a square with sides measuring one inch.
+- **Prints and packaging:** photos, labels and boxes
+- **Food:** a 12-inch pizza has about 113 sq in, and a 16-inch pizza about 201 sq in
+- **Pressure:** *psi* means pounds per square inch
 
-2. **How do I convert square inches to square feet?**
-   To convert square inches to square feet, divide the number of square inches by 144 (since 1 square foot equals 144 square inches).
+The pizza example shows why area matters: 16 inches is only a third wider than 12 inches, but the pizza is almost 80% bigger.
 
-3. **Can I convert square inches to metric units?**
-   Yes, you can convert square inches to metric units such as square meters using the conversion tool available on Inayam.
+### Frequently asked questions
 
-4. **What industries commonly use square inches?**
-   Square inches are commonly used in interior design, manufacturing, and real estate for measuring areas.
+#### How many square inches are in a square foot?
+Exactly 144, because one foot is 12 inches and 12 × 12 = 144.
 
-5. **Is there a quick way to convert square inches to square centimeters?**
-   Yes, you can convert square inches to square centimeters by multiplying the number of square inches by 6.4516, as 1 square inch equals approximately 6.4516 square centimeters.
+#### How do I get the area of a screen in square inches?
+Multiply its width by its height in inches. The advertised screen size is the diagonal, so it does not give the area by itself.
 
-By utilizing the square inch converter tool, you can easily navigate area measurements and ensure accuracy in your projects. For more conversions, visit [Inayam's Area Converter](https://www.inayam.co/unit-converter/area) and enhance your measurement capabilities today!
+### Related area converters
+
+- [Square inch to square centimeter](https://www.inayam.co/unit-converter/area/square_inch-to-square_centimeter)
+- [Square inch to square foot](https://www.inayam.co/unit-converter/area/square_inch-to-square_foot)
+- [Square inch to square millimeter](https://www.inayam.co/unit-converter/area/square_inch-to-square_millimeter)
+- [Square inch to square meter](https://www.inayam.co/unit-converter/area/square_inch-to-square_meter)

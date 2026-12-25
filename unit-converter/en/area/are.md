@@ -1,58 +1,55 @@
-## Area Unit Converter Tool
+## Are (a): the metric unit of 100 square meters
 
-### Definition
-The area is a measurement that quantifies the extent of a two-dimensional surface or shape. It is expressed in square units, such as square meters (m²), acres, or hectares. Understanding area is essential in various fields, including real estate, agriculture, and architecture, where accurate measurements are crucial for planning and development.
+An **are** (symbol **a**) is a metric unit of area equal to exactly **100 square meters**. It is a square with sides of 10 meters. One are is about 1,076.39 square feet, and 100 ares make one hectare.
 
-### Standardization
-Area measurements are standardized across various systems, including the metric system and the imperial system. The metric system uses square meters (m²) as the base unit, while the imperial system employs acres and square feet. This standardization ensures consistency and accuracy in calculations, making it easier for professionals and individuals to communicate measurements effectively.
+### Are conversion table
 
-### History and Evolution
-The concept of measuring area dates back to ancient civilizations, where land was measured for agricultural purposes. Over time, various units of area were developed, reflecting the needs of different cultures and industries. The introduction of standardized units in the 18th century paved the way for more precise measurements, leading to the development of tools like the area unit converter.
+| Ares (a) | Square meters (m²) | Square feet (sq ft) | Acres (ac) | Hectares (ha) |
+| ---: | ---: | ---: | ---: | ---: |
+| 1 | 100 | 1,076.39 | 0.0247105 | 0.01 |
+| 5 | 500 | 5,381.96 | 0.123553 | 0.05 |
+| 10 | 1,000 | 10,763.9 | 0.247105 | 0.1 |
+| 25 | 2,500 | 26,909.8 | 0.617763 | 0.25 |
+| 50 | 5,000 | 53,819.6 | 1.23553 | 0.5 |
+| 100 | 10,000 | 107,639 | 2.47105 | 1 |
 
-### Example Calculation
-To convert an area from square meters to acres, you can use the following formula:
-1 acre = 4046.86 m²
+### How to convert ares
 
-For example, if you have an area of 10,000 m², the conversion to acres would be:
-10,000 m² ÷ 4046.86 = 2.471 acres
+- **Ares to square meters:** multiply by 100
+- **Ares to hectares:** divide by 100
+- **Ares to square feet:** multiply by 1,076.39
+- **Ares to acres:** multiply by 0.0247105
 
-### Use of the Units
-Area units are used in various applications, including:
-- **Real Estate**: Determining property sizes and land use.
-- **Agriculture**: Calculating crop yields and land requirements.
-- **Construction**: Estimating material quantities and project scope.
-- **Environmental Studies**: Assessing land cover and usage.
+**Example:** a garden of 20 m × 25 m in ares:
 
-### Usage Guide
-To use the Area Unit Converter tool, follow these simple steps:
-1. **Select the Input Unit**: Choose the unit of area you want to convert from (e.g., square meters, acres).
-2. **Enter the Value**: Input the numerical value of the area you wish to convert.
-3. **Select the Output Unit**: Choose the unit you want to convert to (e.g., hectares, square feet).
-4. **Click Convert**: Press the convert button to see the result instantly.
+$$
+20 \text{ m} \times 25 \text{ m} = 500 \text{ m}^2
+$$
 
-For more detailed conversions, visit our [Area Unit Converter](https://www.inayam.co/unit-converter/area).
+$$
+500 \text{ m}^2 \div 100 = 5 \text{ ares}
+$$
 
-### Best Practices for Optimal Usage
-- **Double-Check Units**: Ensure you select the correct input and output units to avoid conversion errors.
-- **Use Consistent Measurements**: When working on projects, try to stick to one measurement system (metric or imperial) for consistency.
-- **Understand the Context**: Familiarize yourself with the significance of the area measurement in your specific field to make informed decisions.
-- **Utilize Additional Resources**: Explore other conversion tools available on our site for related measurements, such as volume or length, to enhance your understanding.
+### Where the are is used
 
-### Frequently Asked Questions (FAQs)
+The are suits plots that are too small for hectares, such as gardens and house plots. It still appears in land records in parts of Europe. Most countries now use square meters for small plots and hectares for farms.
 
-**1. What is the area unit converter?**  
-The area unit converter is a tool that allows users to convert measurements of area from one unit to another, such as square meters to acres or hectares.
+The are was created in France in 1795 with the metric system. The hectare takes its name from it: *hecto* means 100, so a hectare is 100 ares.
 
-**2. How do I convert square meters to acres?**  
-To convert square meters to acres, divide the area in square meters by 4046.86. For example, 10,000 m² is approximately 2.471 acres.
+### Frequently asked questions
 
-**3. Can I convert between metric and imperial units?**  
-Yes, the area unit converter supports conversions between both metric and imperial units, making it versatile for various applications.
+#### Is an are the same as an acre?
+No. One acre is about 40.4686 ares. The names look alike, so check the unit in land papers carefully.
 
-**4. What units can I convert using this tool?**  
-You can convert between several area units, including square meters, acres, hectares, square feet, and more.
+#### How many ares are in a hectare?
+Exactly 100.
 
-**5. Is the area unit converter accurate?**  
-Yes, the area unit converter provides accurate conversions based on standardized formulas, ensuring reliable results for your measurements.
+#### How many cents are in one are?
+One are is about 2.47105 cents, the unit used in South India.
 
-By utilizing the Area Unit Converter tool, you can simplify your area calculations and enhance your understanding of land measurements. Whether you're in real estate, agriculture, or construction, this tool is designed to meet your needs efficiently and effectively.
+### Related area converters
+
+- [Are to square meter](https://www.inayam.co/unit-converter/area/are-to-square_meter)
+- [Are to hectare](https://www.inayam.co/unit-converter/area/are-to-hectare)
+- [Are to acre](https://www.inayam.co/unit-converter/area/are-to-acre)
+- [Are to square foot](https://www.inayam.co/unit-converter/area/are-to-square_foot)

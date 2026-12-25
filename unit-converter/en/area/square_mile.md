@@ -1,81 +1,54 @@
-## Square Mile (sq mi) Measurement Guide & Area Converter
+## Square mile (sq mi): size, conversions and examples
 
-### Definition
-The **square mile** (symbol: **sq mi** or $\text{mi}^2$) is an imperial and US customary unit of surface area equal to the area of a square with sides measuring **1 statute mile** ($5,280 \text{ feet}$ or $1,760 \text{ yards}$).
+A **square mile** (symbol **sq mi** or **mi²**) is the area of a square with sides of one mile. It equals exactly **640 acres** and about **2.58999 square kilometers**. The United States and the United Kingdom use it for cities, counties and countries.
 
-One square mile equals exactly **640 acres**, **27,878,400 square feet**, or approximately **2.58998811 square kilometers**. Square miles are universally used in geographic land measurement, municipal city sizing, county and state area land surveys, and wildlife habitat management across the United States and the United Kingdom.
+### Square mile conversion table
 
----
+| Square miles (sq mi) | Square kilometers (km²) | Acres (ac) | Hectares (ha) | Square feet (sq ft) |
+| ---: | ---: | ---: | ---: | ---: |
+| 1 | 2.58999 | 640 | 258.999 | 27,878,400 |
+| 5 | 12.9499 | 3,200 | 1,294.99 | 139,392,000 |
+| 10 | 25.8999 | 6,400 | 2,589.99 | 278,784,000 |
+| 50 | 129.499 | 32,000 | 12,949.9 | 1,393,920,000 |
+| 100 | 258.999 | 64,000 | 25,899.9 | 2,787,840,000 |
 
-### Quick Square Mile Area Conversion Reference Table
+### How to convert square miles
 
-Search engines frequently feature area reference tables in search snippets:
+- **Square miles to km²:** multiply by 2.589988
+- **Square miles to acres:** multiply by 640
+- **Square miles to hectares:** multiply by 258.999
+- **km² to square miles:** divide by 2.589988
 
-| Square Miles (sq mi) | Square Kilometers (km²) | Acres | Hectares (ha) | Square Feet (sq ft) |
-| :--- | :--- | :--- | :--- | :--- |
-| **1 sq mi** | 2.58999 | 640 | 258.999 | 27,878,400 |
-| **5 sq mi** | 12.9499 | 3,200 | 1,294.99 | 139,392,000 |
-| **10 sq mi** | 25.8999 | 6,400 | 2,589.99 | 278,784,000 |
-| **50 sq mi (Town)** | 129.499 | 32,000 | 12,949.9 | 1,393,920,000 |
-| **100 sq mi** | 258.999 | 64,000 | 25,899.9 | 2,787,840,000 |
+**Example:** a city of 35 square miles in square kilometers and acres:
 
----
+$$
+35 \text{ sq mi} \times 2.589988 \text{ km}^2/\text{sq mi} \approx 90.65 \text{ km}^2
+$$
 
-### How to Calculate Square Mile Conversions (Formulas & Examples)
+$$
+35 \text{ sq mi} \times 640 \text{ acres/sq mi} = 22{,}400 \text{ acres}
+$$
 
-To convert between square miles and metric or imperial area units:
+### How big is one square mile?
 
-- **Square Miles to Square Kilometers:** $\text{km}^2 = \text{sq mi} \times 2.58998811$
-- **Square Miles to Acres:** $\text{Acres} = \text{sq mi} \times 640$
-- **Square Miles to Hectares:** $\text{Hectares} = \text{sq mi} \times 258.998811$
-- **Square Kilometers to Square Miles:** $\text{sq mi} = \text{km}^2 / 2.58998811$
+- About 484 American football fields, with end zones
+- A walk around a square of this size is 4 miles
+- In the US land survey system, one square mile is called a **section**, and 36 sections make a township
 
-#### Calculation Example:
-If a city boundary encompasses **35 square miles**, convert the land area to square kilometers and acres:
+### Frequently asked questions
 
-1. **Square Kilometers Conversion:**  
-   $$35 \text{ sq mi} \times 2.589988 \text{ km}^2/\text{sq mi} \approx 90.65 \text{ square kilometers}$$
+#### How many square feet are in a square mile?
+Exactly 27,878,400 square feet, which is 5,280 × 5,280.
 
-2. **Acres Conversion:**  
-   $$35 \text{ sq mi} \times 640 \text{ acres/sq mi} = 22,400 \text{ acres}$$
+#### Is a square mile the same as a square nautical mile?
+No. A nautical mile is longer, so a square nautical mile is about 1.32429 square miles.
 
----
+#### How can I estimate km² from square miles in my head?
+Multiply by 2.6. For 10 square miles this gives 26 km². The exact result is about 25.8999.
 
-### Key Land Survey Benchmark: 1 Square Mile = 640 Acres (1 Section)
-In the US Public Land Survey System (PLSS), a standard grid township is divided into 36 sections, where each section measures **1 square mile** ($640 \text{ acres}$).
+### Related area converters
 
----
-
-### Related Area Unit Converters
-Convert surface area metrics across international systems:
-- [Square Kilometer (km²) Converter](https://www.inayam.co/unit-converter/area/square_kilometer) – Convert square kilometers to square miles.
-- [Acre Converter](https://www.inayam.co/unit-converter/area/acre) – Convert land acres to square miles.
-- [Hectare (ha) Converter](https://www.inayam.co/unit-converter/area/hectare) – Convert hectares to square miles.
-
----
-
-### Frequently Asked Questions (FAQs)
-
-#### 1. How many square kilometers (km²) are in 1 square mile?
-One square mile equals approximately **2.589988 square kilometers** ($\approx 2.59 \text{ km}^2$).
-
-#### 2. How many acres are in 1 square mile?
-There are exactly **640 acres** in 1 square mile.
-
-#### 3. How many hectares are in 1 square mile?
-One square mile equals approximately **258.999 hectares**.
-
-#### 4. How many square feet are in 1 square mile?
-There are exactly **27,878,400 square feet** ($5,280 \times 5,280$) in 1 square mile.
-
-#### 5. How many square yards are in 1 square mile?
-There are exactly **3,097,600 square yards** ($1,760 \times 1,760$) in 1 square mile.
-
-#### 6. How do I convert square miles to square kilometers mentally?
-Multiply by 2.6. For example, $10 \text{ sq mi} \times 2.6 = 26 \text{ km}^2$ (exact is $25.90 \text{ km}^2$).
-
-#### 7. What is a "Section" in US land survey grid terms?
-A "Section" in US land surveys is a 1-mile by 1-mile square grid equal to 1 square mile or 640 acres.
-
-#### 8. How many football fields fit in 1 square mile?
-Since one American football field (including end zones) is $\approx 1.32 \text{ acres}$, 1 square mile ($640 \text{ acres}$) holds approximately **484 football fields**.
+- [Square mile to square kilometer](https://www.inayam.co/unit-converter/area/square_mile-to-square_kilometer)
+- [Square mile to acre](https://www.inayam.co/unit-converter/area/square_mile-to-acre)
+- [Square mile to hectare](https://www.inayam.co/unit-converter/area/square_mile-to-hectare)
+- [Square mile to square nautical mile](https://www.inayam.co/unit-converter/area/square_mile-to-square_nautical_mile)

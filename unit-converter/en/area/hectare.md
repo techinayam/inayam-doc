@@ -1,62 +1,55 @@
-## Hectare (ha) Measurement Guide & Area Converter
+## Hectare (ha): size, conversions and examples
 
-### Definition
-A **hectare** (symbol: **ha**) is a metric unit of land area equal to **10,000 square meters** ($100 \text{ m} \times 100 \text{ m}$) or approximately **2.471 international acres**. Although it is not an official SI base unit, the hectare is accepted for use with the International System of Units.
+A **hectare** (symbol **ha**) is a metric unit of land area equal to exactly **10,000 square meters**. It is a square with sides of 100 meters. One hectare is about **2.47105 acres** or 107,639 square feet.
 
-Hectares are universally used across agriculture, forestry, real estate, and municipal land planning to express large land parcel areas.
+### Hectare conversion table
 
----
+| Hectares (ha) | Square meters (m²) | Acres (ac) | Square feet (sq ft) | Square kilometers (km²) |
+| ---: | ---: | ---: | ---: | ---: |
+| 0.1 | 1,000 | 0.247105 | 10,763.9 | 0.001 |
+| 0.5 | 5,000 | 1.23553 | 53,819.6 | 0.005 |
+| 1 | 10,000 | 2.47105 | 107,639 | 0.01 |
+| 2 | 20,000 | 4.94211 | 215,278 | 0.02 |
+| 5 | 50,000 | 12.3553 | 538,196 | 0.05 |
+| 10 | 100,000 | 24.7105 | 1,076,391 | 0.1 |
 
-### Quick Hectare Conversion Reference Table
+### How to convert hectares
 
-Use this reference table for instant conversions between hectares, acres, square meters, and square feet:
+- **Hectares to square meters:** multiply by 10,000
+- **Hectares to acres:** multiply by 2.47105
+- **Hectares to square kilometers:** divide by 100
+- **Acres to hectares:** multiply by 0.404686
 
-| Hectares (ha) | Acres (ac) | Square Meters ($m^2$) | Square Feet (sq ft) |
-| :--- | :--- | :--- | :--- |
-| **0.1 ha** | 0.2471 | 1,000 | 10,763.9 |
-| **0.5 ha** | 1.2355 | 5,000 | 53,819.5 |
-| **1 ha** | 2.4711 | 10,000 | 107,639 |
-| **2 ha** | 4.9421 | 20,000 | 215,278 |
-| **5 ha** | 12.3553 | 50,000 | 538,195 |
-| **10 ha** | 24.7105 | 100,000 | 1,076,391 |
+**Example:** a farm of 4.5 hectares in acres:
 
----
+$$
+4.5 \text{ ha} \times 2.47105 \text{ acres/ha} \approx 11.12 \text{ acres}
+$$
 
-### History and Etymology
+### How big is one hectare?
 
-The word **hectare** was created in France in 1795 by combining the Greek prefix *hecto-* (meaning 100) with *are* (the metric unit for $100 \text{ } m^2$). Therefore, 1 hectare equals 100 *ares* ($100 \times 100 = 10,000 \text{ } m^2$).
+- **Soccer pitch:** one hectare is about 1.4 pitches of 105 m × 68 m.
+- **Square block:** a block of 100 m × 100 m is exactly one hectare.
+- **Acre:** one hectare is almost two and a half acres.
 
----
+### Where the hectare is used
 
-### How to Calculate Hectare Conversions (Formulas & Examples)
+Most countries use hectares for farms, forests and city planning. The name was created in France in 1795 from *hecto* (100) and *are* (100 m²). The hectare is not an SI unit itself, but it is accepted for use together with SI units.
 
-- **Hectares to Acres:** $\text{Acres} = \text{Hectares} \times 2.47105$
-- **Hectares to Square Meters:** $\text{Square Meters} = \text{Hectares} \times 10,000$
-- **Acres to Hectares:** $\text{Hectares} = \text{Acres} \times 0.404686$
+### Frequently asked questions
 
-#### Calculation Example:
-If an agricultural farm measures **4.5 hectares**, calculate the equivalent land size in acres:
+#### Is a hectare bigger than an acre?
+Yes. One hectare is about 2.47105 acres.
 
-$$\text{Land Area in Acres} = 4.5 \text{ ha} \times 2.47105 \approx 11.12 \text{ acres}$$
+#### How many hectares are in a square kilometer?
+Exactly 100 hectares.
 
----
+#### How many cents are in one hectare?
+One hectare is about 247.105 cents, the unit used in South India.
 
-### Spatial Visualization of 1 Hectare
-- **Soccer Pitch:** 1 hectare is approximately equal to **1.4 European international soccer fields**.
-- **City Blocks:** 1 hectare is roughly equivalent to a small square city block ($100 \text{ meters} \times 100 \text{ meters}$).
+### Related area converters
 
----
-
-### Frequently Asked Questions (FAQs)
-
-#### 1. How many acres are in 1 hectare?
-One hectare equals approximately 2.471 acres.
-
-#### 2. How many square meters make 1 hectare?
-One hectare equals exactly 10,000 square meters.
-
-#### 3. What is the symbol for hectare?
-The official international symbol for hectare is **ha**.
-
-#### 4. Is a hectare bigger than an acre?
-Yes. 1 hectare ($2.471 \text{ acres}$) is more than double the size of 1 acre.
+- [Hectare to acre](https://www.inayam.co/unit-converter/area/hectare-to-acre)
+- [Hectare to square meter](https://www.inayam.co/unit-converter/area/hectare-to-square_meter)
+- [Hectare to square foot](https://www.inayam.co/unit-converter/area/hectare-to-square_foot)
+- [Hectare to cent](https://www.inayam.co/unit-converter/area/hectare-to-cent)

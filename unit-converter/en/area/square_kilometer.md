@@ -1,81 +1,57 @@
-## Square Kilometer (sq km) Measurement Guide & Area Converter
+## Square kilometer (km²): size, conversions and examples
 
-### Definition
-The **square kilometer** (symbol: **sq km** or **$\text{km}^2$**) is an SI metric unit of surface area equal to the area of a square with sides measuring **1 kilometer** ($1,000 \text{ meters}$).
+A **square kilometer** (symbol **km²**) is the area of a square with sides of one kilometer. It equals exactly **1,000,000 square meters** or **100 hectares**, and about **0.386102 square miles**. It is used for cities, lakes, forests and countries.
 
-One square kilometer equals exactly **1,000,000 square meters** ($10^6 \text{ m}^2$), **100 hectares**, or approximately **0.3861 square miles**. Square kilometers are used globally to quantify geographic country sizes, city administrative land areas, national park boundaries, forest coverage, and lake surface areas.
+### Square kilometer conversion table
 
----
+| Square kilometers (km²) | Square miles (sq mi) | Hectares (ha) | Acres (ac) | Square nautical miles (nmi²) |
+| ---: | ---: | ---: | ---: | ---: |
+| 1 | 0.386102 | 100 | 247.105 | 0.291553 |
+| 5 | 1.93051 | 500 | 1,235.53 | 1.45777 |
+| 10 | 3.86102 | 1,000 | 2,471.05 | 2.91553 |
+| 50 | 19.3051 | 5,000 | 12,355.3 | 14.5777 |
+| 100 | 38.6102 | 10,000 | 24,710.5 | 29.1553 |
+| 1,000 | 386.102 | 100,000 | 247,105 | 291.553 |
 
-### Quick Square Kilometer Area Conversion Reference Table
+### How to convert square kilometers
 
-Search engines frequently feature area reference tables in search snippets:
+- **km² to square miles:** multiply by 0.386102
+- **km² to hectares:** multiply by 100
+- **km² to acres:** multiply by 247.105
+- **km² to square nautical miles:** divide by 3.429904
 
-| Square Kilometers (km²) | Square Miles (sq mi) | Hectares (ha) | Acres | Square Meters (m²) |
-| :--- | :--- | :--- | :--- | :--- |
-| **1 km²** | 0.38610 | 100.0 | 247.105 | 1,000,000 |
-| **5 km²** | 1.93051 | 500.0 | 1,235.53 | 5,000,000 |
-| **10 km²** | 3.86102 | 1,000.0 | 2,471.05 | 10,000,000 |
-| **50 km² (City Area)**| 19.3051 | 5,000.0 | 12,355.3 | 50,000,000 |
-| **100 km²** | 38.6102 | 10,000.0| 24,710.5 | 100,000,000 |
+**Example:** a national park of 250 km² in square miles and hectares:
 
----
+$$
+250 \text{ km}^2 \times 0.386102 \text{ sq mi/km}^2 \approx 96.53 \text{ sq mi}
+$$
 
-### How to Calculate Square Kilometer Conversions (Formulas & Examples)
+$$
+250 \text{ km}^2 \times 100 \text{ ha/km}^2 = 25{,}000 \text{ ha}
+$$
 
-To convert between square kilometers and imperial or metric area units:
+### How big is one square kilometer?
 
-- **Square Kilometers to Square Miles:** $\text{sq mi} = \text{km}^2 \times 0.38610216$
-- **Square Kilometers to Hectares:** $\text{Hectares} = \text{km}^2 \times 100$
-- **Square Kilometers to Acres:** $\text{Acres} = \text{km}^2 \times 247.10538$
-- **Square Miles to Square Kilometers:** $\text{km}^2 = \text{sq mi} \times 2.58998811$
+- About 140 soccer pitches of 105 m × 68 m
+- About 187 American football fields, with end zones
+- A walk around a square of this size is 4 km
 
-#### Calculation Example:
-If a national park covers an area of **250 square kilometers**, convert the area to square miles and hectares:
+The surface of the Earth is about 510 million km². About 149 million km² of it is land.
 
-1. **Square Miles Conversion:**  
-   $$250 \text{ km}^2 \times 0.386102 \text{ sq mi/km}^2 \approx 96.53 \text{ square miles}$$
+### Frequently asked questions
 
-2. **Hectares Conversion:**  
-   $$250 \text{ km}^2 \times 100 \text{ ha/km}^2 = 25,000 \text{ hectares}$$
+#### Why is 1 km² equal to 1,000,000 m² and not 1,000?
+Each side is 1,000 meters long. The area is 1,000 × 1,000 = 1,000,000 m².
 
----
+#### How many square kilometers are in a square mile?
+About 2.58999 km².
 
-### Key Metric Ratio: 1 km² = 100 Hectares = 1,000,000 m²
-Because $1 \text{ km} = 1,000 \text{ m}$, a $1 \text{ km} \times 1 \text{ km}$ area grid equals $1,000 \times 1,000 = 1,000,000 \text{ m}^2$. Since $1 \text{ hectare} = 10,000 \text{ m}^2$, $1 \text{ km}^2 = 100 \text{ hectares}$.
+#### How can I estimate square miles from km² in my head?
+Multiply by 0.4. For 50 km² this gives 20 square miles. The exact result is about 19.3051.
 
----
+### Related area converters
 
-### Related Area Unit Converters
-Convert surface area metrics across international standards:
-- [Square Mile (sq mi) Converter](https://www.inayam.co/unit-converter/area/square_mile) – Convert square miles to square kilometers.
-- [Hectare (ha) Converter](https://www.inayam.co/unit-converter/area/hectare) – Convert hectares to square kilometers.
-- [Acre Converter](https://www.inayam.co/unit-converter/area/acre) – Convert acres to square kilometers.
-
----
-
-### Frequently Asked Questions (FAQs)
-
-#### 1. How many square miles are in 1 square kilometer?
-One square kilometer equals approximately **0.386102 square miles**.
-
-#### 2. How many hectares are in 1 square kilometer?
-There are exactly **100 hectares** in 1 square kilometer.
-
-#### 3. How many acres are in 1 square kilometer?
-One square kilometer equals approximately **247.105 acres**.
-
-#### 4. How many square meters are in 1 square kilometer?
-There are exactly **1,000,000 square meters** ($10^6 \text{ m}^2$) in 1 square kilometer.
-
-#### 5. How many square kilometers are in 1 square mile?
-One square mile equals approximately **2.589988 square kilometers**.
-
-#### 6. How do I convert km² to square miles mentally?
-Multiply by 0.4. For example, $50 \text{ km}^2 \times 0.4 \approx 20 \text{ sq mi}$ (exact is $19.31 \text{ sq mi}$).
-
-#### 7. What is the surface area of Earth in square kilometers?
-The total surface area of Earth is approximately **510 million square kilometers** (with ~149 million km² of land and ~361 million km² of oceans).
-
-#### 8. How many football fields fit in 1 square kilometer?
-Since an official American football field (including end zones) is $\approx 0.00535 \text{ km}^2$, 1 square kilometer holds approximately **187 football fields**.
+- [Square kilometer to square mile](https://www.inayam.co/unit-converter/area/square_kilometer-to-square_mile)
+- [Square kilometer to hectare](https://www.inayam.co/unit-converter/area/square_kilometer-to-hectare)
+- [Square kilometer to acre](https://www.inayam.co/unit-converter/area/square_kilometer-to-acre)
+- [Square kilometer to square nautical mile](https://www.inayam.co/unit-converter/area/square_kilometer-to-square_nautical_mile)
