@@ -6,9 +6,11 @@ Circular velocity, denoted as circ/s, refers to the speed at which an object tra
 ### Standardization
 Circular velocity is standardized in terms of angular speed, which is measured in radians per second. This standardization allows for consistent calculations across various scientific and engineering disciplines. The relationship between linear velocity and circular velocity can be expressed through the formula: 
 
-\[ v = r \cdot \omega \]
+$$
+v = r \cdot \omega
+$$
 
-where \( v \) is the linear velocity, \( r \) is the radius of the circular path, and \( \omega \) is the angular velocity in radians per second.
+where $v$ is the linear velocity, $r$ is the radius of the circular path, and $\omega$ is the angular velocity in radians per second.
 
 ### History and Evolution
 The concept of circular velocity has evolved significantly since its inception. Ancient Greek philosophers like Aristotle laid the groundwork for understanding motion, but it wasn't until the Renaissance that scientists like Galileo and Newton formalized the principles of motion and gravitation. Today, circular velocity is a fundamental aspect of modern physics, impacting fields such as astronomy, engineering, and robotics.
@@ -17,7 +19,9 @@ The concept of circular velocity has evolved significantly since its inception. 
 To illustrate the use of circular velocity, consider a car traveling around a circular track with a radius of 50 meters at a speed of 10 meters per second. The angular velocity can be calculated as follows:
 
 1. **Calculate Angular Velocity**:
-   \[ \omega = \frac{v}{r} = \frac{10 \, \text{m/s}}{50 \, \text{m}} = 0.2 \, \text{rad/s} \]
+   $$
+   \omega = \frac{v}{r} = \frac{10 \, \text{m/s}}{50 \, \text{m}} = 0.2 \, \text{rad/s}
+   $$
 
 This example highlights how circular velocity is derived from linear speed and radius, providing a practical application for users.
 
@@ -45,7 +49,7 @@ To use the Circular Velocity tool effectively, follow these steps:
    Circular velocity is the speed at which an object moves along a circular path, measured in circ/s.
 
 2. **How is circular velocity calculated?**
-   Circular velocity can be calculated using the formula \( v = r \cdot \omega \), where \( r \) is the radius and \( \omega \) is the angular velocity.
+   Circular velocity can be calculated using the formula $v = r \cdot \omega$, where $r$ is the radius and $\omega$ is the angular velocity.
 
 3. **What units are used for circular velocity?**
    Circular velocity is typically expressed in circ/s, which represents the number of complete revolutions per second.

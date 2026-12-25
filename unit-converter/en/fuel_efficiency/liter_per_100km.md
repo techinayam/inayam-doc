@@ -9,7 +9,7 @@ Unlike distance-per-volume metrics ($\text{km/L}$ or $\text{MPG}$), L/100 km mea
 
 ### Quick L/100 km Fuel Consumption Reference Table
 
-Search engines frequently feature fuel economy reference tables in search snippets:
+Use this table for quick conversions:
 
 | Fuel Consumption (L/100 km) | Kilometers per Liter (km/L) | US Miles per Gallon (US MPG) | UK Imperial Miles per Gallon (imp mpg) | Fuel Economy Category |
 | :--- | :--- | :--- | :--- | :--- |
@@ -50,9 +50,9 @@ L/100 km is a linear unit that directly reflects fuel costs and carbon emissions
 
 ### Related Fuel Economy Converters
 Convert fuel consumption metrics across international standards:
-- [Kilometer per Liter (km/L) Converter](https://www.inayam.co/unit-converter/fuel_efficiency/kilometer_per_liter) – Convert L/100 km to km/L.
-- [Mile per Gallon (MPG) Converter](https://www.inayam.co/unit-converter/fuel_efficiency/mile_per_gallon) – Convert L/100 km to MPG.
-- [Liter (L) Converter](https://www.inayam.co/unit-converter/volume/liter) – Convert fuel volume.
+- [Kilometer per Liter (km/L) Converter](https://www.inayam.co/unit-converter/fuel_efficiency_volume/kilometers_per_liter-to-miles_per_gallon) – Convert L/100 km to km/L.
+- [Mile per Gallon (MPG) Converter](https://www.inayam.co/unit-converter/fuel_efficiency_volume/miles_per_gallon-to-kilometers_per_liter) – Convert L/100 km to MPG.
+- [Liter (L) Converter](https://www.inayam.co/unit-converter/volume/liter-to-cubic_meter) – Convert fuel volume.
 
 ---
 

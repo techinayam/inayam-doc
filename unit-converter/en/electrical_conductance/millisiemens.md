@@ -11,9 +11,9 @@ The concept of electrical conductance was introduced in the late 19th century, c
 
 ### Example Calculation
 To convert conductance from siemens to millisiemens, simply multiply the value in siemens by 1,000. For instance, if you have a conductance of 0.05 S, the conversion to millisiemens would be:
-\[ 
-0.05 \, S \times 1000 = 50 \, mS 
-\]
+$$
+0.05 \, S \times 1000 = 50 \, mS
+$$
 
 ### Use of the Units
 Millisiemens is commonly used in various applications, including:

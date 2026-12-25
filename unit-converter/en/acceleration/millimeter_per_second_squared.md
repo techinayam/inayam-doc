@@ -12,13 +12,13 @@ The concept of acceleration has been studied since the time of Galileo in the 16
 ### Example Calculation
 To illustrate how to use the millimeter per second squared unit, consider a scenario where a car accelerates from rest to a speed of 60 km/h in 5 seconds. First, convert the speed to millimeters per second (60 km/h = 16,666.67 mm/s). The acceleration can be calculated using the formula:
 
-\[ 
-\text{Acceleration} = \frac{\text{Change in Velocity}}{\text{Time}} 
-\]
+$$
+\text{Acceleration} = \frac{\text{Change in Velocity}}{\text{Time}}
+$$
 
-\[ 
-\text{Acceleration} = \frac{16,666.67 \text{ mm/s} - 0 \text{ mm/s}}{5 \text{ s}} = 3,333.33 \text{ mm/s}² 
-\]
+$$
+\text{Acceleration} = \frac{16{,}666.67 \text{ mm/s} - 0 \text{ mm/s}}{5 \text{ s}} = 3{,}333.33 \text{ mm/s}²
+$$
 
 ### Use of the Units
 Millimeter per second squared is commonly used in various applications, including:

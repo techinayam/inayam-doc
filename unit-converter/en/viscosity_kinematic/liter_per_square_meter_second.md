@@ -18,11 +18,15 @@ The concept of viscosity dates back to the early 19th century, with significant 
 
 To illustrate the use of the Kinematic Viscosity Converter, consider a fluid with a dynamic viscosity of 0.89 Pa·s and a density of 800 kg/m³. The kinematic viscosity can be calculated using the formula:
 
-\[ \text{Kinematic Viscosity} (ν) = \frac{\text{Dynamic Viscosity} (μ)}{\text{Density} (ρ)} \]
+$$
+\text{Kinematic Viscosity} (ν) = \frac{\text{Dynamic Viscosity} (μ)}{\text{Density} (ρ)}
+$$
 
 Substituting the values:
 
-\[ ν = \frac{0.89 \, \text{Pa·s}}{800 \, \text{kg/m³}} = 0.0011125 \, \text{m²/s} \]
+$$
+ν = \frac{0.89 \, \text{Pa·s}}{800 \, \text{kg/m³}} = 0.0011125 \, \text{m²/s}
+$$
 
 This value can then be converted to L/m²·s using the Kinematic Viscosity Converter tool.
 

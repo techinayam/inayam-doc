@@ -11,10 +11,14 @@ The concept of exposure has evolved significantly since the early 20th century w
 
 ### Example Calculation
 To calculate exposure, one can use the formula:
-\[ \text{Exposure (C/kg)} = \frac{\text{Charge (C)}}{\text{Mass of air (kg)}} \]
+$$
+\text{Exposure (C/kg)} = \frac{\text{Charge (C)}}{\text{Mass of air (kg)}}
+$$
 
 For example, if a radiation source emits a charge of 0.1 C in 1 kg of air, the exposure would be:
-\[ \text{Exposure} = \frac{0.1 \text{ C}}{1 \text{ kg}} = 0.1 \text{ C/kg} \]
+$$
+\text{Exposure} = \frac{0.1 \text{ C}}{1 \text{ kg}} = 0.1 \text{ C/kg}
+$$
 
 ### Use of the Units
 Exposure is primarily used in fields such as medical imaging, radiation therapy, and nuclear safety. It helps professionals assess the potential risks associated with radiation exposure and implement appropriate safety measures. Understanding exposure levels is essential for maintaining health and safety standards in environments where radiation is present.

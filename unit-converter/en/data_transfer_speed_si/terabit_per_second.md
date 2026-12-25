@@ -12,7 +12,9 @@ The concept of measuring data transfer speeds has evolved significantly since th
 ### Example Calculation
 To illustrate the use of terabits per second, consider a scenario where a data center needs to transfer a 1 terabyte (TB) file. Since 1 byte equals 8 bits, the file size in bits is 8 terabits. If the transfer speed is 1 Tbps, the time taken to transfer the file would be:
 
-\[ \text{Time} = \frac{\text{File Size}}{\text{Transfer Speed}} = \frac{8 \text{ Tb}}{1 \text{ Tbps}} = 8 \text{ seconds} \]
+$$
+\text{Time} = \frac{\text{File Size}}{\text{Transfer Speed}} = \frac{8 \text{ Tb}}{1 \text{ Tbps}} = 8 \text{ seconds}
+$$
 
 ### Use of the Units
 The terabit per second is widely used in various applications, including:

@@ -12,8 +12,12 @@ The concept of the foot-pound dates back to the early days of mechanical enginee
 ### Example Calculation
 To illustrate the use of the foot-pound, consider a scenario where a force of 10 pounds is applied over a distance of 5 feet. The energy expended can be calculated as follows:
 
-\[ \text{Energy (ft·lb)} = \text{Force (lb)} \times \text{Distance (ft)} \]
-\[ \text{Energy} = 10 \, \text{lb} \times 5 \, \text{ft} = 50 \, \text{ft·lb} \]
+$$
+\text{Energy (ft·lb)} = \text{Force (lb)} \times \text{Distance (ft)}
+$$
+$$
+\text{Energy} = 10 \, \text{lb} \times 5 \, \text{ft} = 50 \, \text{ft·lb}
+$$
 
 ### Use of the Units
 Foot-pounds are commonly used in various applications, including:

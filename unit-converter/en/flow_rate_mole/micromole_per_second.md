@@ -12,7 +12,9 @@ The concept of measuring chemical quantities dates back to the early 19th centur
 ### Example Calculation
 To illustrate the use of micromoles per second, consider a chemical reaction where 0.5 moles of a reactant are consumed over a period of 10 seconds. The flow rate can be calculated as follows:
 
-\[ \text{Flow Rate (µmol/s)} = \frac{0.5 \text{ moles} \times 1,000,000 \text{ µmol/mole}}{10 \text{ seconds}} = 50,000 \text{ µmol/s} \]
+$$
+\text{Flow Rate (µmol/s)} = \frac{0.5 \text{ moles} \times 1{,}000{,}000 \text{ µmol/mole}}{10 \text{ seconds}} = 50{,}000 \text{ µmol/s}
+$$
 
 ### Use of the Units
 Micromoles per second are commonly used in various scientific fields, including:

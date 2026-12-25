@@ -12,7 +12,9 @@ The concept of measuring liquid flow rates dates back centuries, with early appl
 ### Example Calculation
 To illustrate the use of the drop per second metric, consider a scenario where a dropper dispenses 10 drops in 5 seconds. To calculate the flow rate in drops per second, divide the total drops by the time in seconds:
 
-\[ \text{Flow Rate} = \frac{10 \text{ drops}}{5 \text{ seconds}} = 2 \text{ drop/s} \]
+$$
+\text{Flow Rate} = \frac{10 \text{ drops}}{5 \text{ seconds}} = 2 \text{ drop/s}
+$$
 
 ### Use of the Units
 The drop per second unit is widely used in various applications, including:

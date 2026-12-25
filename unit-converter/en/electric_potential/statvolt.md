@@ -14,9 +14,9 @@ The concept of electric potential has evolved significantly since the early days
 ### Example Calculation
 To illustrate the functionality of StatVolt, consider converting 100 volts to statvolts. Using the conversion factor, 1 volt is equivalent to approximately 299.79 statvolts. Therefore, 100 volts can be converted as follows:
 
-\[ 
-100 \text{ V} \times 299.79 \text{ statV/V} = 29,979 \text{ statV} 
-\]
+$$
+100 \text{ V} \times 299.79 \text{ statV/V} = 29{,}979 \text{ statV}
+$$
 
 ### Use of the Units
 Understanding electric potential is vital in various fields, including electronics, telecommunications, and energy management. The StatVolt tool facilitates the conversion of electric potential units, making it easier for professionals and students to communicate and analyze electrical data effectively.

@@ -11,13 +11,13 @@ The yard has a rich history, dating back to the Anglo-Saxon period. It was origi
 
 ### Example Calculation
 To convert 10 yards per second to miles per hour, you can use the following formula:
-\[ 
-\text{Velocity in mph} = \text{Velocity in yd/s} \times 0.681818 
-\]
+$$
+\text{Velocity in mph} = \text{Velocity in yd/s} \times 0.681818
+$$
 So, for 10 yd/s:
-\[ 
-10 \, \text{yd/s} \times 0.681818 \approx 6.82 \, \text{mph} 
-\]
+$$
+10 \, \text{yd/s} \times 0.681818 \approx 6.82 \, \text{mph}
+$$
 
 ### Use of the Units
 The yard per second is particularly useful in sports, such as football and track events, where distances are often measured in yards. It can also be applied in engineering contexts where materials are moved or processed over short distances.

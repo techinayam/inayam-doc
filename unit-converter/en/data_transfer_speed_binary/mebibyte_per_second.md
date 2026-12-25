@@ -12,7 +12,9 @@ The term "mebibyte" was introduced in 1998 as part of an effort to standardize d
 ### Example Calculation
 To illustrate the use of the mebibyte per second, consider a file that is 100 MiB in size. If it takes 10 seconds to transfer this file, the data transfer speed can be calculated as follows:
 
-\[ \text{Speed} = \frac{\text{File Size}}{\text{Transfer Time}} = \frac{100 \text{ MiB}}{10 \text{ seconds}} = 10 \text{ MiB/s} \]
+$$
+\text{Speed} = \frac{\text{File Size}}{\text{Transfer Time}} = \frac{100 \text{ MiB}}{10 \text{ seconds}} = 10 \text{ MiB/s}
+$$
 
 ### Use of the Units
 Mebibyte per second is commonly used in scenarios involving data transfer rates, such as internet speeds, file downloads, and data streaming. It provides a more precise measurement for users and professionals in the tech industry who require accurate data transfer metrics.

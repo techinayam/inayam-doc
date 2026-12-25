@@ -11,13 +11,13 @@ The concept of measuring body temperature dates back to the early 17th century w
 
 ### Example Calculation
 To convert a temperature from Fahrenheit to Celsius, you can use the formula:
-\[ 
-°C = (°F - 32) \times \frac{5}{9} 
-\]
+$$
+°C = (°F - 32) \times \frac{5}{9}
+$$
 For example, if a person's temperature is 100°F, the conversion to Celsius would be:
-\[ 
-°C = (100 - 32) \times \frac{5}{9} \approx 37.78°C 
-\]
+$$
+°C = (100 - 32) \times \frac{5}{9} \approx 37.78°C
+$$
 
 ### Use of the Units
 Understanding and converting normal human temperature is essential in various fields, including healthcare, sports medicine, and research. It helps in monitoring patient health, assessing fitness levels, and conducting scientific studies related to human physiology.
@@ -41,7 +41,7 @@ To use the Normal Human Temperature Converter tool, follow these simple steps:
 The normal human body temperature is approximately 37°C (98.6°F), but it can vary slightly among individuals.
 
 **2. How do I convert Fahrenheit to Celsius?**  
-To convert Fahrenheit to Celsius, use the formula: \( °C = (°F - 32) \times \frac{5}{9} \).
+To convert Fahrenheit to Celsius, use the formula: $°C = (°F - 32) \times \frac{5}{9}$.
 
 **3. Why is it important to monitor body temperature?**  
 Monitoring body temperature is crucial for detecting fevers or hypothermia, which can indicate underlying health issues.

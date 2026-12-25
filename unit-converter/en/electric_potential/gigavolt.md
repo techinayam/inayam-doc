@@ -11,9 +11,9 @@ The concept of electric potential has evolved significantly since the discovery 
 
 ### Example Calculation
 To convert gigavolts to volts, simply multiply by 1,000,000,000. For instance, if you have 2 GV:
-\[ 
-2 \text{ GV} = 2 \times 1,000,000,000 \text{ V} = 2,000,000,000 \text{ V} 
-\]
+$$
+2 \text{ GV} = 2 \times 1{,}000{,}000{,}000 \text{ V} = 2{,}000{,}000{,}000 \text{ V}
+$$
 
 ### Use of the Units
 Gigavolts are primarily used in high-energy physics experiments, electrical power generation, and transmission systems. They are crucial for understanding the behavior of electrical systems under extreme conditions, such as those found in particle accelerators or high-voltage power lines.

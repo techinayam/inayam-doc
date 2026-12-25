@@ -11,9 +11,9 @@ The concept of power measurement has evolved significantly since the late 19th c
 
 ### Example Calculation
 To illustrate the use of watt hour per second, consider a device that consumes 100 watt-hours of energy in one hour. To find the power in Wh/s, divide the total energy by the time in seconds:
-\[ 
-\text{Power (Wh/s)} = \frac{100 \text{ Wh}}{3600 \text{ s}} \approx 0.0278 \text{ Wh/s} 
-\]
+$$
+\text{Power (Wh/s)} = \frac{100 \text{ Wh}}{3600 \text{ s}} \approx 0.0278 \text{ Wh/s}
+$$
 This calculation shows that the device consumes approximately 0.0278 watt hours of energy per second.
 
 ### Use of the Units

@@ -12,11 +12,15 @@ The concept of neutron flux emerged alongside the discovery of neutrons in 1932 
 ### Example Calculation
 To calculate neutron flux, you can use the formula:
 
-\[ \text{Neutron Flux} = \frac{\text{Number of Neutrons}}{\text{Area} \times \text{Time}} \]
+$$
+\text{Neutron Flux} = \frac{\text{Number of Neutrons}}{\text{Area} \times \text{Time}}
+$$
 
 For instance, if 1,000 neutrons pass through an area of 1 cm² in 1 second, the neutron flux would be:
 
-\[ \text{Neutron Flux} = \frac{1000 \text{ neutrons}}{1 \text{ cm}² \times 1 \text{ s}} = 1000 \text{ n/cm}²/\text{s} \]
+$$
+\text{Neutron Flux} = \frac{1000 \text{ neutrons}}{1 \text{ cm}² \times 1 \text{ s}} = 1000 \text{ n/cm}²/\text{s}
+$$
 
 ### Use of the Units
 Neutron flux is widely used in nuclear reactors, radiation therapy for cancer treatment, and radiation protection assessments. Understanding neutron flux levels is vital for ensuring the safety of personnel working in environments with potential neutron exposure and for optimizing the effectiveness of radiation treatments.

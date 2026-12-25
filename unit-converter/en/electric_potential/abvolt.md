@@ -12,9 +12,13 @@ The abvolt was introduced in the late 19th century when scientists were developi
 ### Example Calculation
 To illustrate the use of the abvolt, consider a scenario where you have a circuit with a resistance of 2 ohms and a current of 3 abamperes. The potential difference (V) can be calculated using Ohm's Law:
 
-\[ V (abV) = I (abA) \times R (Ω) \]
+$$
+V (abV) = I (abA) \times R (Ω)
+$$
 
-\[ V = 3 \, abA \times 2 \, Ω = 6 \, abV \]
+$$
+V = 3 \, abA \times 2 \, Ω = 6 \, abV
+$$
 
 ### Use of the Units
 The abvolt is primarily used in academic and research settings where the CGS system is still in use. It is essential for calculations involving electric potential in specific scientific studies and experiments.

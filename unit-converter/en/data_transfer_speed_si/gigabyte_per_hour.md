@@ -12,9 +12,13 @@ The concept of measuring data transfer speeds has evolved alongside advancements
 ### Example Calculation
 To illustrate how to calculate data transfer speed in gigabytes per hour, consider a scenario where a file of 10 gigabytes is downloaded in 2 hours. The calculation would be:
 
-\[ \text{Speed (GB/h)} = \frac{\text{Total Data (GB)}}{\text{Time (h)}} \]
+$$
+\text{Speed (GB/h)} = \frac{\text{Total Data (GB)}}{\text{Time (h)}}
+$$
 
-\[ \text{Speed (GB/h)} = \frac{10 \text{ GB}}{2 \text{ h}} = 5 \text{ GB/h} \]
+$$
+\text{Speed (GB/h)} = \frac{10 \text{ GB}}{2 \text{ h}} = 5 \text{ GB/h}
+$$
 
 ### Use of the Units
 The gigabyte per hour unit is widely used in various applications, including:

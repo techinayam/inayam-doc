@@ -12,7 +12,9 @@ The concept of density has been studied since ancient times, with Archimedes bei
 ### Example Calculation
 To illustrate how to use the grams per cubic centimeter tool, consider a substance with a mass of 50 grams occupying a volume of 10 cubic centimeters. The density can be calculated as follows:
 
-\[ \text{Density (g/cm³)} = \frac{\text{Mass (g)}}{\text{Volume (cm³)}} = \frac{50 \text{ g}}{10 \text{ cm³}} = 5 \text{ g/cm³} \]
+$$
+\text{Density (g/cm³)} = \frac{\text{Mass (g)}}{\text{Volume (cm³)}} = \frac{50 \text{ g}}{10 \text{ cm³}} = 5 \text{ g/cm³}
+$$
 
 ### Use of the Units
 Grams per cubic centimeter is commonly used to express the density of liquids and solids. It is particularly useful in fields such as chemistry for calculating concentrations, in engineering for material selection, and in environmental science for assessing pollutant concentrations in water.

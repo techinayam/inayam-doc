@@ -18,7 +18,9 @@ The concept of measuring substances in moles was introduced in the early 20th ce
 
 To illustrate the use of nmol/s, consider a scenario where a chemical reaction produces 500 nmol of a substance every 5 seconds. To find the flow rate in nmol/s, divide the total amount by the time:
 
-\[ \text{Flow Rate} = \frac{500 \, \text{nmol}}{5 \, \text{s}} = 100 \, \text{nmol/s} \]
+$$
+\text{Flow Rate} = \frac{500 \, \text{nmol}}{5 \, \text{s}} = 100 \, \text{nmol/s}
+$$
 
 ### Use of the Units
 

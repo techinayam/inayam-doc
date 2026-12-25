@@ -11,8 +11,12 @@ The concept of torque has been around for centuries, with its roots traceable to
 
 ### Example Calculation
 To illustrate the use of the foot-pound, consider a scenario where a wrench applies a force of 20 pounds at a distance of 2 feet from the pivot point. The torque can be calculated as follows:
-\[ \text{Torque (ft·lb)} = \text{Force (lb)} \times \text{Distance (ft)} \]
-\[ \text{Torque} = 20 \, \text{lb} \times 2 \, \text{ft} = 40 \, \text{ft·lb} \]
+$$
+\text{Torque (ft·lb)} = \text{Force (lb)} \times \text{Distance (ft)}
+$$
+$$
+\text{Torque} = 20 \, \text{lb} \times 2 \, \text{ft} = 40 \, \text{ft·lb}
+$$
 
 ### Use of the Units
 The foot-pound is extensively utilized in various applications, including:

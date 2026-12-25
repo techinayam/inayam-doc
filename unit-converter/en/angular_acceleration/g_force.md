@@ -12,7 +12,9 @@ The concept of g-force has evolved significantly since its inception. Initially 
 ### Example Calculation
 To illustrate how g-force is calculated, consider an object accelerating at 19.62 m/s². To convert this acceleration into g-force:
 
-\[ \text{g-force} = \frac{\text{acceleration}}{g} = \frac{19.62 \, \text{m/s}²}{9.81 \, \text{m/s}²} = 2 \, g \]
+$$
+\text{g-force} = \frac{\text{acceleration}}{g} = \frac{19.62 \, \text{m/s}²}{9.81 \, \text{m/s}²} = 2 \, g
+$$
 
 This means the object experiences a force equivalent to twice the force of gravity.
 

@@ -9,7 +9,7 @@ Terabytes are used to measure external hard drive capacities, server backup arra
 
 ### Quick Terabyte Conversion Reference Table
 
-Search engines frequently feature data storage reference tables in search snippets:
+Use this table for quick conversions:
 
 | Terabytes (TB) | Gigabytes (GB) | Megabytes (MB) | Petabytes (PB) | Bytes (B) | Tebibytes (TiB) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -49,9 +49,9 @@ Drive manufacturers label hard drives using decimal SI units ($1 \text{ TB} = 1,
 
 ### Related Data Storage Converters
 Convert digital capacity metrics across standard units:
-- [Gigabyte (GB) Converter](https://www.inayam.co/unit-converter/data_storage_si/gigabyte) – Convert gigabytes to terabytes.
-- [Megabyte (MB) Converter](https://www.inayam.co/unit-converter/data_storage_si/megabyte) – Convert megabytes to terabytes.
-- [Petabyte (PB) Converter](https://www.inayam.co/unit-converter/data_storage_si/petabyte) – Convert terabytes to petabytes.
+- [Gigabyte (GB) Converter](https://www.inayam.co/unit-converter/data_storage_si/gigabyte-to-terabyte) – Convert gigabytes to terabytes.
+- [Megabyte (MB) Converter](https://www.inayam.co/unit-converter/data_storage_si/megabyte-to-terabyte) – Convert megabytes to terabytes.
+- [Petabyte (PB) Converter](https://www.inayam.co/unit-converter/data_storage_si/petabyte-to-terabyte) – Convert terabytes to petabytes.
 
 ---
 

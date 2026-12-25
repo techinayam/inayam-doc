@@ -45,19 +45,13 @@ To use the **Liter per Second (L/s)** converter effectively:
 
 ### Frequently Asked Questions (FAQs)
 
-**1. What is the conversion of 100 miles to km?**  
-100 miles is approximately 160.93 kilometers.
+**1. How long does it take to fill a tank?**  
+Divide the size of the tank in liters by the flow in L/s. A tank of 1,000 liters at 2 L/s takes 500 seconds, which is a little over 8 minutes.
 
-**2. How do I convert bar to pascal?**  
-To convert bar to pascal, multiply the value in bar by 100,000 (1 bar = 100,000 pascal).
+**2. How do I convert liter per second to cubic meter per hour?**  
+Multiply by 3.6. For example, 5 L/s = 18 m³/h.
 
-**3. What is the difference between a tonne and a kilogram?**  
-A tonne is equal to 1,000 kilograms.
-
-**4. How can I calculate the date difference?**  
-You can use our date difference calculator to find the number of days between two dates.
-
-**5. What is the conversion of 1 bar to pascal?**  
-1 bar is equal to 100,000 pascal.
+**3. How do I convert liter per second to gallon per minute?**  
+Multiply by 15.8503. For example, 5 L/s = 79.2516 gal/min.
 
 For more information and to access the Liter per Second (L/s) converter, visit [Inayam's Flow Rate Converter](https://www.inayam.co/unit-converter/flow_rate_volumetric). This tool is designed to enhance your understanding of flow rates and improve your calculations in various applications.

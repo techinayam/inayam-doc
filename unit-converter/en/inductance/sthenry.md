@@ -12,16 +12,20 @@ The concept of inductance dates back to the early 19th century when scientists l
 ### Example Calculation
 To illustrate the use of the sthenry, consider a circuit with an inductance of 2 sH. If the current through this inductor changes from 0 to 3 A in 2 seconds, the induced emf can be calculated using the formula:
 
-\[ \text{emf} = L \times \frac{\Delta I}{\Delta t} \]
+$$
+\text{emf} = L \times \frac{\Delta I}{\Delta t}
+$$
 
 Where:
-- \( L \) = inductance in sH (2 sH)
-- \( \Delta I \) = change in current (3 A)
-- \( \Delta t \) = change in time (2 s)
+- $L$ = inductance in sH (2 sH)
+- $\Delta I$ = change in current (3 A)
+- $\Delta t$ = change in time (2 s)
 
 Thus, the induced emf would be:
 
-\[ \text{emf} = 2 \, \text{sH} \times \frac{3 \, \text{A}}{2 \, \text{s}} = 3 \, \text{V} \]
+$$
+\text{emf} = 2 \, \text{sH} \times \frac{3 \, \text{A}}{2 \, \text{s}} = 3 \, \text{V}
+$$
 
 ### Use of the Units
 The sthenry is commonly used in electrical engineering, particularly in the design and analysis of inductors, transformers, and various electronic components. Understanding and converting inductance measurements can help engineers optimize circuit designs and improve performance.

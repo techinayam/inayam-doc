@@ -12,12 +12,12 @@ The concept of measuring light has evolved significantly over the years. Initial
 ### Example Calculation
 To convert lumens to daylight lumens, one might consider the following example: If a light source emits 800 lumens, and the daylight factor in the room is 0.5, the daylight lumens would be calculated as follows:
 
-\[ 
-\text{Daylight Lumens} = \text{Lumens} \times \text{Daylight Factor} 
-\]
-\[ 
-\text{Daylight Lumens} = 800 \, \text{lm} \times 0.5 = 400 \, \text{dL} 
-\]
+$$
+\text{Daylight Lumens} = \text{Lumens} \times \text{Daylight Factor}
+$$
+$$
+\text{Daylight Lumens} = 800 \, \text{lm} \times 0.5 = 400 \, \text{dL}
+$$
 
 ### Use of the Units
 Daylight lumens are essential in various applications, including architectural design, interior lighting, and energy efficiency assessments. By understanding how much light is available from both natural and artificial sources, users can make informed decisions about lighting setups that enhance visibility and comfort.

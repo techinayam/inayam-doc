@@ -12,7 +12,9 @@ The concept of measuring fuel efficiency has evolved significantly over the year
 ### Example Calculation
 To illustrate how to use the L/km metric, consider a vehicle that consumes 8 liters of fuel to travel 100 kilometers. To convert this to L/km, you would divide the total fuel consumed by the distance traveled:
 
-\[ \text{Fuel Efficiency (L/km)} = \frac{\text{Fuel Consumed (liters)}}{\text{Distance (km)}} = \frac{8 \text{ L}}{100 \text{ km}} = 0.08 \text{ L/km} \]
+$$
+\text{Fuel Efficiency (L/km)} = \frac{\text{Fuel Consumed (liters)}}{\text{Distance (km)}} = \frac{8 \text{ L}}{100 \text{ km}} = 0.08 \text{ L/km}
+$$
 
 ### Use of the Units
 The L/km unit is essential for various stakeholders, including car manufacturers, consumers, and environmentalists. It helps in assessing the environmental impact of vehicles, comparing different models, and making informed choices about fuel consumption. 

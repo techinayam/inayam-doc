@@ -11,9 +11,9 @@ The concept of force dates back to Sir Isaac Newton, who formulated the laws of 
 
 ### Example Calculation
 To illustrate the use of hectoNewtons, consider a scenario where a force of 500 newtons is applied. To convert this force into hectoNewtons, you would divide by 100:
-\[ 
-500 \, \text{N} \div 100 = 5 \, \text{hN} 
-\]
+$$
+500 \, \text{N} \div 100 = 5 \, \text{hN}
+$$
 This conversion is crucial for professionals who need to express forces in different units for clarity and precision.
 
 ### Use of the Units

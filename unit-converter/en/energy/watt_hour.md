@@ -11,8 +11,12 @@ The concept of energy measurement has evolved significantly since the introducti
 
 ### Example Calculation
 To illustrate the watt-hour, consider a light bulb rated at 60 watts. If it is used for 5 hours, the energy consumed can be calculated as follows:
-\[ \text{Energy (Wh)} = \text{Power (W)} \times \text{Time (h)} \]
-\[ \text{Energy (Wh)} = 60 \, \text{W} \times 5 \, \text{h} = 300 \, \text{Wh} \]
+$$
+\text{Energy (Wh)} = \text{Power (W)} \times \text{Time (h)}
+$$
+$$
+\text{Energy (Wh)} = 60 \, \text{W} \times 5 \, \text{h} = 300 \, \text{Wh}
+$$
 
 ### Use of the Units
 Watt-hours are crucial for consumers and businesses to understand their energy consumption. They help in comparing the energy efficiency of different appliances and in calculating electricity costs. Additionally, watt-hours are used in renewable energy applications, such as solar panels, to measure the energy generated.

@@ -11,9 +11,9 @@ The concept of electric potential was first introduced in the 18th century, with
 
 ### Example Calculation
 To convert volts to millivolts, simply multiply the voltage value by 1,000. For example, if you have a voltage of 0.5 volts, the conversion to millivolts would be:
-\[ 
-0.5 \, \text{V} \times 1000 = 500 \, \text{mV} 
-\]
+$$
+0.5 \, \text{V} \times 1000 = 500 \, \text{mV}
+$$
 
 ### Use of the Units
 Millivolts are commonly used in various applications, including:

@@ -9,7 +9,7 @@ In CSS and digital web design, **1 CSS pixel** is defined by the W3C as $\frac{1
 
 ### Quick Pixel Resolution Conversion Reference Table
 
-Search engines frequently feature resolution reference tables in search snippets:
+Use this table for quick conversions:
 
 | Display Standard | Resolution (Pixels) | Total Megapixels (MP) | Aspect Ratio | Screen Print Size at 300 DPI |
 | :--- | :--- | :--- | :--- | :--- |
@@ -52,9 +52,9 @@ For example, on an iPhone with a $3\times$ Retina display ($\text{DPR} = 3$), a 
 
 ### Related Resolution & Digital Unit Converters
 Convert digital display metrics across graphic design standards:
-- [Byte (B) Converter](https://www.inayam.co/unit-converter/data_storage_si/byte) – Convert image file sizes.
-- [Inch (in) Converter](https://www.inayam.co/unit-converter/length/inch) – Convert physical screen dimensions.
-- [Centimeter (cm) Converter](https://www.inayam.co/unit-converter/length/centimeter) – Convert print sizes.
+- [Byte (B) Converter](https://www.inayam.co/unit-converter/data_storage_si/byte-to-megabyte) – Convert image file sizes.
+- [Inch (in) Converter](https://www.inayam.co/unit-converter/length/inch-to-centimeter) – Convert physical screen dimensions.
+- [Centimeter (cm) Converter](https://www.inayam.co/unit-converter/length/centimeter-to-inch) – Convert print sizes.
 
 ---
 

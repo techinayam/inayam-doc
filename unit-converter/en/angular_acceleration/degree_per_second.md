@@ -12,9 +12,9 @@ The concept of measuring angles dates back to ancient civilizations, where the d
 ### Example Calculation
 To illustrate the use of degree per second, consider a wheel that completes one full rotation (360 degrees) in 2 seconds. The angular velocity can be calculated as follows:
 
-\[
+$$
 \text{Angular Velocity} = \frac{\text{Total Degrees}}{\text{Time in Seconds}} = \frac{360°}{2s} = 180°/s
-\]
+$$
 
 ### Use of the Units
 Degree per second is widely used in various applications, including:

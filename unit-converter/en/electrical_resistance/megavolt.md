@@ -11,9 +11,9 @@ The concept of voltage dates back to the 18th century with the work of pioneers 
 
 ### Example Calculation
 To convert megavolts to volts, simply multiply by 1,000,000. For instance, if you have 5 megavolts (MV):
-\[ 
-5 \, \text{MV} \times 1,000,000 = 5,000,000 \, \text{V} 
-\]
+$$
+5 \, \text{MV} \times 1{,}000{,}000 = 5{,}000{,}000 \, \text{V}
+$$
 This conversion is essential for engineers who need to work with different voltage levels in their calculations.
 
 ### Use of the Units

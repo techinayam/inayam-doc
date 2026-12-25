@@ -12,7 +12,9 @@ The concept of measuring fuel efficiency dates back to the early 20th century wh
 ### Example Calculation
 To illustrate how to calculate miles per liter, consider a vehicle that travels 300 miles using 10 liters of fuel. The fuel efficiency can be calculated as follows:
 
-\[ \text{Miles per Liter} = \frac{\text{Distance (miles)}}{\text{Fuel Consumed (liters)}} = \frac{300 \text{ miles}}{10 \text{ liters}} = 30 \text{ mi/L} \]
+$$
+\text{Miles per Liter} = \frac{\text{Distance (miles)}}{\text{Fuel Consumed (liters)}} = \frac{300 \text{ miles}}{10 \text{ liters}} = 30 \text{ mi/L}
+$$
 
 ### Use of the Units
 Understanding miles per liter is crucial for vehicle owners who wish to optimize their fuel consumption. By monitoring this metric, users can identify trends in fuel efficiency, compare different vehicles, and make informed decisions regarding maintenance and driving habits.

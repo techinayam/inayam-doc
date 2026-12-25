@@ -11,7 +11,9 @@ The concept of frequency has evolved significantly since its inception. Initiall
 
 ### Example Calculation
 To illustrate the use of the frequency converter, consider a scenario where you need to convert 1000 hertz to kilohertz. Using the conversion formula:
-\[ 1 kHz = 1000 Hz \]
+$$
+1 kHz = 1000 Hz
+$$
 Thus, 1000 Hz is equal to 1 kHz.
 
 ### Use of the Units

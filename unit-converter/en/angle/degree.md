@@ -9,7 +9,7 @@ One degree is divided into **60 arcminutes** ($60'$) and **3,600 arcseconds** ($
 
 ### Quick Degree Angle Conversion Reference Table
 
-Search engines frequently feature angle conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Degrees (°) | Radians (rad) | Gradians (gon) | Turns / Revolutions (rev) | Arcminutes (') |
 | :--- | :--- | :--- | :--- | :--- |
@@ -49,8 +49,8 @@ The division of a circle into 360 degrees originates from ancient **Babylonian s
 
 ### Related Angle Unit Converters
 Convert angular metrics across geometry and navigation standards:
-- [Radian (rad) Converter](https://www.inayam.co/unit-converter/angle/radian) – Convert radians to degrees.
-- [Gradian (gon) Converter](https://www.inayam.co/unit-converter/angle/gradian) – Convert gradians to degrees.
+- [Radian (rad) Converter](https://www.inayam.co/unit-converter/angle/radian-to-degree) – Convert radians to degrees.
+- [Gradian (gon) Converter](https://www.inayam.co/unit-converter/angle/gradian-to-degree) – Convert gradians to degrees.
 
 ---
 

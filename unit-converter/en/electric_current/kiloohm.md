@@ -11,13 +11,13 @@ The concept of electrical resistance dates back to the early 19th century, with 
 
 ### Example Calculation
 To illustrate how to convert resistance values, consider a resistor rated at 5 kΩ. If you need to express this value in ohms, the calculation is straightforward:
-\[ 
-5 \, kΩ = 5 \times 1,000 \, Ω = 5,000 \, Ω 
-\]
+$$
+5 \, kΩ = 5 \times 1{,}000 \, Ω = 5{,}000 \, Ω
+$$
 Conversely, if you have a resistance of 2,500 Ω and want to convert it to kiloohms:
-\[ 
-2,500 \, Ω = \frac{2,500}{1,000} \, kΩ = 2.5 \, kΩ 
-\]
+$$
+2{,}500 \, Ω = \frac{2{,}500}{1{,}000} \, kΩ = 2.5 \, kΩ
+$$
 
 ### Use of the Units
 Kiloohms are frequently used in various applications, including:
@@ -27,10 +27,9 @@ Kiloohms are frequently used in various applications, including:
 
 ### Usage Guide
 To use the Kiloohm Converter Tool effectively:
-1. **Input Value**: Enter the resistance value you wish to convert in the designated input field.
-2. **Select Units**: Choose the unit you are converting from and to (e.g., ohms to kiloohms).
-3. **Calculate**: Click the "Convert" button to see the result instantly.
-4. **View Results**: The converted value will be displayed, allowing you to utilize it in your projects or studies.
+1. **Enter the Value**: Type the number you wish to convert in kΩ.
+2. **Select the Unit**: Choose the unit you want to convert to, such as Ω. For a current in amperes, you also need the voltage.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - **Double-Check Inputs**: Ensure that the values you enter are accurate to avoid conversion errors.

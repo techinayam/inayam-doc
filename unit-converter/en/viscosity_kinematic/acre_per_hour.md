@@ -12,7 +12,9 @@ The acre has its origins in medieval England, where it was defined as the amount
 ### Example Calculation
 To illustrate the use of the acre per hour, consider a farmer who can cultivate 10 acres of land in 5 hours. The calculation for the rate in acres per hour would be:
 
-\[ \text{Acre per Hour} = \frac{\text{Total Acres}}{\text{Total Hours}} = \frac{10 \text{ acres}}{5 \text{ hours}} = 2 \text{ acres/hour} \]
+$$
+\text{Acre per Hour} = \frac{\text{Total Acres}}{\text{Total Hours}} = \frac{10 \text{ acres}}{5 \text{ hours}} = 2 \text{ acres/hour}
+$$
 
 ### Use of the Units
 The acre per hour is particularly useful in various applications, including:

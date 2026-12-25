@@ -11,9 +11,9 @@ The concept of capacitance dates back to the early 18th century, with the invent
 
 ### Example Calculation
 To illustrate the use of microfarads, consider a capacitor rated at 10 μF. If you have a circuit that requires a total capacitance of 30 μF, you can connect three 10 μF capacitors in parallel. The total capacitance will be:
-\[ 
-C_{total} = C_1 + C_2 + C_3 = 10 μF + 10 μF + 10 μF = 30 μF 
-\]
+$$
+C_{total} = C_1 + C_2 + C_3 = 10 μF + 10 μF + 10 μF = 30 μF
+$$
 
 ### Use of the Units
 Microfarads are widely used in various electronic devices, including power supplies, audio equipment, and timing circuits. Understanding this unit is crucial for engineers and hobbyists alike, as it helps ensure the proper functioning of electronic components.

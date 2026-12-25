@@ -12,9 +12,9 @@ The concept of force has evolved significantly over the centuries, with early de
 ### Example Calculation
 To illustrate the use of kilopound force, consider a scenario where a structural engineer needs to determine the force exerted by a beam under load. If the beam supports a weight of 2,000 pounds, the force in kilopound force can be calculated as follows:
 
-\[ 
-\text{Force (k lbf)} = \frac{\text{Weight (lb)}}{1000} = \frac{2000}{1000} = 2 \text{ k lbf} 
-\]
+$$
+\text{Force (k lbf)} = \frac{\text{Weight (lb)}}{1000} = \frac{2000}{1000} = 2 \text{ k lbf}
+$$
 
 ### Use of the Units
 Kilopound force is commonly used in various applications, including:

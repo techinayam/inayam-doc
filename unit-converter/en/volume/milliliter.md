@@ -9,7 +9,7 @@ Milliliters are the universal standard unit for liquid pharmaceutical medication
 
 ### Quick Milliliter Conversion Reference Table
 
-Search engines frequently feature liquid volume reference tables in search snippets:
+Use this table for quick conversions:
 
 | Milliliters (mL) | Liters (L) | Cubic Centimeters (cm³ / cc) | US Fluid Ounces (fl oz) | US Teaspoons (tsp) | US Tablespoons (tbsp) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -50,10 +50,10 @@ Under standard laboratory conditions, **1 milliliter of pure water** at $4^\circ
 
 ### Related Volume Unit Converters
 Convert liquid metrics across international standards:
-- [Liter (L) to Milliliter Converter](https://www.inayam.co/unit-converter/volume/liter) – Convert liters to milliliters.
-- [Fluid Ounce (fl oz) to Milliliter Converter](https://www.inayam.co/unit-converter/volume/fluid_ounce) – Convert fluid ounces to milliliters.
-- [Teaspoon (tsp) to Milliliter Converter](https://www.inayam.co/unit-converter/volume/teaspoon) – Convert cooking teaspoons to milliliters.
-- [Tablespoon (tbsp) to Milliliter Converter](https://www.inayam.co/unit-converter/volume/tablespoon) – Convert cooking tablespoons to milliliters.
+- [Liter (L) to Milliliter Converter](https://www.inayam.co/unit-converter/volume/liter-to-milliliter) – Convert liters to milliliters.
+- [Fluid Ounce (fl oz) to Milliliter Converter](https://www.inayam.co/unit-converter/volume/fluid_ounce-to-milliliter) – Convert fluid ounces to milliliters.
+- [Teaspoon (tsp) to Milliliter Converter](https://www.inayam.co/unit-converter/volume/teaspoon-to-milliliter) – Convert cooking teaspoons to milliliters.
+- [Tablespoon (tbsp) to Milliliter Converter](https://www.inayam.co/unit-converter/volume/tablespoon-to-milliliter) – Convert cooking tablespoons to milliliters.
 
 ---
 

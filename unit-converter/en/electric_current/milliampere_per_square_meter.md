@@ -12,9 +12,13 @@ The concept of electric current density has evolved significantly since the earl
 ### Example Calculation
 To illustrate the use of milliampere per square meter, consider a scenario where a current of 10 mA flows through a wire with a cross-sectional area of 2 m². The current density can be calculated as follows:
 
-\[ \text{Current Density} (mA/m²) = \frac{\text{Current} (mA)}{\text{Area} (m²)} \]
+$$
+\text{Current Density} (mA/m²) = \frac{\text{Current} (mA)}{\text{Area} (m²)}
+$$
 
-\[ \text{Current Density} = \frac{10 \, mA}{2 \, m²} = 5 \, mA/m² \]
+$$
+\text{Current Density} = \frac{10 \, mA}{2 \, m²} = 5 \, mA/m²
+$$
 
 ### Use of the Units
 The milliampere per square meter is commonly used in various applications, including:

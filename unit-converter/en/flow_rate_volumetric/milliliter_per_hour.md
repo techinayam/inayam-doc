@@ -12,9 +12,9 @@ The metric system, including the milliliter, was developed in France during the 
 ### Example Calculation
 To illustrate the usage of the milliliter per hour unit, consider a scenario where a medical professional needs to administer 500 mL of saline solution over a period of 4 hours. The calculation for the flow rate in mL/h would be:
 
-\[
+$$
 \text{Flow Rate (mL/h)} = \frac{\text{Total Volume (mL)}}{\text{Total Time (h)}} = \frac{500 \text{ mL}}{4 \text{ h}} = 125 \text{ mL/h}
-\]
+$$
 
 ### Use of the Units
 Milliliters per hour are widely used in various applications, including:

@@ -11,9 +11,13 @@ The term "Stokes" is named after the Irish mathematician and physicist George Ga
 
 ### Example Calculation
 To convert kinematic viscosity from centistokes (cSt) to Stokes (St), you can use the following formula:
-\[ \text{Kinematic Viscosity (St)} = \frac{\text{Kinematic Viscosity (cSt)}}{100} \]
+$$
+\text{Kinematic Viscosity (St)} = \frac{\text{Kinematic Viscosity (cSt)}}{100}
+$$
 For example, if a fluid has a kinematic viscosity of 200 cSt, its viscosity in Stokes would be:
-\[ \text{Kinematic Viscosity (St)} = \frac{200}{100} = 2 \text{ St} \]
+$$
+\text{Kinematic Viscosity (St)} = \frac{200}{100} = 2 \text{ St}
+$$
 
 ### Use of the Units
 Stokes is widely used in industries that require precise measurements of fluid flow characteristics. Applications include:

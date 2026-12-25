@@ -11,20 +11,23 @@ The concept of normality was introduced in the late 19th century as chemists sou
 
 ### Example Calculation
 To calculate normality, use the formula:
-\[ \text{Normality (N)} = \frac{\text{Number of equivalents of solute}}{\text{Volume of solution in liters}} \]
+$$
+\text{Normality (N)} = \frac{\text{Number of equivalents of solute}}{\text{Volume of solution in liters}}
+$$
 
-For instance, if you dissolve 1 mole of sulfuric acid (H₂SO₄) in 1 liter of water, since sulfuric acid can donate 2 protons (H⁺), the normality would be:
-\[ \text{Normality} = \frac{2 \text{ equivalents}}{1 \text{ L}} = 2 N \]
+For instance, if 1 liter of solution contains 1 mole of sulfuric acid (H₂SO₄), since sulfuric acid can donate 2 protons (H⁺), the normality would be:
+$$
+\text{Normality} = \frac{2 \text{ equivalents}}{1 \text{ L}} = 2 N
+$$
 
 ### Use of the Units
-Normality is commonly used in titrations and other chemical reactions where the reactivity of the solute is important. It provides a more accurate representation of the concentration when dealing with reactive species compared to molarity.
+Normality is commonly used in titrations and other chemical reactions where the reactivity of the solute is important. It counts the reactive units and not the molecules, so the value depends on the reaction. For this reason, always state the reaction, or give the molarity as well.
 
 ### Usage Guide
 To interact with the Normality tool, follow these steps:
-1. **Input the Number of Equivalents**: Enter the total number of equivalents of the solute you are working with.
-2. **Input the Volume of Solution**: Specify the volume of the solution in liters.
-3. **Calculate**: Click on the calculate button to obtain the normality of your solution.
-4. **Interpret Results**: Review the output to understand the concentration of your solution in terms of normality.
+1. **Enter the Value**: Type the number you wish to convert in N.
+2. **Select the Unit**: Choose the unit you want to convert to, such as equivalents per liter. For mol/L, you also need the number of equivalents per mole.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - **Use Accurate Measurements**: Ensure that the equivalents and volume are measured accurately for precise calculations.

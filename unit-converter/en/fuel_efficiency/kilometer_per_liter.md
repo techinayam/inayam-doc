@@ -9,7 +9,7 @@ Kilometers per liter is the standard vehicle fuel economy metric used across Asi
 
 ### Quick km/L Fuel Efficiency Conversion Reference Table
 
-Search engines frequently feature fuel economy reference tables in search snippets:
+Use this table for quick conversions:
 
 | Kilometers per Liter (km/L) | US Miles per Gallon (mpg) | UK Imperial Miles per Gallon (imp mpg) | Liters per 100 km (L/100 km) | Fuel Economy Category |
 | :--- | :--- | :--- | :--- | :--- |
@@ -49,9 +49,9 @@ If a hybrid automobile achieves a mileage rating of **22 km/L**, convert the fue
 
 ### Related Fuel Economy Converters
 Convert fuel consumption metrics across international standards:
-- [Mile per Gallon (MPG) Converter](https://www.inayam.co/unit-converter/fuel_efficiency/mile_per_gallon) – Convert km/L to MPG.
-- [Kilometer per Hour (km/h) Converter](https://www.inayam.co/unit-converter/speed_velocity/kilometer_per_hour) – Convert vehicle speed.
-- [Liter (L) Converter](https://www.inayam.co/unit-converter/volume/liter) – Convert fuel volume.
+- [Mile per Gallon (MPG) Converter](https://www.inayam.co/unit-converter/fuel_efficiency_volume/miles_per_gallon-to-kilometers_per_liter) – Convert km/L to MPG.
+- [Kilometer per Hour (km/h) Converter](https://www.inayam.co/unit-converter/speed_velocity/kilometer_per_hour-to-mile_per_hour) – Convert vehicle speed.
+- [Liter (L) Converter](https://www.inayam.co/unit-converter/volume/liter-to-cubic_meter) – Convert fuel volume.
 
 ---
 

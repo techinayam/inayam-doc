@@ -11,7 +11,9 @@ The concept of the terabyte emerged in the late 20th century as data storage nee
 
 ### Example Calculation
 To convert 5 terabytes to gigabytes, you would multiply by 1,024:
-\[ 5 \, \text{TB} \times 1,024 = 5,120 \, \text{GB} \]
+$$
+5 \, \text{TB} \times 1{,}024 = 5{,}120 \, \text{GB}
+$$
 
 ### Use of the Units
 Terabytes are essential for various applications, including:

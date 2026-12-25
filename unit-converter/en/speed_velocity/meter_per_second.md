@@ -9,7 +9,7 @@ It is the universal base unit used across physics, aerodynamics, engineering mec
 
 ### Quick Meter per Second Conversion Reference Table
 
-Search engines frequently feature speed conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Speed (m/s) | Kilometers per Hour (km/h) | Miles per Hour (mph) | Knots (kt) | Feet per Second (ft/s) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -51,9 +51,9 @@ $$\text{Speed (km/h)} = \text{Speed (m/s)} \times 3.6$$
 
 ### Related Speed & Velocity Converters
 Convert speed metrics across international units:
-- [Kilometer per Hour (km/h) Converter](https://www.inayam.co/unit-converter/speed_velocity/kilometer_per_hour) – Convert km/h to m/s.
-- [Mile per Hour (mph) Converter](https://www.inayam.co/unit-converter/speed_velocity/mile_per_hour) – Convert mph to m/s.
-- [Knot (kt) Converter](https://www.inayam.co/unit-converter/speed_velocity/knot) – Convert knots to m/s.
+- [Kilometer per Hour (km/h) Converter](https://www.inayam.co/unit-converter/speed_velocity/kilometer_per_hour-to-meter_per_second) – Convert km/h to m/s.
+- [Mile per Hour (mph) Converter](https://www.inayam.co/unit-converter/speed_velocity/mile_per_hour-to-meter_per_second) – Convert mph to m/s.
+- [Knot (kt) Converter](https://www.inayam.co/unit-converter/speed_velocity/knot-to-meter_per_second) – Convert knots to m/s.
 
 ---
 

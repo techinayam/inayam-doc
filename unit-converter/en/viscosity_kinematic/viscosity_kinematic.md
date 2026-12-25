@@ -14,11 +14,15 @@ The concept of viscosity dates back to the early studies of fluid mechanics. The
 
 To calculate kinematic viscosity, you can use the formula:
 
-\[ \text{Kinematic Viscosity} = \frac{\text{Dynamic Viscosity}}{\text{Density}} \]
+$$
+\text{Kinematic Viscosity} = \frac{\text{Dynamic Viscosity}}{\text{Density}}
+$$
 
 For example, if a fluid has a dynamic viscosity of 0.89 mPa·s (millipascal-seconds) and a density of 1000 kg/m³, the kinematic viscosity would be:
 
-\[ \text{Kinematic Viscosity} = \frac{0.89 \times 10^{-3} \text{ Pa·s}}{1000 \text{ kg/m³}} = 0.00089 \text{ m²/s} \]
+$$
+\text{Kinematic Viscosity} = \frac{0.89 \times 10^{-3} \text{ Pa·s}}{1000 \text{ kg/m³}} = 0.00089 \text{ m²/s}
+$$
 
 ### Use of the Units
 

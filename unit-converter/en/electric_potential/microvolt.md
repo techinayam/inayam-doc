@@ -11,9 +11,9 @@ The concept of electric potential has evolved significantly since the early days
 
 ### Example Calculation
 To convert volts to microvolts, simply multiply the voltage value by 1,000,000. For instance, if you have a voltage of 0.005 volts, the conversion to microvolts would be:
-\[ 
-0.005 \text{ volts} \times 1,000,000 = 5000 \text{ µV} 
-\]
+$$
+0.005 \text{ volts} \times 1{,}000{,}000 = 5000 \text{ µV}
+$$
 
 ### Use of the Units
 Microvolts are particularly useful in applications where small voltage levels need to be measured, such as in bioelectrical signals (e.g., EEG, ECG) and sensitive electronic circuits. Understanding and utilizing microvolts can enhance the accuracy of measurements and improve the performance of electronic devices.

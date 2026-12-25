@@ -12,9 +12,9 @@ The concept of measuring substances at the molecular level has evolved significa
 ### Example Calculation
 To illustrate the use of femtomole per second, consider a scenario where a biochemical reaction produces 500 femtomoles of a substance in 5 seconds. The flow rate can be calculated as follows:
 
-\[
+$$
 \text{Flow Rate} = \frac{\text{Total Amount}}{\text{Time}} = \frac{500 \text{ fmol}}{5 \text{ s}} = 100 \text{ fmol/s}
-\]
+$$
 
 ### Use of the Units
 Femtomole per second is commonly used in laboratory settings, particularly in assays and experiments that require precise measurements of low concentrations of substances. It is essential for researchers working with enzymes, hormones, and other biomolecules to ensure accurate data collection and analysis.

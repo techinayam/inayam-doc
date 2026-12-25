@@ -7,13 +7,13 @@ Millimole per liter (mmol/L) is a unit of concentration that indicates the numbe
 The millimole is a metric unit that is standardized based on the mole, which is the fundamental unit in the International System of Units (SI). One millimole is equivalent to one-thousandth of a mole, allowing for the measurement of small quantities of substances in a solution. The use of mmol/L is prevalent in medical laboratories for reporting blood concentrations of various substances, such as glucose and electrolytes.
 
 ### History and Evolution
-The concept of measuring concentration dates back to the early developments in chemistry. The mole was introduced in the early 20th century, and with it, the millimole emerged as a practical unit for expressing smaller quantities. Over the years, the use of mmol/L has become standard in clinical settings, facilitating the monitoring of patients' health through blood tests and other analyses.
+The concept of measuring concentration dates back to the early developments in chemistry. The term "mole" was introduced by Wilhelm Ostwald in the 1890s, and with it, the millimole emerged as a practical unit for expressing smaller quantities. Over the years, the use of mmol/L has become standard in clinical settings, facilitating the monitoring of patients' health through blood tests and other analyses.
 
 ### Example Calculation
 To convert a concentration from moles per liter (mol/L) to millimoles per liter (mmol/L), simply multiply by 1,000. For instance, if a solution has a concentration of 0.5 mol/L, the equivalent concentration in mmol/L would be:
-\[ 
-0.5 \, \text{mol/L} \times 1000 = 500 \, \text{mmol/L} 
-\]
+$$
+0.5 \, \text{mol/L} \times 1000 = 500 \, \text{mmol/L}
+$$
 
 ### Use of the Units
 Millimoles per liter are widely used in various applications, including:
@@ -23,10 +23,9 @@ Millimoles per liter are widely used in various applications, including:
 
 ### Usage Guide
 To interact with the millimole per liter converter tool, follow these simple steps:
-1. **Input the Value**: Enter the concentration value you wish to convert in the designated input field.
-2. **Select the Units**: Choose the unit of measurement you are converting from (e.g., mol/L).
-3. **Convert**: Click the "Convert" button to obtain the equivalent concentration in mmol/L.
-4. **Review the Results**: The converted value will be displayed, allowing you to use it in your calculations or analyses.
+1. **Enter the Value**: Type the number you wish to convert in mmol/L.
+2. **Select the Unit**: Choose the unit you want to convert to, such as mol/L. For mass units such as mg/L, you also need the molar mass of the substance.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - **Double-Check Inputs**: Ensure that the values entered are accurate to avoid errors in conversion.
@@ -46,7 +45,7 @@ To interact with the millimole per liter converter tool, follow these simple ste
    - mmol/L is used in medical tests because it provides a precise measurement of the concentration of substances in blood, which is critical for diagnosing and monitoring health conditions.
 
 4. **Can I use this tool for other concentration units?**
-   - Yes, our converter tool allows you to convert between various concentration units, making it versatile for different applications.
+   - Yes. For mg/dL or mg/L you need the molar mass. For glucose (180.16 g/mol), 1 mmol/L is about 180 mg/L, or 18 mg/dL.
 
 5. **Is there a difference between mmol/L and mEq/L?**
    - Yes, while both are units of concentration, mmol/L measures the number of millimoles of a substance, whereas mEq/L measures the number of milliequivalents, which takes into account the charge of the ions in solution.

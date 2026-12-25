@@ -12,9 +12,9 @@ The concept of electrical resistance dates back to the early 19th century, with 
 ### Example Calculation
 To illustrate the use of megaohm per meter, consider a wire with a resistance of 5 MΩ over a length of 10 meters. The resistance per meter can be calculated as follows:
 
-\[ 
-\text{Resistance per meter} = \frac{\text{Total Resistance}}{\text{Length}} = \frac{5 \, \text{MΩ}}{10 \, \text{m}} = 0.5 \, \text{MΩ/m} 
-\]
+$$
+\text{Resistance per meter} = \frac{\text{Total Resistance}}{\text{Length}} = \frac{5 \, \text{MΩ}}{10 \, \text{m}} = 0.5 \, \text{MΩ/m}
+$$
 
 This calculation helps engineers determine how resistance varies with length in different materials.
 

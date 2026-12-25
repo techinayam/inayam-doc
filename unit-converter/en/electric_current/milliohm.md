@@ -11,9 +11,9 @@ The concept of resistance was first introduced by Georg Simon Ohm in the 1820s, 
 
 ### Example Calculation
 To illustrate the use of milliohms, consider a scenario where a circuit has a total resistance of 0.005 Ω. To convert this to milliohms, simply multiply by 1,000:
-\[ 
-0.005 \, \text{Ω} \times 1000 = 5 \, \text{mΩ} 
-\]
+$$
+0.005 \, \text{Ω} \times 1000 = 5 \, \text{mΩ}
+$$
 This conversion is vital for engineers who need to work with low resistance values accurately.
 
 ### Use of the Units

@@ -12,16 +12,20 @@ The concept of electric charge has evolved significantly since the 18th century.
 ### Example Calculation
 To illustrate the use of the coulomb, consider a circuit with a current of 2 amperes flowing for 3 seconds. The total charge (Q) can be calculated using the formula:
 
-\[ Q = I \times t \]
+$$
+Q = I \times t
+$$
 
 Where:
-- \( Q \) is the charge in coulombs (C)
-- \( I \) is the current in amperes (A)
-- \( t \) is the time in seconds (s)
+- $Q$ is the charge in coulombs (C)
+- $I$ is the current in amperes (A)
+- $t$ is the time in seconds (s)
 
 Substituting the values:
 
-\[ Q = 2 \, A \times 3 \, s = 6 \, C \]
+$$
+Q = 2 \, A \times 3 \, s = 6 \, C
+$$
 
 Thus, the total charge transferred is 6 coulombs.
 

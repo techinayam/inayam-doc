@@ -12,7 +12,9 @@ The concept of measuring data transfer speeds has evolved significantly since th
 ### Example Calculation
 To illustrate the use of the petabit per second, consider a scenario where a data center needs to transfer 10 petabits of data. If the transfer speed is 5 Pbps, the time taken to complete the transfer can be calculated as follows:
 
-\[ \text{Time} = \frac{\text{Data Volume}}{\text{Transfer Speed}} = \frac{10 \text{ petabits}}{5 \text{ Pbps}} = 2 \text{ seconds} \]
+$$
+\text{Time} = \frac{\text{Data Volume}}{\text{Transfer Speed}} = \frac{10 \text{ petabits}}{5 \text{ Pbps}} = 2 \text{ seconds}
+$$
 
 ### Use of the Units
 The petabit per second is primarily used in fields such as telecommunications, data center management, and network engineering. It helps professionals assess the capacity of networks and the efficiency of data transmission protocols.

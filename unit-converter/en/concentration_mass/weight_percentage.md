@@ -6,7 +6,9 @@ The weight percentage, denoted as %wt, is a unit of concentration that expresses
 ### Standardization
 The weight percentage is standardized across scientific disciplines, ensuring consistency and accuracy in measurements. It is calculated using the formula:
 
-\[ \text{Weight Percentage (%wt)} = \left( \frac{\text{Mass of Solute}}{\text{Total Mass of Solution}} \right) \times 100 \]
+$$
+\text{Weight Percentage (\%wt)} = \left( \frac{\text{Mass of Solute}}{\text{Total Mass of Solution}} \right) \times 100
+$$
 
 This standardization allows for easy comparison and replication of results in research and industry applications.
 
@@ -16,7 +18,9 @@ The concept of weight percentage has been utilized since the early days of chemi
 ### Example Calculation
 To illustrate the calculation of weight percentage, consider a solution containing 5 grams of salt dissolved in 95 grams of water. The total mass of the solution is 100 grams. The weight percentage of salt in the solution can be calculated as follows:
 
-\[ \text{Weight Percentage of Salt} = \left( \frac{5 \text{ g}}{100 \text{ g}} \right) \times 100 = 5\% \]
+$$
+\text{Weight Percentage of Salt} = \left( \frac{5 \text{ g}}{100 \text{ g}} \right) \times 100 = 5\%
+$$
 
 ### Use of the Units
 Weight percentage is widely used in various applications, such as:
@@ -44,7 +48,7 @@ To effectively use the weight percentage tool, follow these steps:
    - Weight percentage is a unit of concentration that indicates the mass of a solute as a percentage of the total mass of the solution.
 
 2. **How do I calculate weight percentage?**
-   - Use the formula: \[ \text{Weight Percentage (%wt)} = \left( \frac{\text{Mass of Solute}}{\text{Total Mass of Solution}} \right) \times 100 \].
+   - Use the formula: $\text{Weight Percentage (\%wt)} = \left( \frac{\text{Mass of Solute}}{\text{Total Mass of Solution}} \right) \times 100$.
 
 3. **What are the applications of weight percentage?**
    - Weight percentage is used in chemistry, food science, and various industrial applications to quantify the concentration of solutes in solutions.

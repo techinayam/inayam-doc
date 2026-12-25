@@ -11,9 +11,9 @@ The concept of viscosity dates back to the early 19th century, with the term "vi
 
 ### Example Calculation
 To convert kinematic viscosity from stokes to centistokes, simply multiply the value in stokes by 100. For example, if a fluid has a kinematic viscosity of 0.5 St, the equivalent in centistokes would be:
-\[ 
-0.5 \, \text{St} \times 100 = 50 \, \text{cSt} 
-\]
+$$
+0.5 \, \text{St} \times 100 = 50 \, \text{cSt}
+$$
 
 ### Use of the Units
 Centistokes are commonly used in industries such as lubricants, paints, and food products, where understanding the flow characteristics of liquids is vital. For instance, engine oils are often rated in cSt at specific temperatures, allowing consumers to choose the right oil for their vehicles based on performance requirements.

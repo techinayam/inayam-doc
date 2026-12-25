@@ -11,9 +11,9 @@ The concept of measuring angles dates back to ancient civilizations, but the kil
 
 ### Example Calculation
 To convert an angle from radians to kiloradians, simply divide the angle in radians by 1,000. For example, if you have an angle of 2 radians, the conversion to kiloradians would be:
-\[ 
-\text{Angle in krad} = \frac{2 \text{ radians}}{1000} = 0.002 \text{ krad} 
-\]
+$$
+\text{Angle in krad} = \frac{2 \text{ radians}}{1000} = 0.002 \text{ krad}
+$$
 
 ### Use of the Units
 Kiloradians are particularly useful in applications involving large angles, such as in astronomy, satellite technology, and advanced engineering projects. By using kiloradians, professionals can simplify their calculations and improve the clarity of their results.

@@ -12,9 +12,9 @@ The concept of the megabit emerged in the late 20th century as digital communica
 ### Example Calculation
 To illustrate the use of megabits, consider a scenario where you want to download a file that is 50 megabits in size. If your internet speed is 10 megabits per second (Mbps), the download time can be calculated as follows:
 
-\[
+$$
 \text{Download Time (seconds)} = \frac{\text{File Size (Mb)}}{\text{Speed (Mbps)}} = \frac{50 \text{ Mb}}{10 \text{ Mbps}} = 5 \text{ seconds}
-\]
+$$
 
 ### Use of the Units
 Megabits are primarily used in the context of internet speeds, data transfer rates, and network bandwidth. They help users understand how quickly data can be transmitted over a network, making them crucial for evaluating internet service providers and optimizing online activities such as streaming, gaming, and downloading.

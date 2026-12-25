@@ -18,7 +18,9 @@ The concept of molar concentration has evolved significantly since its inception
 
 To illustrate the use of the Concentration (Molar) tool, consider a solution containing 2 moles of sodium chloride (NaCl) dissolved in 1 liter of water. The molar concentration can be calculated as follows:
 
-\[ \text{Molar Concentration} = \frac{\text{Number of Moles}}{\text{Volume of Solution (L)}} = \frac{2 \text{ moles}}{1 \text{ L}} = 2 \text{ mol/L} \]
+$$
+\text{Molar Concentration} = \frac{\text{Number of Moles}}{\text{Volume of Solution (L)}} = \frac{2 \text{ moles}}{1 \text{ L}} = 2 \text{ mol/L}
+$$
 
 ### Use of the Units
 

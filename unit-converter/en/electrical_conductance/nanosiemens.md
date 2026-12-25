@@ -11,9 +11,9 @@ The term "siemens" was named after the German engineer Ernst Werner von Siemens 
 
 ### Example Calculation
 To convert conductance from siemens to nanosiemens, simply multiply the value in siemens by 1,000,000,000 (10^9). For instance, if a material has a conductance of 0.005 S, its conductance in nanosiemens would be:
-\[ 
-0.005 \, \text{S} \times 1,000,000,000 = 5,000,000 \, \text{nS} 
-\]
+$$
+0.005 \, \text{S} \times 1{,}000{,}000{,}000 = 5{,}000{,}000 \, \text{nS}
+$$
 
 ### Use of the Units
 Nanosiemens is widely used in various industries, including electronics, telecommunications, and materials science. It helps engineers and scientists assess the conductivity of materials, which is vital for designing circuits, sensors, and other electronic devices.

@@ -12,7 +12,9 @@ The concept of measuring mass flow rates has evolved significantly over the year
 ### Example Calculation
 To illustrate how to convert mass flow rates, consider a scenario where a machine processes 500 grams of a substance in 2 hours. To find the flow rate in grams per hour, you would divide the total mass by the total time:
 
-\[ \text{Flow Rate (g/h)} = \frac{\text{Total Mass (g)}}{\text{Total Time (h)}} = \frac{500 \text{ g}}{2 \text{ h}} = 250 \text{ g/h} \]
+$$
+\text{Flow Rate (g/h)} = \frac{\text{Total Mass (g)}}{\text{Total Time (h)}} = \frac{500 \text{ g}}{2 \text{ h}} = 250 \text{ g/h}
+$$
 
 ### Use of the Units
 The gram per hour is widely used in industries such as pharmaceuticals, food production, and environmental monitoring. It helps in determining the efficiency of processes, ensuring compliance with safety regulations, and optimizing production rates.
@@ -34,19 +36,13 @@ To use the Gram per Hour tool effectively, follow these steps:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is the conversion of 100 miles to km?**
-   - 100 miles is approximately 160.93 kilometers.
+1. **Where are grams per hour used?**
+   - For small flows, such as chemical dosing, laboratory gases and the fuel use of small engines.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000 (1 bar = 100,000 pascal).
+2. **How do I convert gram per hour to kilogram per hour?**
+   - Divide by 1,000. For example, 5 g/h = 0.005 kg/h.
 
-3. **What is the difference between tonne and kg?**
-   - One tonne is equal to 1,000 kilograms.
-
-4. **How can I calculate the date difference?**
-   - Use a date difference calculator to input two dates and find the number of days between them.
-
-5. **What is the formula to convert milliampere to ampere?**
-   - To convert milliampere to ampere, divide the milliampere value by 1,000 (1 milliampere = 0.001 ampere).
+3. **How do I convert gram per hour to milligram per second?**
+   - Multiply by 0.277778. For example, 5 g/h = 1.38889 mg/s.
 
 By utilizing the gram per hour tool and following these guidelines, you can enhance your understanding of mass flow rates and improve your efficiency in various applications. For more conversions and tools, explore our website further!

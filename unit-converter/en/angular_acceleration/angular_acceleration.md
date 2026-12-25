@@ -11,14 +11,18 @@ The concept of angular acceleration has evolved significantly since the early da
 
 ### Example Calculation
 To calculate angular acceleration, you can use the formula:
-\[ \alpha = \frac{\Delta \omega}{\Delta t} \]
+$$
+\alpha = \frac{\Delta \omega}{\Delta t}
+$$
 Where:
-- \( \alpha \) = angular acceleration (rad/s²)
-- \( \Delta \omega \) = change in angular velocity (rad/s)
-- \( \Delta t \) = change in time (s)
+- $\alpha$ = angular acceleration (rad/s²)
+- $\Delta \omega$ = change in angular velocity (rad/s)
+- $\Delta t$ = change in time (s)
 
 For example, if an object’s angular velocity changes from 10 rad/s to 20 rad/s in 5 seconds, the angular acceleration would be:
-\[ \alpha = \frac{20 \, \text{rad/s} - 10 \, \text{rad/s}}{5 \, \text{s}} = 2 \, \text{rad/s²} \]
+$$
+\alpha = \frac{20 \, \text{rad/s} - 10 \, \text{rad/s}}{5 \, \text{s}} = 2 \, \text{rad/s²}
+$$
 
 ### Use of the Units
 Angular acceleration is widely used in various applications, including:
@@ -46,7 +50,7 @@ To use the Angular Acceleration Tool effectively, follow these steps:
    Angular acceleration is the rate at which an object's angular velocity changes over time, measured in radians per second squared (rad/s²).
 
 2. **How do I calculate angular acceleration?**
-   You can calculate angular acceleration using the formula \( \alpha = \frac{\Delta \omega}{\Delta t} \), where \( \Delta \omega \) is the change in angular velocity and \( \Delta t \) is the time interval.
+   You can calculate angular acceleration using the formula $\alpha = \frac{\Delta \omega}{\Delta t}$, where $\Delta \omega$ is the change in angular velocity and $\Delta t$ is the time interval.
 
 3. **What units can I use for angular acceleration?**
    Common units include radians per second squared (rad/s²), degrees per second squared (°/s²), and revolutions per minute squared (rev/min²).

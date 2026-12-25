@@ -18,7 +18,9 @@ The concept of molarity was introduced in the early 19th century as chemists sou
 
 To illustrate the use of mol/L, consider a solution containing 2 moles of sodium chloride (NaCl) dissolved in 1 liter of water. The concentration of this solution can be expressed as:
 
-\[ \text{Concentration} = \frac{\text{moles of solute}}{\text{volume of solution in liters}} = \frac{2 \, \text{mol}}{1 \, \text{L}} = 2 \, \text{mol/L} \]
+$$
+\text{Concentration} = \frac{\text{moles of solute}}{\text{volume of solution in liters}} = \frac{2 \, \text{mol}}{1 \, \text{L}} = 2 \, \text{mol/L}
+$$
 
 ### Use of the Units
 

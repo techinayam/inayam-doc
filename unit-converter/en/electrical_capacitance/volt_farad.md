@@ -12,16 +12,20 @@ The concept of capacitance dates back to the 18th century, with the invention of
 ### Example Calculation
 To illustrate the use of the volt-farad, consider a capacitor with a capacitance of 2 farads charged to a voltage of 5 volts. The charge (Q) stored in the capacitor can be calculated using the formula:
 
-\[ Q = C \times V \]
+$$
+Q = C \times V
+$$
 
 Where:
-- \( Q \) = Charge in coulombs
-- \( C \) = Capacitance in farads
-- \( V \) = Voltage in volts
+- $Q$ = Charge in coulombs
+- $C$ = Capacitance in farads
+- $V$ = Voltage in volts
 
 Substituting the values:
 
-\[ Q = 2 \, \text{F} \times 5 \, \text{V} = 10 \, \text{C} \]
+$$
+Q = 2 \, \text{F} \times 5 \, \text{V} = 10 \, \text{C}
+$$
 
 This example demonstrates how to calculate the charge stored in a capacitor using the volt-farad unit.
 
@@ -46,7 +50,7 @@ To interact with the Volt-Farad conversion tool on our website, follow these sim
 ### Frequently Asked Questions (FAQs)
 
 **1. What is the relationship between volts and farads?**  
-The relationship is defined by the formula \( Q = C \times V \), where \( Q \) is the charge in coulombs, \( C \) is the capacitance in farads, and \( V \) is the voltage in volts.
+The relationship is defined by the formula $Q = C \times V$, where $Q$ is the charge in coulombs, $C$ is the capacitance in farads, and $V$ is the voltage in volts.
 
 **2. How do I convert farads to microfarads?**  
 To convert farads to microfarads, multiply the value in farads by 1,000,000 (1 F = 1,000,000 µF).

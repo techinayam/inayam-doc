@@ -12,7 +12,9 @@ The concept of the kilobit emerged with the development of digital computing and
 ### Example Calculation
 To illustrate the use of kilobits, consider a scenario where you want to download a file that is 8,000 kilobits in size. If your internet speed is 1,000 kilobits per second (Kbps), the download time can be calculated as follows:
 
-\[ \text{Download Time} = \frac{\text{File Size}}{\text{Speed}} = \frac{8000 \text{ Kb}}{1000 \text{ Kbps}} = 8 \text{ seconds} \]
+$$
+\text{Download Time} = \frac{\text{File Size}}{\text{Speed}} = \frac{8000 \text{ Kb}}{1000 \text{ Kbps}} = 8 \text{ seconds}
+$$
 
 ### Use of the Units
 Kilobits are widely used in various applications, including:

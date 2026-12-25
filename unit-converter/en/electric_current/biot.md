@@ -11,9 +11,13 @@ The biot was named after the French physicist Jean-Baptiste Biot, who made signi
 
 ### Example Calculation
 To convert biots to amperes, you can use the following formula:
-\[ \text{Current (A)} = \text{Current (Bi)} \times 10 \]
+$$
+\text{Current (A)} = \text{Current (Bi)} \times 10
+$$
 For example, if you have a current of 5 Bi, the equivalent in amperes would be:
-\[ 5 \, \text{Bi} \times 10 = 50 \, \text{A} \]
+$$
+5 \, \text{Bi} \times 10 = 50 \, \text{A}
+$$
 
 ### Use of the Units
 While the biot is not commonly used in contemporary applications, understanding its value is crucial for students and professionals studying electromagnetic theory. It serves as a historical reference point for the evolution of electric current measurements.

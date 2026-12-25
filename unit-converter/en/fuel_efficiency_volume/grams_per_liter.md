@@ -12,9 +12,9 @@ The concept of measuring concentration dates back to the early days of chemistry
 ### Example Calculation
 To illustrate the use of grams per liter, consider a solution containing 50 grams of salt dissolved in 2 liters of water. To find the concentration in g/L, divide the mass of the solute by the volume of the solution:
 
-\[ 
-\text{Concentration (g/L)} = \frac{\text{Mass of solute (g)}}{\text{Volume of solution (L)}} = \frac{50 \, \text{g}}{2 \, \text{L}} = 25 \, \text{g/L} 
-\]
+$$
+\text{Concentration (g/L)} = \frac{\text{Mass of solute (g)}}{\text{Volume of solution (L)}} = \frac{50 \, \text{g}}{2 \, \text{L}} = 25 \, \text{g/L}
+$$
 
 ### Use of the Units
 Grams per liter is widely used in various applications, including:

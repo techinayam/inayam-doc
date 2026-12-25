@@ -12,9 +12,13 @@ The concept of pressure has been studied for centuries, with early contributions
 ### Example Calculation
 To illustrate how to use the N/m² unit, consider a scenario where a force of 10 N is applied over an area of 2 m². The pressure can be calculated using the formula:
 
-\[ \text{Pressure (Pa)} = \frac{\text{Force (N)}}{\text{Area (m²)}} \]
+$$
+\text{Pressure (Pa)} = \frac{\text{Force (N)}}{\text{Area (m²)}}
+$$
 
-\[ \text{Pressure} = \frac{10 \, \text{N}}{2 \, \text{m²}} = 5 \, \text{N/m²} \]
+$$
+\text{Pressure} = \frac{10 \, \text{N}}{2 \, \text{m²}} = 5 \, \text{N/m²}
+$$
 
 ### Use of the Units
 The Newton per square meter is utilized in various fields, including:

@@ -12,11 +12,15 @@ The concept of pressure has evolved significantly since its inception. Early sci
 ### Example Calculation
 To illustrate pressure calculation, consider a scenario where a force of 100 newtons is applied over an area of 2 square meters. The pressure can be calculated using the formula:
 
-\[ \text{Pressure (Pa)} = \frac{\text{Force (N)}}{\text{Area (m}^2\text{)}} \]
+$$
+\text{Pressure (Pa)} = \frac{\text{Force (N)}}{\text{Area (m}^2\text{)}}
+$$
 
 Thus, the pressure would be:
 
-\[ \text{Pressure} = \frac{100 \text{ N}}{2 \text{ m}^2} = 50 \text{ Pa} \]
+$$
+\text{Pressure} = \frac{100 \text{ N}}{2 \text{ m}^2} = 50 \text{ Pa}
+$$
 
 ### Use of the Units
 Different units of pressure are used in various fields:

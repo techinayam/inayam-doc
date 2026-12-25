@@ -19,9 +19,9 @@ The **Temperature Unit Converter** is an essential scientific tool designed to c
 
 ### Key Temperature Converters in this Category
 Explore detailed guides and instant conversion calculators for all thermal metrics:
-- [Celsius (°C) Converter](https://www.inayam.co/unit-converter/temperature/celsius) – Convert Celsius to Fahrenheit and Kelvin.
-- [Fahrenheit (°F) Converter](https://www.inayam.co/unit-converter/temperature/fahrenheit) – Convert Fahrenheit to Celsius and Kelvin.
-- [Kelvin (K) Converter](https://www.inayam.co/unit-converter/temperature/kelvin) – Convert Kelvin to Celsius and Fahrenheit.
+- [Celsius (°C) Converter](https://www.inayam.co/unit-converter/temperature/celsius-to-fahrenheit) – Convert Celsius to Fahrenheit and Kelvin.
+- [Fahrenheit (°F) Converter](https://www.inayam.co/unit-converter/temperature/fahrenheit-to-celsius) – Convert Fahrenheit to Celsius and Kelvin.
+- [Kelvin (K) Converter](https://www.inayam.co/unit-converter/temperature/kelvin-to-celsius) – Convert Kelvin to Celsius and Fahrenheit.
 
 ---
 

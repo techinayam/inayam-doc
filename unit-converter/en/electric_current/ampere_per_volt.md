@@ -14,7 +14,9 @@ The concept of electric current and voltage has evolved significantly since the 
 ### Example Calculation
 To illustrate how to use the Ampere per Volt unit, consider a circuit with a voltage of 10 volts and a current of 2 amperes. The calculation for resistance (R) using Ohm's Law would be:
 
-\[ R = \frac{V}{I} = \frac{10 \text{ volts}}{2 \text{ amperes}} = 5 \text{ ohms} \]
+$$
+R = \frac{V}{I} = \frac{10 \text{ volts}}{2 \text{ amperes}} = 5 \text{ ohms}
+$$
 
 This example demonstrates how the A/V unit helps in understanding the relationship between voltage, current, and resistance.
 

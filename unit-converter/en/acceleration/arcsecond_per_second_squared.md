@@ -18,9 +18,9 @@ The concept of angular acceleration has evolved significantly since the early da
 
 To illustrate the use of arcsec/s², consider an object that accelerates from an angular velocity of 0 arcseconds per second to 10 arcseconds per second in 5 seconds. The angular acceleration can be calculated as follows:
 
-\[
+$$
 \text{Angular Acceleration} = \frac{\Delta \text{Angular Velocity}}{\Delta \text{Time}} = \frac{10 \, \text{arcsec/s} - 0 \, \text{arcsec/s}}{5 \, \text{s}} = 2 \, \text{arcsec/s²}
-\]
+$$
 
 ### Use of the Units
 

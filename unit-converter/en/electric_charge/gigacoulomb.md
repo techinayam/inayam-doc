@@ -11,9 +11,9 @@ The concept of electric charge has evolved significantly since the early days of
 
 ### Example Calculation
 To convert gigacoulombs to coulombs, simply multiply by 1 billion (1 GC = 1,000,000,000 C). For instance, if you have 2 GC, the calculation would be:
-\[ 
-2 \, \text{GC} \times 1,000,000,000 \, \text{C/GC} = 2,000,000,000 \, \text{C} 
-\]
+$$
+2 \, \text{GC} \times 1{,}000{,}000{,}000 \, \text{C/GC} = 2{,}000{,}000{,}000 \, \text{C}
+$$
 
 ### Use of the Units
 The gigacoulomb is widely used in electrical engineering, physics, and various industrial applications. It helps in measuring large quantities of electric charge, such as in capacitors, batteries, and power systems. Understanding this unit is crucial for professionals working in fields that involve high-voltage electricity and large-scale electrical systems.

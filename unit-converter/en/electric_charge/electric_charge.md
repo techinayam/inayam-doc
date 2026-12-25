@@ -12,9 +12,9 @@ The concept of electric charge dates back to the early experiments with static e
 ### Example Calculation
 To illustrate how to use the Electric Charge Converter, consider converting 5 coulombs into millicoulombs. Since 1 coulomb equals 1,000 millicoulombs, the calculation would be:
 
-\[ 
-5 \, \text{C} \times 1000 = 5000 \, \text{mC} 
-\]
+$$
+5 \, \text{C} \times 1000 = 5000 \, \text{mC}
+$$
 
 ### Use of the Units
 Understanding electric charge is essential in various fields, including electronics, physics, and electrical engineering. The units of charge are used to quantify the amount of electricity flowing in circuits, assess battery capacities, and analyze electrochemical reactions.

@@ -9,7 +9,7 @@ Minutes are used universally for daily meeting schedules, culinary recipe timers
 
 ### Quick Minute Time Conversion Reference Table
 
-Search engines frequently feature time reference tables in search snippets:
+Use this table for quick conversions:
 
 | Minutes (min) | Seconds (s) | Hours (h) | Days (d) | Milliseconds (ms) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -45,9 +45,9 @@ If a podcast episode duration is **90 minutes**, convert the runtime to hours an
 
 ### Related Time Unit Converters
 Convert temporal metrics across standard SI units:
-- [Second (s) Converter](https://www.inayam.co/unit-converter/time/second) – Convert seconds to minutes.
-- [Hour (h) Converter](https://www.inayam.co/unit-converter/time/hour) – Convert hours to minutes.
-- [Day (d) Converter](https://www.inayam.co/unit-converter/time/day) – Convert days to minutes.
+- [Second (s) Converter](https://www.inayam.co/unit-converter/time/second-to-minute) – Convert seconds to minutes.
+- [Hour (h) Converter](https://www.inayam.co/unit-converter/time/hour-to-minute) – Convert hours to minutes.
+- [Day (d) Converter](https://www.inayam.co/unit-converter/time/day-to-minute) – Convert days to minutes.
 
 ---
 

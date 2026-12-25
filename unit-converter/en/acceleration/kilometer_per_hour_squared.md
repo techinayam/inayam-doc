@@ -14,9 +14,9 @@ To illustrate how to calculate acceleration in km/h², consider a car that incre
 
 1. Convert the time from seconds to hours: 5 seconds = 5/3600 hours = 0.00139 hours.
 2. Calculate the acceleration: 
-   \[
+   $$
    \text{Acceleration} = \frac{\text{Final Speed} - \text{Initial Speed}}{\text{Time}} = \frac{100 \, \text{km/h} - 0 \, \text{km/h}}{0.00139 \, \text{h}} \approx 71942.4 \, \text{km/h}²
-   \]
+   $$
 
 ### Use of the Units
 Kilometer per hour squared is primarily used in automotive engineering, physics experiments, and any field that requires the measurement of acceleration. It provides a clear understanding of how quickly an object can increase its speed, which is essential for safety assessments and performance evaluations.

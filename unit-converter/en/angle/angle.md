@@ -18,9 +18,11 @@ The concept of measuring angles dates back to ancient civilizations, where angle
 
 To convert 90 degrees to radians, you can use the formula:
 
-\[ \text{Radians} = \text{Degrees} \times \frac{\pi}{180} \]
+$$
+\text{Radians} = \text{Degrees} \times \frac{\pi}{180}
+$$
 
-Thus, \( 90° \times \frac{\pi}{180} = \frac{\pi}{2} \) radians.
+Thus, $90° \times \frac{\pi}{180} = \frac{\pi}{2}$ radians.
 
 ### Use of the Units
 

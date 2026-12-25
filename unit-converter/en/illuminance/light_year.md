@@ -11,10 +11,14 @@ The concept of the light year was first introduced in the 1830s as astronomers s
 
 ### Example Calculation
 To calculate the distance in light years, you can use the formula:
-\[ \text{Distance (ly)} = \frac{\text{Distance (km)}}{9.461 \times 10^{12}} \]
+$$
+\text{Distance (ly)} = \frac{\text{Distance (km)}}{9.461 \times 10^{12}}
+$$
 
 For example, if a star is 4.24 trillion kilometers away, the distance in light years would be:
-\[ \text{Distance (ly)} = \frac{4.24 \times 10^{12}}{9.461 \times 10^{12}} \approx 0.448 \text{ ly} \]
+$$
+\text{Distance (ly)} = \frac{4.24 \times 10^{12}}{9.461 \times 10^{12}} \approx 0.448 \text{ ly}
+$$
 
 ### Use of the Units
 Light years are particularly useful in astronomy for expressing distances between stars, galaxies, and other celestial bodies. For instance, the nearest star system, Alpha Centauri, is approximately 4.37 light years away from Earth.

@@ -14,14 +14,16 @@ This standardization allows for seamless conversions between different unit syst
 The concept of electric charge dates back to the early experiments of scientists like Benjamin Franklin and Charles-Augustin de Coulomb in the 18th century. The statcoulomb was introduced as part of the CGS system to facilitate calculations in electrostatics. Over the years, as technology advanced, the need for standardized units became evident, leading to the adoption of the International System of Units (SI) while still retaining the statcoulomb for specific applications.
 
 ### Example Calculation
-To illustrate the use of the statcoulomb, consider two point charges, each with a charge of 1 statC, placed 1 cm apart. The force \( F \) between them can be calculated using Coulomb's law:
+To illustrate the use of the statcoulomb, consider two point charges, each with a charge of 1 statC, placed 1 cm apart. The force $F$ between them can be calculated using Coulomb's law:
 
-\[ F = k \frac{q_1 \cdot q_2}{r^2} \]
+$$
+F = k \frac{q_1 \cdot q_2}{r^2}
+$$
 
 Where:
-- \( k \) is the electrostatic constant (1 dyne cm²/statC²),
-- \( q_1 \) and \( q_2 \) are the charges (1 statC each),
-- \( r \) is the distance (1 cm).
+- $k$ is the electrostatic constant (1 dyne cm²/statC²),
+- $q_1$ and $q_2$ are the charges (1 statC each),
+- $r$ is the distance (1 cm).
 
 Substituting the values, we find that the force exerted between the two charges is 1 dyne.
 

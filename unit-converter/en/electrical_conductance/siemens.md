@@ -12,19 +12,19 @@ The siemens unit was named after the German engineer Werner von Siemens, who mad
 ### Example Calculation
 To illustrate the concept of siemens, consider a circuit with a resistance of 5 ohms. The conductance can be calculated using the formula:
 
-\[ 
-G = \frac{1}{R} 
-\]
+$$
+G = \frac{1}{R}
+$$
 
 Where:
-- \( G \) is the conductance in siemens,
-- \( R \) is the resistance in ohms.
+- $G$ is the conductance in siemens,
+- $R$ is the resistance in ohms.
 
 For a resistance of 5 ohms:
 
-\[ 
-G = \frac{1}{5} = 0.2 \, S 
-\]
+$$
+G = \frac{1}{5} = 0.2 \, S
+$$
 
 ### Use of the Units
 The siemens unit is widely used in various fields, including electrical engineering, physics, and electronics. It helps in determining how well a material can conduct electricity, which is essential for designing circuits, analyzing electrical systems, and ensuring safety in electrical applications.

@@ -12,8 +12,12 @@ The concept of torque has been utilized since ancient times, but the formalizati
 ### Example Calculation
 To illustrate the use of the gram force meter, consider a scenario where a force of 50 grams is applied at a distance of 2 meters from the pivot point. The torque can be calculated as follows:
 
-\[ \text{Torque (gf·m)} = \text{Force (g)} \times \text{Distance (m)} \]
-\[ \text{Torque} = 50 \, \text{g} \times 2 \, \text{m} = 100 \, \text{gf·m} \]
+$$
+\text{Torque (gf·m)} = \text{Force (g)} \times \text{Distance (m)}
+$$
+$$
+\text{Torque} = 50 \, \text{g} \times 2 \, \text{m} = 100 \, \text{gf·m}
+$$
 
 ### Use of the Units
 The gram force meter is particularly useful in mechanical engineering, physics experiments, and various applications where precise measurements of torque are required. It allows engineers and scientists to design systems that require specific rotational forces, ensuring safety and efficiency.

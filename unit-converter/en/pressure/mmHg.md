@@ -12,11 +12,15 @@ The use of mercury in pressure measurement dates back to the 17th century when E
 ### Example Calculation
 To convert a pressure reading from mmHg to pascals, you can use the following formula:
 
-\[ \text{Pressure (Pa)} = \text{Pressure (mmHg)} \times 133.322 \]
+$$
+\text{Pressure (Pa)} = \text{Pressure (mmHg)} \times 133.322
+$$
 
 For instance, if you have a pressure reading of 760 mmHg, the equivalent in pascals would be:
 
-\[ 760 \, \text{mmHg} \times 133.322 \, \text{Pa/mmHg} = 101325.2 \, \text{Pa} \]
+$$
+760 \, \text{mmHg} \times 133.322 \, \text{Pa/mmHg} = 101325.2 \, \text{Pa}
+$$
 
 ### Use of the Units
 The mmHg unit is primarily used in the medical field to measure blood pressure, where normal readings are typically around 120/80 mmHg. Additionally, it is used in meteorology to report atmospheric pressure, with standard atmospheric pressure defined as 760 mmHg at sea level.

@@ -12,9 +12,9 @@ The concept of radioactivity was first discovered by Henri Becquerel in 1896, fo
 ### Example Calculation
 To illustrate the use of the radioactivity tool, consider a scenario where you want to convert 1000 becquerels to curies. Using the conversion factor (1 Ci = 3.7 x 10^10 Bq), you can perform the following calculation:
 
-\[ 
-\text{Curie} = \frac{1000 \, \text{Bq}}{3.7 \times 10^{10} \, \text{Bq/Ci}} \approx 2.7 \times 10^{-8} \, \text{Ci} 
-\]
+$$
+\text{Curie} = \frac{1000 \, \text{Bq}}{3.7 \times 10^{10} \, \text{Bq/Ci}} \approx 2.7 \times 10^{-8} \, \text{Ci}
+$$
 
 ### Use of the Units
 Radioactivity units are used in various applications, including:

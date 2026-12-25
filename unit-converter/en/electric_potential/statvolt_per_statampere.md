@@ -12,9 +12,9 @@ The concept of electric potential has evolved significantly since the early days
 ### Example Calculation
 To illustrate the use of the statvolt per statampere, consider a scenario where you need to convert 10 statV/statA to volts. Using the conversion factor (1 statV = 3.3356 x 10^-9 volts), the calculation would be:
 
-\[ 
-10 \, \text{statV/statA} \times 3.3356 \times 10^{-9} \, \text{V/statV} = 3.3356 \times 10^{-8} \, \text{V} 
-\]
+$$
+10 \, \text{statV/statA} \times 3.3356 \times 10^{-9} \, \text{V/statV} = 3.3356 \times 10^{-8} \, \text{V}
+$$
 
 ### Use of the Units
 The statvolt per statampere is particularly useful in theoretical physics, electrical engineering, and research where precise measurements of electric potential are required. It allows for the analysis of electrostatic forces and fields in a more manageable format.

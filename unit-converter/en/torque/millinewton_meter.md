@@ -12,11 +12,15 @@ The concept of torque has been around since the early days of physics, but the f
 ### Example Calculation
 To illustrate the use of the millinewton meter, consider a scenario where a force of 10 millinewtons is applied at a distance of 0.5 meters from a pivot point. The torque can be calculated using the formula:
 
-\[ \text{Torque (mN·m)} = \text{Force (mN)} \times \text{Distance (m)} \]
+$$
+\text{Torque (mN·m)} = \text{Force (mN)} \times \text{Distance (m)}
+$$
 
 In this case, the torque would be:
 
-\[ \text{Torque} = 10 \, \text{mN} \times 0.5 \, \text{m} = 5 \, \text{mN·m} \]
+$$
+\text{Torque} = 10 \, \text{mN} \times 0.5 \, \text{m} = 5 \, \text{mN·m}
+$$
 
 ### Use of the Units
 The millinewton meter is widely used in various applications, including:

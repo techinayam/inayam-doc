@@ -11,9 +11,9 @@ The concept of measuring liquid volumes dates back to ancient civilizations, but
 
 ### Example Calculation
 To convert a volume measurement from milliliters to liters, simply divide the number of milliliters by 1,000. For instance, if you have 250 mL of a solution, the equivalent in liters would be:
-\[ 
-\text{Volume in Liters} = \frac{250 \, \text{mL}}{1000} = 0.25 \, \text{L} 
-\]
+$$
+\text{Volume in Liters} = \frac{250 \, \text{mL}}{1000} = 0.25 \, \text{L}
+$$
 
 ### Use of the Units
 Milliliters per liter is commonly used in various applications, such as calculating concentrations in solutions, determining fuel efficiency in vehicles, and measuring ingredients in cooking and baking. Understanding this unit is essential for professionals in fields like pharmacology, environmental science, and food technology.

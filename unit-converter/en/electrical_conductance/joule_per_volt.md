@@ -12,7 +12,9 @@ The concept of electrical conductance has evolved significantly since the early 
 ### Example Calculation
 To illustrate the use of Joule per Volt, consider a scenario where a circuit operates at 10 volts and transfers 50 joules of energy. The conductance can be calculated as follows:
 
-\[ \text{Conductance (J/V)} = \frac{\text{Energy (J)}}{\text{Voltage (V)}} = \frac{50 \text{ J}}{10 \text{ V}} = 5 \text{ J/V} \]
+$$
+\text{Conductance (J/V)} = \frac{\text{Energy (J)}}{\text{Voltage (V)}} = \frac{50 \text{ J}}{10 \text{ V}} = 5 \text{ J/V}
+$$
 
 ### Use of the Units
 Joule per Volt is commonly used in electrical engineering, physics, and various scientific fields. It helps in analyzing circuits, understanding energy efficiency, and optimizing electrical systems. By converting between different units of conductance, users can gain insights into their electrical applications.

@@ -14,9 +14,13 @@ The concept of measuring light dates back to the early studies of optics and pho
 
 To illustrate how to use the Illuminance Index, consider a scenario where you want to measure the light intensity in a room. If a light source emits 1000 lumens and the area of the room is 20 square meters, the illuminance can be calculated as follows:
 
-\[ \text{Illuminance (lx)} = \frac{\text{Total Lumens}}{\text{Area (m}^2\text{)}} \]
+$$
+\text{Illuminance (lx)} = \frac{\text{Total Lumens}}{\text{Area (m}^2\text{)}}
+$$
 
-\[ \text{Illuminance (lx)} = \frac{1000 \text{ lumens}}{20 \text{ m}^2} = 50 \text{ lux} \]
+$$
+\text{Illuminance (lx)} = \frac{1000 \text{ lumens}}{20 \text{ m}^2} = 50 \text{ lux}
+$$
 
 ### Use of the Units
 

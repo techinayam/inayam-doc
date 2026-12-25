@@ -11,9 +11,13 @@ The concept of temperature and its measurement has evolved significantly over th
 
 ### Example Calculation
 To illustrate the use of the freezing point of water, consider a scenario where you need to convert temperatures from Fahrenheit to Celsius. The formula for conversion is:
-\[ °C = (°F - 32) \times \frac{5}{9} \]
+$$
+°C = (°F - 32) \times \frac{5}{9}
+$$
 For example, if the temperature is 32 °F:
-\[ °C = (32 - 32) \times \frac{5}{9} = 0 °C \]
+$$
+°C = (32 - 32) \times \frac{5}{9} = 0 °C
+$$
 This confirms that 32 °F is the freezing point of water.
 
 ### Use of the Units
@@ -41,7 +45,7 @@ To interact with the Freezing Point of Water tool, follow these simple steps:
    - The freezing point of water is 32 °F.
 
 2. **How do I convert Celsius to Fahrenheit?**
-   - Use the formula: \( °F = (°C \times \frac{9}{5}) + 32 \).
+   - Use the formula: $°F = (°C \times \frac{9}{5}) + 32$.
 
 3. **Why is the freezing point of water important?**
    - It serves as a critical reference point in scientific research, weather forecasting, and food preservation.

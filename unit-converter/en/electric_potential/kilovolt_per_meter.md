@@ -12,16 +12,20 @@ The concept of electric fields dates back to the early studies of electricity in
 ### Example Calculation
 To illustrate the use of kilovolt per meter, consider a scenario where a high-voltage transmission line creates an electric field strength of 10 kV/m. If a charged particle with a charge of 1 microcoulomb (1 µC) is placed in this field, the force exerted on the particle can be calculated using the formula:
 
-\[ F = E \times q \]
+$$
+F = E \times q
+$$
 
 Where:
-- \( F \) is the force in newtons (N),
-- \( E \) is the electric field strength in kV/m,
-- \( q \) is the charge in coulombs (C).
+- $F$ is the force in newtons (N),
+- $E$ is the electric field strength in kV/m,
+- $q$ is the charge in coulombs (C).
 
 Substituting the values:
 
-\[ F = 10 \, \text{kV/m} \times 1 \, \mu C = 10 \times 10^{-3} \, N = 0.01 \, N \]
+$$
+F = 10 \, \text{kV/m} \times 1 \, \mu C = 10 \times 10^{-3} \, N = 0.01 \, N
+$$
 
 This example demonstrates how kV/m is used to calculate the force on charged particles in an electric field.
 
@@ -56,7 +60,7 @@ To interact with the kilovolt per meter tool on our website, follow these steps:
    Kilovolt per meter is used in electrical engineering, telecommunications, and safety assessments in high-voltage environments.
 
 4. **How is electric field strength calculated?**
-   Electric field strength can be calculated using the formula \( E = F/q \), where \( E \) is the electric field strength, \( F \) is the force, and \( q \) is the charge.
+   Electric field strength can be calculated using the formula $E = F/q$, where $E$ is the electric field strength, $F$ is the force, and $q$ is the charge.
 
 5. **Why is understanding kV/m important?**
    Understanding kilovolt per meter is essential for ensuring safety in high-voltage environments and for conducting accurate electrical engineering calculations.

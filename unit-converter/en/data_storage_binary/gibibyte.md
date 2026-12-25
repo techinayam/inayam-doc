@@ -11,9 +11,13 @@ The term "gibibyte" was introduced to address the ambiguity surrounding the term
 
 ### Example Calculation
 To convert gigabytes to gibibytes, you can use the following formula:
-\[ \text{GiB} = \frac{\text{GB} \times 10^9}{2^{30}} \]
+$$
+\text{GiB} = \frac{\text{GB} \times 10^9}{2^{30}}
+$$
 For example, if you have 2 gigabytes (GB):
-\[ \text{GiB} = \frac{2 \times 10^9}{1,073,741,824} \approx 1.86 \text{ GiB} \]
+$$
+\text{GiB} = \frac{2 \times 10^9}{1{,}073{,}741{,}824} \approx 1.86 \text{ GiB}
+$$
 
 ### Use of the Units
 Gibibytes are widely used in various computing contexts, including:

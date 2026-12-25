@@ -13,9 +13,9 @@ The concept of electrical conductance emerged in the early 19th century, with th
 
 ### Example Calculation
 To illustrate the use of Ampere per Volt, consider a circuit with a voltage of 10 volts and a current of 2 amperes. The conductance can be calculated as follows:
-\[ 
-G = \frac{I}{V} = \frac{2 \, \text{A}}{10 \, \text{V}} = 0.2 \, \text{A/V} 
-\]
+$$
+G = \frac{I}{V} = \frac{2 \, \text{A}}{10 \, \text{V}} = 0.2 \, \text{A/V}
+$$
 This means the conductance of the circuit is 0.2 A/V, indicating how easily current flows through it.
 
 ### Use of the Units
@@ -39,7 +39,7 @@ To use the Ampere per Volt converter tool on our website, follow these simple st
 Ampere per Volt (A/V) is a unit of electrical conductance that measures how easily current flows through a conductor when a voltage is applied.
 
 **2. How is conductance calculated?**  
-Conductance is calculated using the formula \( G = \frac{I}{V} \), where \( I \) is the current in amperes and \( V \) is the voltage in volts.
+Conductance is calculated using the formula $G = \frac{I}{V}$, where $I$ is the current in amperes and $V$ is the voltage in volts.
 
 **3. What is the relationship between Ampere per Volt and Siemens?**  
 1 A/V is equivalent to 1 Siemens (S), which is the SI unit for electrical conductance.

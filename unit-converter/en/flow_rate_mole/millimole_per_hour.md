@@ -12,9 +12,9 @@ The concept of measuring substances in moles dates back to the early 19th centur
 ### Example Calculation
 To illustrate how to convert flow rates, consider a scenario where a chemical reaction produces 0.5 mmol of a substance in 30 minutes. To express this rate in mmol/h, you would calculate:
 
-\[
+$$
 \text{Flow Rate} = \frac{0.5 \text{ mmol}}{0.5 \text{ h}} = 1 \text{ mmol/h}
-\]
+$$
 
 ### Use of the Units
 Millimole per hour is widely used in various applications, including:

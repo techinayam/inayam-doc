@@ -9,7 +9,7 @@ Megahertz is used universally across FM radio broadcasting ($88\text{MHz} - 108\
 
 ### Quick Megahertz Frequency Conversion Reference Table
 
-Search engines frequently feature frequency reference tables in search snippets:
+Use this table for quick conversions:
 
 | Megahertz (MHz) | Hertz (Hz) | Kilohertz (kHz) | Gigahertz (GHz) | Radio / Technology Application |
 | :--- | :--- | :--- | :--- | :--- |
@@ -48,9 +48,9 @@ VHF Commercial FM radio stations operate in the **88 MHz to 108 MHz** frequency 
 
 ### Related Frequency Unit Converters
 Convert frequency metrics across electronics and physics standards:
-- [Hertz (Hz) Converter](https://www.inayam.co/unit-converter/frequency/hertz) – Convert hertz to megahertz.
-- [Kilohertz (kHz) Converter](https://www.inayam.co/unit-converter/frequency/kilohertz) – Convert kilohertz to megahertz.
-- [Gigahertz (GHz) Converter](https://www.inayam.co/unit-converter/frequency/gigahertz) – Convert megahertz to gigahertz.
+- [Hertz (Hz) Converter](https://www.inayam.co/unit-converter/frequency/hertz-to-megahertz) – Convert hertz to megahertz.
+- [Kilohertz (kHz) Converter](https://www.inayam.co/unit-converter/frequency/kilohertz-to-megahertz) – Convert kilohertz to megahertz.
+- [Gigahertz (GHz) Converter](https://www.inayam.co/unit-converter/frequency/gigahertz-to-megahertz) – Convert megahertz to gigahertz.
 
 ---
 

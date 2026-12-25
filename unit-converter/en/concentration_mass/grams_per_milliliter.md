@@ -14,7 +14,9 @@ The concept of density has been known since ancient times, but the specific use 
 ### Example Calculation
 To illustrate how to use the grams per milliliter tool, consider a solution containing 5 grams of salt dissolved in 100 milliliters of water. The density can be calculated as follows:
 
-\[ \text{Density (g/mL)} = \frac{\text{Mass (g)}}{\text{Volume (mL)}} = \frac{5 \text{ g}}{100 \text{ mL}} = 0.05 \text{ g/mL} \]
+$$
+\text{Density (g/mL)} = \frac{\text{Mass (g)}}{\text{Volume (mL)}} = \frac{5 \text{ g}}{100 \text{ mL}} = 0.05 \text{ g/mL}
+$$
 
 ### Use of the Units
 The grams per milliliter unit is commonly used in various fields, including:

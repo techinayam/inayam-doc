@@ -12,11 +12,15 @@ The concept of conductance has evolved over centuries, with early studies in ele
 ### Example Calculation
 To illustrate conductance, consider a circuit with a resistance of 10 ohms. The conductance (G) can be calculated using the formula:
 
-\[ G = \frac{1}{R} \]
+$$
+G = \frac{1}{R}
+$$
 
 Where R is the resistance in ohms. Thus, for a resistance of 10 ohms:
 
-\[ G = \frac{1}{10} = 0.1 \, S \]
+$$
+G = \frac{1}{10} = 0.1 \, S
+$$
 
 This means the circuit has a conductance of 0.1 siemens.
 
@@ -44,7 +48,7 @@ To effectively use the Conductance tool on our website, follow these steps:
    Conductance is a measure of how easily electricity flows through a material, expressed in siemens (S).
 
 2. **How do I convert resistance to conductance?**
-   You can convert resistance to conductance using the formula \( G = \frac{1}{R} \), where R is the resistance in ohms.
+   You can convert resistance to conductance using the formula $G = \frac{1}{R}$, where R is the resistance in ohms.
 
 3. **What are the units of conductance?**
    The standard unit of conductance is the siemens (S), which is the reciprocal of ohms.

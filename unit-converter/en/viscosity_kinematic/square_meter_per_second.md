@@ -12,9 +12,13 @@ The concept of viscosity has evolved over centuries, with early studies dating b
 ### Example Calculation
 To illustrate the use of square meter per second, consider a fluid with a dynamic viscosity of 0.89 mPa·s (millipascal-seconds) and a density of 1000 kg/m³. The kinematic viscosity can be calculated as follows:
 
-\[ \text{Kinematic Viscosity} (ν) = \frac{\text{Dynamic Viscosity} (μ)}{\text{Density} (ρ)} \]
+$$
+\text{Kinematic Viscosity} (ν) = \frac{\text{Dynamic Viscosity} (μ)}{\text{Density} (ρ)}
+$$
 
-\[ ν = \frac{0.89 \, \text{mPa·s}}{1000 \, \text{kg/m³}} = 0.00089 \, \text{m²/s} \]
+$$
+ν = \frac{0.89 \, \text{mPa·s}}{1000 \, \text{kg/m³}} = 0.00089 \, \text{m²/s}
+$$
 
 ### Use of the Units
 Square meter per second is widely used in various applications, including:

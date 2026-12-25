@@ -12,7 +12,9 @@ The hectare was first introduced in the 18th century as part of the metric syste
 ### Example Calculation
 To illustrate the use of hectares per second, consider a scenario where a machine processes 5 hectares of land in 10 seconds. The calculation would be as follows:
 
-\[ \text{Flow Rate} = \frac{\text{Area}}{\text{Time}} = \frac{5 \text{ ha}}{10 \text{ s}} = 0.5 \text{ ha/s} \]
+$$
+\text{Flow Rate} = \frac{\text{Area}}{\text{Time}} = \frac{5 \text{ ha}}{10 \text{ s}} = 0.5 \text{ ha/s}
+$$
 
 ### Use of the Units
 Hectares per second is commonly used in agricultural machinery specifications, environmental impact assessments, and land management studies. It helps professionals gauge the efficiency of land use and the speed of operations in various sectors.

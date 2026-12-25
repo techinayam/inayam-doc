@@ -12,9 +12,9 @@ The concept of electrical resistance was first introduced by Georg Simon Ohm in 
 ### Example Calculation
 To convert resistance values from ohms to megaohms, simply divide the value in ohms by 1,000,000. For example, if you have a resistance of 5,000,000 ohms, the conversion to megaohms would be:
 
-\[ 
-5,000,000 \, \text{Ω} \div 1,000,000 = 5 \, \text{MΩ} 
-\]
+$$
+5{,}000{,}000 \, \text{Ω} \div 1{,}000{,}000 = 5 \, \text{MΩ}
+$$
 
 ### Use of the Units
 Megaohms are particularly useful in applications involving high resistance measurements, such as insulation testing, circuit design, and troubleshooting. They help engineers and technicians assess the quality and safety of electrical components, ensuring that systems operate efficiently and without risk of failure.

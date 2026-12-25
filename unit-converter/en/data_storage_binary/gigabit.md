@@ -12,9 +12,9 @@ The concept of the gigabit emerged with the growth of computer technology and th
 ### Example Calculation
 To illustrate the use of gigabits, consider a scenario where you are downloading a file that is 2 gigabytes in size. To convert this into gigabits, you would multiply by 8 (since 1 byte = 8 bits):
 
-\[ 
-2 \text{ GB} \times 8 = 16 \text{ Gb} 
-\]
+$$
+2 \text{ GB} \times 8 = 16 \text{ Gb}
+$$
 
 This means that the file size is equivalent to 16 gigabits.
 

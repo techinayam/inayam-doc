@@ -24,9 +24,9 @@ To illustrate how to use the arcminutes per second squared tool, consider an exa
 
 Using the formula for angular acceleration (α):
 
-\[
+$$
 α = \frac{ω₁ - ω₀}{t} = \frac{120 - 0}{4} = 30 \, \text{arcmin/s²}
-\]
+$$
 
 ### Use of the Units
 

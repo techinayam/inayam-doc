@@ -10,11 +10,11 @@ The ppb unit is standardized across various scientific disciplines, ensuring con
 The concept of measuring concentrations in parts per billion emerged in the mid-20th century as analytical techniques advanced, allowing scientists to detect and quantify substances at extremely low levels. The use of ppb has become increasingly important in environmental monitoring, particularly in assessing air and water quality.
 
 ### Example Calculation
-To illustrate how to convert concentrations to ppb, consider a solution containing 0.0001 grams of a substance in 1 liter of water. Since 1 liter of water weighs approximately 1 billion grams, the concentration can be calculated as follows:
+To illustrate how to convert concentrations to ppb, consider a solution containing 0.0001 grams of a substance in 1 liter of water. Since 1 liter of water weighs approximately 1,000 grams, the concentration can be calculated as follows:
 
-\[
-\text{Concentration (ppb)} = \left( \frac{0.0001 \text{ g}}{1,000,000,000 \text{ g}} \right) \times 1,000,000,000 = 0.1 \text{ ppb}
-\]
+$$
+\text{Concentration (ppb)} = \left( \frac{0.0001 \text{ g}}{1{,}000 \text{ g}} \right) \times 1{,}000{,}000{,}000 = 100 \text{ ppb}
+$$
 
 ### Use of the Units
 The ppb unit is widely used in various applications, including:
@@ -24,10 +24,9 @@ The ppb unit is widely used in various applications, including:
 
 ### Usage Guide
 To use the Parts Per Billion (ppb) tool effectively, follow these steps:
-1. **Input the Concentration**: Enter the value of the substance you wish to measure.
-2. **Select the Base Unit**: Choose the appropriate base unit for your measurement (e.g., grams, liters).
-3. **Calculate**: Click on the calculate button to convert your input into ppb.
-4. **Interpret Results**: Review the results provided by the tool, which will indicate the concentration in ppb.
+1. **Enter the Value**: Type the number you wish to convert in ppb.
+2. **Select the Unit**: Choose the unit you want to convert to, such as ppm. For µg/L, you also need the density of the solution.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - **Double-Check Inputs**: Ensure that the values you enter are accurate to avoid miscalculations.
@@ -47,7 +46,7 @@ To use the Parts Per Billion (ppb) tool effectively, follow these steps:
    Measuring in ppb is crucial for detecting trace levels of contaminants or substances in various fields such as environmental science, pharmaceuticals, and food safety.
 
 4. **Can I use the ppb tool for different substances?**
-   Yes, the ppb tool can be used for any substance, provided you input the correct concentration and base unit.
+   Yes. Converting ppb to ppm or percent is the same for every substance. For µg/L you need the density of the solution: in water, 1 ppb is about 1 µg/L.
 
 5. **Where can I find more information about concentration units?**
    For more information on concentration units and conversions, visit our [Concentration Molar Converter](https://www.inayam.co/unit-converter/concentration_molar).

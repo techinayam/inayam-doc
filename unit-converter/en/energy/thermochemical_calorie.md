@@ -12,10 +12,14 @@ The concept of the calorie dates back to the 19th century when scientists began 
 ### Example Calculation
 To illustrate the use of the thermochemical calorie, consider a simple example: If 10 grams of water is heated from 20°C to 30°C, the energy required can be calculated using the formula:
 
-\[ \text{Energy (th cal)} = \text{mass (g)} \times \text{temperature change (°C)} \]
+$$
+\text{Energy (th cal)} = \text{mass (g)} \times \text{temperature change (°C)}
+$$
 
 In this case:
-\[ \text{Energy} = 10 \, \text{g} \times (30 - 20) \, \text{°C} = 10 \, \text{g} \times 10 \, \text{°C} = 100 \, \text{th cal} \]
+$$
+\text{Energy} = 10 \, \text{g} \times (30 - 20) \, \text{°C} = 10 \, \text{g} \times 10 \, \text{°C} = 100 \, \text{th cal}
+$$
 
 ### Use of the Units
 The thermochemical calorie is widely used in various scientific applications, including:

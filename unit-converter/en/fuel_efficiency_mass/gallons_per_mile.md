@@ -18,7 +18,9 @@ The concept of measuring fuel efficiency dates back to the early 20th century wh
 
 To illustrate how to use the gallons per mile metric, consider a vehicle that consumes 10 gallons of fuel to travel 100 miles. To calculate the fuel efficiency in gal/mi, you would divide the total gallons by the total miles:
 
-\[ \text{Fuel Efficiency} = \frac{\text{Total Gallons}}{\text{Total Miles}} = \frac{10 \text{ gal}}{100 \text{ mi}} = 0.1 \text{ gal/mi} \]
+$$
+\text{Fuel Efficiency} = \frac{\text{Total Gallons}}{\text{Total Miles}} = \frac{10 \text{ gal}}{100 \text{ mi}} = 0.1 \text{ gal/mi}
+$$
 
 ### Use of the Units
 

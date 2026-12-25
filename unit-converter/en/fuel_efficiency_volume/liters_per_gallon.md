@@ -18,11 +18,15 @@ The concept of measuring fuel efficiency has evolved significantly over the year
 
 To convert liters per gallon to gallons per liter, you can use the following formula:
 
-\[ \text{L/gal} = \frac{\text{liters}}{\text{gallons}} \]
+$$
+\text{L/gal} = \frac{\text{liters}}{\text{gallons}}
+$$
 
 For example, if a vehicle consumes 8 liters of fuel for every 100 kilometers traveled, the conversion to gallons would be:
 
-\[ 8 \text{ L} \times 0.264172 \text{ (gallons per liter)} \approx 2.11 \text{ gallons} \]
+$$
+8 \text{ L} \times 0.264172 \text{ (gallons per liter)} \approx 2.11 \text{ gallons}
+$$
 
 ### Use of the Units
 
@@ -55,7 +59,7 @@ To use the Liters per Gallon converter:
    - Liters and gallons are both units of volume, but they differ in measurement. A US gallon is approximately 3.785 liters, while a UK gallon is about 4.546 liters.
 
 2. **How do I convert liters per gallon to gallons per liter?**
-   - To convert liters per gallon to gallons per liter, you can use the formula: \[ \text{gal/L} = \frac{1}{\text{L/gal}} \].
+   - To convert liters per gallon to gallons per liter, you can use the formula: $\text{gal/L} = \frac{1}{\text{L/gal}}$.
 
 3. **Why is it important to understand fuel efficiency metrics?**
    - Understanding fuel efficiency metrics helps consumers make informed decisions about vehicle purchases, assess environmental impact, and manage fuel costs effectively.

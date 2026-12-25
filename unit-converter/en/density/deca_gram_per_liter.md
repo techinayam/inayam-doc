@@ -12,11 +12,15 @@ The concept of density has been studied for centuries, with early measurements d
 ### Example Calculation
 To calculate the density of a substance in decagrams per liter, you can use the formula:
 
-\[ \text{Density (dag/L)} = \frac{\text{Mass (g)}}{\text{Volume (L)}} \]
+$$
+\text{Density (dag/L)} = \frac{\text{Mass (g)}}{\text{Volume (L)}}
+$$
 
 For example, if you have a substance with a mass of 50 grams and a volume of 2 liters, the density would be:
 
-\[ \text{Density} = \frac{50 \, \text{g}}{2 \, \text{L}} = 25 \, \text{dag/L} \]
+$$
+\text{Density} = \frac{50 \, \text{g}}{2 \, \text{L}} = 25 \, \text{dag/L}
+$$
 
 ### Use of the Units
 The decagram per liter is commonly used in laboratories, food production, and various industries to measure the density of liquids and solids. Understanding the density of materials can help in quality control, formulation, and compliance with safety standards.

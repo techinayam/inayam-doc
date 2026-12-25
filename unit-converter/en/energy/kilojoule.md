@@ -9,7 +9,7 @@ Kilojoules are universally used across nutrition food labeling (Australia, New Z
 
 ### Quick Kilojoule Energy Conversion Reference Table
 
-Search engines frequently feature energy conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Kilojoules (kJ) | Joules (J) | Calories (cal) | Kilocalories (kcal / Food Cal) | Watt-Hours (Wh) | Kilowatt-Hours (kWh) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -39,9 +39,9 @@ $$\text{Energy in kcal} = \frac{2,100 \text{ kJ}}{4.184 \text{ kJ/kcal}} \approx
 
 ### Related Energy Unit Converters
 Convert energy metrics across physics and engineering standards:
-- [Joule (J) Converter](https://www.inayam.co/unit-converter/energy/joule) – Convert joules to kilojoules.
-- [Kilocalorie (kcal / Calorie) Converter](https://www.inayam.co/unit-converter/energy/kilocalorie) – Convert food calories to kilojoules.
-- [Watt-Hour (Wh) Converter](https://www.inayam.co/unit-converter/energy/watt_hour) – Convert electrical watt-hours to kilojoules.
+- [Joule (J) Converter](https://www.inayam.co/unit-converter/energy/joule-to-kilojoule) – Convert joules to kilojoules.
+- [Kilocalorie (kcal / Calorie) Converter](https://www.inayam.co/unit-converter/energy/kilocalorie-to-kilojoule) – Convert food calories to kilojoules.
+- [Watt-Hour (Wh) Converter](https://www.inayam.co/unit-converter/energy/watt_hour-to-kilojoule) – Convert electrical watt-hours to kilojoules.
 
 ---
 

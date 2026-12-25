@@ -12,9 +12,13 @@ The concept of measuring light dates back to the early 19th century when scienti
 ### Example Calculation
 To illustrate the use of lumen per square centimeter, consider a light source that emits 1000 lumens evenly across a surface area of 100 square centimeters. The illuminance can be calculated as follows:
 
-\[ \text{Illuminance (lm/cm²)} = \frac{\text{Total Lumens}}{\text{Area (cm²)}} \]
+$$
+\text{Illuminance (lm/cm²)} = \frac{\text{Total Lumens}}{\text{Area (cm²)}}
+$$
 
-\[ \text{Illuminance} = \frac{1000 \, \text{lm}}{100 \, \text{cm²}} = 10 \, \text{lm/cm²} \]
+$$
+\text{Illuminance} = \frac{1000 \, \text{lm}}{100 \, \text{cm²}} = 10 \, \text{lm/cm²}
+$$
 
 ### Use of the Units
 Lumen per square centimeter is widely used in various applications, including:

@@ -18,11 +18,15 @@ The concept of viscosity dates back to the 17th century, with significant contri
 
 To illustrate how dynamic viscosity works, consider a fluid with a shear stress of 5 pascals and a shear rate of 2 s⁻¹. The dynamic viscosity can be calculated using the formula:
 
-\[ \text{Dynamic Viscosity} (\mu) = \frac{\text{Shear Stress} (\tau)}{\text{Shear Rate} (\dot{\gamma})} \]
+$$
+\text{Dynamic Viscosity} (\mu) = \frac{\text{Shear Stress} (\tau)}{\text{Shear Rate} (\dot{\gamma})}
+$$
 
 In this case:
 
-\[ \mu = \frac{5 \, \text{Pa}}{2 \, \text{s}^{-1}} = 2.5 \, \text{Pa·s} \]
+$$
+\mu = \frac{5 \, \text{Pa}}{2 \, \text{s}^{-1}} = 2.5 \, \text{Pa·s}
+$$
 
 ### Use of the Units
 

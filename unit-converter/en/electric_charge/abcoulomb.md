@@ -12,12 +12,14 @@ The concept of electric charge has evolved significantly since the early studies
 ### Example Calculation
 To illustrate the use of the abcoulomb, consider a scenario where you need to calculate the force between two charges. If you have two charges of 1 abC each placed 1 cm apart, the force can be calculated using Coulomb's law. The force (F) is given by:
 
-\[ F = k \frac{q_1 \cdot q_2}{r^2} \]
+$$
+F = k \frac{q_1 \cdot q_2}{r^2}
+$$
 
 Where:
-- \( k \) is the electrostatic constant,
-- \( q_1 \) and \( q_2 \) are the charges (1 abC each),
-- \( r \) is the distance (1 cm).
+- $k$ is the electrostatic constant,
+- $q_1$ and $q_2$ are the charges (1 abC each),
+- $r$ is the distance (1 cm).
 
 ### Use of the Units
 The abcoulomb is primarily used in theoretical physics and certain engineering applications where the CGS system is still relevant. It is essential for calculations involving electric forces, fields, and potentials in specific contexts.

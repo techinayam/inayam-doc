@@ -12,9 +12,9 @@ The term "mebibyte" was introduced in 1998 by the IEC to address the confusion c
 ### Example Calculation
 To illustrate the use of the mebibyte per hour, consider a scenario where a file of 5,000 MiB needs to be transferred. If the transfer rate is 1,000 MiB/h, the time required for the transfer can be calculated as follows:
 
-\[
+$$
 \text{Time (hours)} = \frac{\text{Total Data (MiB)}}{\text{Transfer Rate (MiB/h)}} = \frac{5000 \text{ MiB}}{1000 \text{ MiB/h}} = 5 \text{ hours}
-\]
+$$
 
 ### Use of the Units
 Mebibyte per hour is commonly used in various fields, including network engineering, data center management, and cloud computing. It helps professionals assess the efficiency of data transfers, plan bandwidth requirements, and optimize data storage solutions.

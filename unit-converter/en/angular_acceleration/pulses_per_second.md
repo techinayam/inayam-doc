@@ -12,7 +12,9 @@ The concept of measuring frequency dates back to the early studies of waveforms 
 ### Example Calculation
 To illustrate the use of PPS, consider a scenario where a device emits 100 pulses in 5 seconds. To calculate the frequency in PPS, you would divide the total number of pulses by the time in seconds:
 
-\[ \text{Frequency (PPS)} = \frac{\text{Total Pulses}}{\text{Time (seconds)}} = \frac{100 \text{ pulses}}{5 \text{ seconds}} = 20 \text{ PPS} \]
+$$
+\text{Frequency (PPS)} = \frac{\text{Total Pulses}}{\text{Time (seconds)}} = \frac{100 \text{ pulses}}{5 \text{ seconds}} = 20 \text{ PPS}
+$$
 
 ### Use of the Units
 Pulses per second is widely used in fields such as:

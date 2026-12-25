@@ -12,7 +12,9 @@ The concept of data transfer rates has evolved significantly since the inception
 ### Example Calculation
 To illustrate the use of the exabit per hour unit, consider a scenario where a data center transfers 2 exabits of data in 2 hours. The data transfer speed can be calculated as follows:
 
-\[ \text{Speed} = \frac{\text{Total Data Transferred}}{\text{Time}} = \frac{2 \text{ Eb}}{2 \text{ hours}} = 1 \text{ Eb/h} \]
+$$
+\text{Speed} = \frac{\text{Total Data Transferred}}{\text{Time}} = \frac{2 \text{ Eb}}{2 \text{ hours}} = 1 \text{ Eb/h}
+$$
 
 ### Use of the Units
 Exabit per hour is particularly useful in evaluating the performance of high-capacity networks, such as those used in cloud computing, big data analytics, and high-definition video streaming. It allows network engineers and IT professionals to assess and optimize data transfer capabilities effectively.

@@ -11,9 +11,13 @@ The concept of viscosity dates back to the early 19th century, with the term "po
 
 ### Example Calculation
 To convert viscosity from centipoise to pascal-seconds (Pa·s), you can use the following formula:
-\[ \text{Viscosity (Pa·s)} = \text{Viscosity (cP)} \times 0.001 \]
+$$
+\text{Viscosity (Pa·s)} = \text{Viscosity (cP)} \times 0.001
+$$
 For example, if you have a viscosity of 50 cP, the conversion to Pa·s would be:
-\[ 50 \, \text{cP} \times 0.001 = 0.05 \, \text{Pa·s} \]
+$$
+50 \, \text{cP} \times 0.001 = 0.05 \, \text{Pa·s}
+$$
 
 ### Use of the Units
 Centipoise per second is commonly used in industries such as food processing, pharmaceuticals, and petrochemicals. It helps in determining the flow characteristics of various fluids, which is essential for quality control and product formulation.

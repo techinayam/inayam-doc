@@ -12,7 +12,9 @@ The concept of data measurement has evolved significantly since the inception of
 ### Example Calculation
 To illustrate the use of PBps, consider a data center that transfers 5 petabytes of data in 10 seconds. The calculation for the transfer rate would be:
 
-\[ \text{Transfer Rate} = \frac{\text{Total Data Transferred}}{\text{Time}} = \frac{5 \text{ PB}}{10 \text{ s}} = 0.5 \text{ PBps} \]
+$$
+\text{Transfer Rate} = \frac{\text{Total Data Transferred}}{\text{Time}} = \frac{5 \text{ PB}}{10 \text{ s}} = 0.5 \text{ PBps}
+$$
 
 ### Use of the Units
 Petabyte per second is commonly used in scenarios involving large-scale data transfers, such as cloud storage services, data backup solutions, and high-performance computing applications. Understanding this unit helps businesses and IT professionals assess their data handling capabilities and optimize their infrastructure accordingly.

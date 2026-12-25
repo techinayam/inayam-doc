@@ -14,9 +14,13 @@ The concept of torque has been around since the early days of physics, but the s
 ### Example Calculation
 To illustrate how to use the kilogram force centimeter, consider a scenario where a force of 5 kgf is applied at a distance of 10 cm from the pivot point. The torque can be calculated as follows:
 
-\[ \text{Torque (kgf·cm)} = \text{Force (kgf)} \times \text{Distance (cm)} \]
+$$
+\text{Torque (kgf·cm)} = \text{Force (kgf)} \times \text{Distance (cm)}
+$$
 
-\[ \text{Torque} = 5 \, \text{kgf} \times 10 \, \text{cm} = 50 \, \text{kgf·cm} \]
+$$
+\text{Torque} = 5 \, \text{kgf} \times 10 \, \text{cm} = 50 \, \text{kgf·cm}
+$$
 
 ### Use of the Units
 The kilogram force centimeter is particularly useful in mechanical engineering, automotive design, and any field where rotational forces are critical. It helps in determining the effectiveness of engines, motors, and other machinery.

@@ -12,11 +12,15 @@ The concept of molality emerged in the late 19th century as chemists sought more
 ### Example Calculation
 To calculate molality, use the formula:
 
-\[ \text{Molality (m)} = \frac{\text{moles of solute}}{\text{mass of solvent (kg)}} \]
+$$
+\text{Molality (m)} = \frac{\text{moles of solute}}{\text{mass of solvent (kg)}}
+$$
 
 For instance, if you dissolve 2 moles of sodium chloride (NaCl) in 1 kg of water, the molality of the solution would be:
 
-\[ m = \frac{2 \text{ moles}}{1 \text{ kg}} = 2 \text{ mol/kg} \]
+$$
+m = \frac{2 \text{ moles}}{1 \text{ kg}} = 2 \text{ mol/kg}
+$$
 
 ### Use of the Units
 Molality is widely used in various fields, including chemistry, biochemistry, and environmental science. It is particularly valuable in situations where temperature changes may affect the volume of the solution, making it an essential metric for accurate scientific calculations.
@@ -40,7 +44,7 @@ To interact with our molality tool, simply follow these steps:
    - Molality is a concentration unit that measures the number of moles of solute per kilogram of solvent, expressed as mol/kg.
 
 2. **How do I calculate molality?**
-   - Molality can be calculated using the formula: \( m = \frac{\text{moles of solute}}{\text{mass of solvent (kg)}} \).
+   - Molality can be calculated using the formula: $m = \frac{\text{moles of solute}}{\text{mass of solvent (kg)}}$.
 
 3. **Why is molality preferred over molarity?**
    - Molality is preferred in situations where temperature changes may affect the volume of the solution, as it is based on the mass of the solvent, which remains constant.

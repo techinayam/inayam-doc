@@ -37,19 +37,13 @@ To effectively use the centimeter per hour conversion tool, follow these steps:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is 100 miles to km?**
-   - 100 miles is approximately 160.93 kilometers.
+1. **When is centimeter per hour useful?**
+   - For very slow movement, such as water soaking into soil or some glaciers.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000 (1 bar = 100,000 pascal).
+2. **How do I convert centimeter per hour to centimeter per second?**
+   - Divide by 3,600. For example, 5 cm/h = 0.00138889 cm/s.
 
-3. **What is the difference between a tonne and a kilogram?**
-   - 1 tonne is equal to 1,000 kilograms.
-
-4. **How can I calculate the date difference?**
-   - Use a date difference calculator to find the number of days, months, or years between two dates.
-
-5. **What is the conversion from milliampere to ampere?**
-   - To convert milliampere to ampere, divide the value in milliampere by 1,000 (1 milliampere = 0.001 ampere).
+3. **How do I convert centimeter per hour to millimeter per second?**
+   - Divide by 360. For example, 5 cm/h = 0.0138889 mm/s.
 
 By utilizing the centimeter per hour tool effectively, users can enhance their understanding of velocity measurements and improve their calculations in various fields. For more conversions and tools, visit [Inayam's Unit Converter](https://www.inayam.co/unit-converter/velocity).

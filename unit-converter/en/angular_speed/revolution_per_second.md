@@ -12,9 +12,9 @@ The concept of measuring angular speed has evolved significantly since the early
 ### Example Calculation
 To illustrate the use of revolution per second, consider a wheel that completes 10 revolutions in 5 seconds. The calculation for rev/s would be:
 
-\[ 
-\text{rev/s} = \frac{\text{Total Revolutions}}{\text{Time in Seconds}} = \frac{10 \text{ rev}}{5 \text{ s}} = 2 \text{ rev/s} 
-\]
+$$
+\text{rev/s} = \frac{\text{Total Revolutions}}{\text{Time in Seconds}} = \frac{10 \text{ rev}}{5 \text{ s}} = 2 \text{ rev/s}
+$$
 
 ### Use of the Units
 The unit rev/s is widely used in various applications, including:

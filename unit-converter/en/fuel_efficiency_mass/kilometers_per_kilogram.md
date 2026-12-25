@@ -12,13 +12,15 @@ The km/kg unit is part of the metric system, which is standardized globally. It 
 
 ### History and Evolution
 
-The concept of measuring fuel efficiency has evolved significantly over the years. Initially, fuel consumption was measured in terms of liters per 100 kilometers (L/100 km). However, as environmental concerns grew, the need for more efficient metrics led to the adoption of kilometers per kilogram, which provides a clearer picture of fuel efficiency relative to weight.
+The concept of measuring fuel efficiency has evolved significantly over the years. For gasoline and diesel, liters per 100 kilometers (L/100 km) and miles per gallon (MPG) are the usual units. Kilometers per kilogram is used for fuels that are sold by weight, such as compressed natural gas (CNG) and hydrogen.
 
 ### Example Calculation
 
 To illustrate how to use the kilometers per kilogram converter, consider a vehicle that travels 300 kilometers while consuming 15 kilograms of fuel. The calculation would be:
 
-\[ \text{Fuel Efficiency} = \frac{\text{Distance}}{\text{Fuel Consumed}} = \frac{300 \text{ km}}{15 \text{ kg}} = 20 \text{ km/kg} \]
+$$
+\text{Fuel Efficiency} = \frac{\text{Distance}}{\text{Fuel Consumed}} = \frac{300 \text{ km}}{15 \text{ kg}} = 20 \text{ km/kg}
+$$
 
 This means the vehicle travels 20 kilometers for every kilogram of fuel consumed.
 
@@ -34,9 +36,9 @@ Understanding kilometers per kilogram is vital for various stakeholders, includi
 
 To interact with the kilometers per kilogram converter tool, follow these steps:
 
-1. **Input the Distance**: Enter the distance traveled in kilometers.
-2. **Input the Fuel Consumed**: Enter the amount of fuel consumed in kilograms.
-3. **Calculate**: Click on the "Convert" button to obtain the fuel efficiency in km/kg.
+1. **Enter the Value**: Type the number you wish to convert in km/kg.
+2. **Select the Unit**: Choose the unit you want to convert to, such as mi/kg. For units with liters or gallons, you also need the density of the fuel.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 
@@ -50,10 +52,10 @@ To interact with the kilometers per kilogram converter tool, follow these steps:
 Kilometers per kilogram (km/kg) is a unit that measures how many kilometers a vehicle can travel for every kilogram of fuel consumed.
 
 **2. How do I calculate km/kg using your tool?**  
-To calculate km/kg, input the distance traveled in kilometers and the fuel consumed in kilograms, then click "Convert" to see the result.
+First divide the distance in kilometers by the fuel in kilograms. Then enter this km/kg value in the tool to convert it to other units.
 
 **3. Why is km/kg important for fuel efficiency?**  
-Km/kg provides a clear understanding of fuel efficiency relative to weight, allowing for better comparisons between vehicles and transportation methods.
+CNG and hydrogen are sold by the kilogram, so km/kg shows directly how far you can drive with the fuel you pay for. Compare only vehicles with the same fuel, because one kilogram of each fuel holds a different amount of energy.
 
 **4. Can I use this tool for different types of vehicles?**  
 Yes, the kilometers per kilogram converter can be used for any vehicle or transportation method to assess fuel efficiency.

@@ -11,10 +11,14 @@ The concept of measuring speed dates back to ancient civilizations, but the form
 
 ### Example Calculation
 To convert miles per hour (mph) to kilometers per hour (km/h), you can use the following formula:
-\[ \text{Speed in km/h} = \text{Speed in mph} \times 1.60934 \]
+$$
+\text{Speed in km/h} = \text{Speed in mph} \times 1.60934
+$$
 
 For example, if a car is traveling at 60 mph:
-\[ 60 \text{ mph} \times 1.60934 = 96.5604 \text{ km/h} \]
+$$
+60 \text{ mph} \times 1.60934 = 96.5604 \text{ km/h}
+$$
 
 ### Use of the Units
 Kilometers per hour is commonly used in:
@@ -37,19 +41,13 @@ To use the kilometer per hour tool effectively, follow these steps:
 
 ### Frequently Asked Questions (FAQ)
 
-1. **What is 100 miles to km?**
-   - 100 miles is approximately 160.934 kilometers.
+1. **How do I change km/h to m/s in my head?**
+   - Divide by 3.6. For example, 36 km/h is 10 m/s and 90 km/h is 25 m/s.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000.
+2. **How do I convert kilometer per hour to mile per hour?**
+   - Multiply by 0.621371. For example, 5 km/h = 3.10686 mph.
 
-3. **What is the length converter tool used for?**
-   - The length converter tool is used to convert measurements between different units of length, such as meters, kilometers, and miles.
-
-4. **How can I calculate date differences?**
-   - Use the date difference calculator to find the number of days, months, or years between two dates.
-
-5. **What is the conversion from tonne to kg?**
-   - One tonne is equal to 1,000 kilograms.
+3. **How do I convert kilometer per hour to meter per second?**
+   - Multiply by 0.277778. For example, 5 km/h = 1.38889 m/s.
 
 For more information and to access the kilometer per hour conversion tool, visit [Inayam's Velocity Converter](https://www.inayam.co/unit-converter/velocity). This tool is designed to enhance your understanding of speed measurements and facilitate accurate conversions, ultimately improving your experience in various applications.

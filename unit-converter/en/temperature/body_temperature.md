@@ -11,9 +11,13 @@ The Celsius scale was developed by Swedish astronomer Anders Celsius in 1742. In
 
 ### Example Calculation
 To convert a body temperature of 37°C to Fahrenheit, you can use the formula:
-\[ F = (C \times \frac{9}{5}) + 32 \]
+$$
+F = (C \times \frac{9}{5}) + 32
+$$
 So, for 37°C:
-\[ F = (37 \times \frac{9}{5}) + 32 = 98.6°F \]
+$$
+F = (37 \times \frac{9}{5}) + 32 = 98.6°F
+$$
 This example illustrates how easily the body temperature converter can assist in understanding temperature readings.
 
 ### Use of the Units
@@ -37,7 +41,7 @@ To use the body temperature converter tool, follow these simple steps:
 ### Frequently Asked Questions (FAQs)
 
 **1. How do I convert body temperature from Celsius to Fahrenheit?**  
-To convert from Celsius to Fahrenheit, use the formula: \( F = (C \times \frac{9}{5}) + 32 \). For example, 37°C is equivalent to 98.6°F.
+To convert from Celsius to Fahrenheit, use the formula: $F = (C \times \frac{9}{5}) + 32$. For example, 37°C is equivalent to 98.6°F.
 
 **2. What is the normal body temperature in Celsius?**  
 The normal body temperature for a healthy adult is typically around 37°C, although it can vary slightly from person to person.

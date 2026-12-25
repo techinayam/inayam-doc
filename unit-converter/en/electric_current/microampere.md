@@ -12,11 +12,15 @@ The concept of measuring electric current dates back to the early 19th century, 
 ### Example Calculation
 To convert a current measurement from milliamperes (mA) to microamperes (µA), you can use the following formula:
 
-\[ \text{Current (µA)} = \text{Current (mA)} \times 1000 \]
+$$
+\text{Current (µA)} = \text{Current (mA)} \times 1000
+$$
 
 For instance, if you have a current of 5 mA, the equivalent in microamperes would be:
 
-\[ 5 \, \text{mA} \times 1000 = 5000 \, \text{µA} \]
+$$
+5 \, \text{mA} \times 1000 = 5000 \, \text{µA}
+$$
 
 ### Use of the Units
 Microamperes are particularly useful in applications such as:

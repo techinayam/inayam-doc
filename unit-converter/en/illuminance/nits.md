@@ -1,10 +1,10 @@
-## Nits (nt) - Illuminance Unit Converter
+## Nits (nt) - Luminance Unit Converter
 
 ### Definition
 Nits, represented by the symbol "nt," is a unit of measurement for luminance, which quantifies the amount of light emitted or reflected from a surface in a given direction. It is essential in fields such as photography, display technology, and lighting design, where understanding light intensity is crucial for optimal visual performance.
 
 ### Standardization
-The nit is part of the International System of Units (SI) and is defined as one candela per square meter (cd/m²). This standardization allows for consistent measurements across various applications, ensuring that professionals can rely on accurate data when designing and evaluating lighting conditions.
+The nit is another name for the SI unit candela per square meter: 1 nit = 1 cd/m². The name "nit" itself is not an official SI name. This standardization allows for consistent measurements across various applications, ensuring that professionals can rely on accurate data when designing and evaluating lighting conditions.
 
 ### History and Evolution
 The term "nit" originates from the Latin word "nitere," meaning "to shine." The concept of measuring light intensity has evolved significantly since the early days of photometry. The introduction of the nit as a standard unit in the 20th century marked a pivotal moment in the field, providing a clear and concise way to express luminance in various applications, from television screens to architectural lighting.
@@ -23,11 +23,10 @@ Nits are widely used in various industries, including:
 
 ### Usage Guide
 To effectively use the Nits unit converter tool, follow these steps:
-1. **Access the Tool**: Visit [Nits Unit Converter](https://www.inayam.co/unit-converter/illuminance).
-2. **Input Values**: Enter the luminance value in nits (nt) that you wish to convert.
-3. **Select Conversion Units**: Choose the desired output unit for conversion.
-4. **Calculate**: Click on the "Convert" button to view the results.
-5. **Review Results**: The converted value will be displayed instantly for your reference.
+1. **Open the Tool**: Visit [Nits Unit Converter](https://www.inayam.co/unit-converter/illuminance).
+2. **Enter the Value**: Type the number you wish to convert in nt.
+3. **Select the Unit**: Choose the unit you want to convert to, such as cd/m² or stilb. For lux, you also need the reflectance of the surface.
+4. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices
 - **Double-Check Inputs**: Ensure that the values entered are accurate to avoid conversion errors.
@@ -37,18 +36,18 @@ To effectively use the Nits unit converter tool, follow these steps:
 ### Frequently Asked Questions (FAQs)
 
 1. **What is the difference between nits and lumens?**
-   - Nits measure luminance (light per unit area), while lumens measure total light output.
+   - Nits measure luminance: how bright a surface looks from one direction. Lumens measure the total light that a source gives in all directions.
 
 2. **How do I convert nits to other units of luminance?**
-   - Use the Nits Unit Converter tool to easily convert nits to units like candelas per square meter or foot-lamberts.
+   - The value in candelas per square meter is the same. Divide by 10,000 to get stilb. Divide by 3.426 to get foot-lamberts.
 
 3. **Why is it important to measure luminance in nits?**
    - Measuring luminance in nits helps ensure optimal visibility and comfort in various lighting conditions.
 
 4. **What is the recommended luminance for a television screen?**
-   - A typical recommendation for television screens is between 100 to 400 nits, depending on the viewing environment.
+   - About 100 to 200 nits is comfortable in a dark room, and a bright room needs more. HDR screens can reach 1,000 nits or more in small bright parts of the picture.
 
-5. **Can I use the Nits Unit Converter for other illuminance measurements?**
-   - Yes, the tool can convert between various units of luminance, making it versatile for different applications.
+5. **Can I convert nits to lux?**
+   - Not directly. Nits describe the light that leaves a surface, and lux describes the light that falls on it. For a matt surface you need its reflectance: lux = nits × π ÷ reflectance.
 
 By utilizing the Nits Unit Converter, you can enhance your understanding of luminance and ensure optimal lighting conditions for your projects. Whether you're in the field of design, photography, or technology, this tool provides the accuracy and efficiency you need to make informed decisions.

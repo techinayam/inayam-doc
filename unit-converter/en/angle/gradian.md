@@ -11,9 +11,13 @@ The concept of the gradian dates back to the late 18th century, developed as a p
 
 ### Example Calculation
 To convert an angle from degrees to gradians, you can use the following formula:
-\[ \text{Angle in Gon} = \text{Angle in Degrees} \times \frac{10}{9} \]
+$$
+\text{Angle in Gon} = \text{Angle in Degrees} \times \frac{10}{9}
+$$
 For example, to convert 90 degrees to gradians:
-\[ 90 \times \frac{10}{9} = 100 \text{ gon} \]
+$$
+90 \times \frac{10}{9} = 100 \text{ gon}
+$$
 
 ### Use of the Units
 Gradians are particularly beneficial in applications that require a high degree of precision, such as:
@@ -42,7 +46,7 @@ To use the Gradian Converter Tool effectively, follow these steps:
    - A gradian, or gon, is a unit of angular measurement where a right angle is divided into 100 equal parts, making a full circle equal to 400 gradians.
 
 2. **How do I convert degrees to gradians?**
-   - To convert degrees to gradians, multiply the degree measurement by \( \frac{10}{9} \).
+   - To convert degrees to gradians, multiply the degree measurement by $\frac{10}{9}$.
 
 3. **What are the practical applications of gradians?**
    - Gradians are commonly used in surveying, engineering, navigation, and geometry, where precise angle measurements are crucial.

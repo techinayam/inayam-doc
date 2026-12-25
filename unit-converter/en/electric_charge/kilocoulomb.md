@@ -11,9 +11,9 @@ The concept of electric charge dates back to the early experiments of scientists
 
 ### Example Calculation
 To illustrate the use of kilocoulombs, consider a capacitor with a charge of 5 kC. To convert this to coulombs, simply multiply by 1,000:
-\[ 
-5 \, \text{kC} = 5 \times 1,000 \, \text{C} = 5,000 \, \text{C} 
-\]
+$$
+5 \, \text{kC} = 5 \times 1{,}000 \, \text{C} = 5{,}000 \, \text{C}
+$$
 
 ### Use of the Units
 Kilocoulombs are particularly useful in various applications, including:

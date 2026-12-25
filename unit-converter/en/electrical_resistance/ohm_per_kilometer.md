@@ -10,13 +10,13 @@ The unit of ohm is standardized in the International System of Units (SI), which
 The concept of electrical resistance dates back to the early 19th century, with Georg Simon Ohm being one of the first to formulate Ohm's Law. Over time, as electrical systems became more complex, the need for measuring resistance over distances emerged, leading to the adoption of units like ohm per kilometer. This evolution has been crucial in the development of modern electrical systems, allowing for better design and efficiency.
 
 ### Example Calculation
-To illustrate the use of ohm per kilometer, consider a copper wire with a resistance of 0.02 Ω/km. If you have a 500-meter length of this wire, the total resistance can be calculated as follows:
+To illustrate the use of ohm per kilometer, consider a copper wire of 2.5 mm² with a resistance of 7.41 Ω/km. If you have a 500-meter length of this wire, the total resistance can be calculated as follows:
 
 1. Convert 500 meters to kilometers: 500 m = 0.5 km
 2. Multiply the resistance per kilometer by the length: 
-   \[
-   \text{Total Resistance} = 0.02 \, \Omega/\text{km} \times 0.5 \, \text{km} = 0.01 \, \Omega
-   \]
+   $$
+   \text{Total Resistance} = 7.41 \, \Omega/\text{km} \times 0.5 \, \text{km} = 3.705 \, \Omega
+   $$
 
 ### Use of the Units
 Ohm per kilometer is widely used in various fields, including telecommunications, electrical engineering, and power distribution. It helps engineers and technicians assess the performance of cables and wires, ensuring that electrical systems operate efficiently and safely.
@@ -24,9 +24,9 @@ Ohm per kilometer is widely used in various fields, including telecommunications
 ### Usage Guide
 To use the Ohm per Kilometer tool effectively, follow these steps:
 
-1. **Input Parameters**: Enter the resistance value in ohms and the length of the conductor in kilometers.
-2. **Calculate**: Click on the "Calculate" button to obtain the resistance over the specified distance.
-3. **Interpret Results**: Review the output to understand how resistance affects your electrical system.
+1. **Enter the Value**: Type the number you wish to convert in Ω/km.
+2. **Select the Unit**: Choose the unit you want to convert to, such as Ω/m. For the total resistance in ohms, you also need the length of the wire.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - **Accurate Measurements**: Ensure that you input accurate resistance values and lengths to obtain reliable results.
@@ -36,7 +36,7 @@ To use the Ohm per Kilometer tool effectively, follow these steps:
 ### Frequently Asked Questions (FAQ)
 
 1. **What is ohm per kilometer?**
-   - Ohm per kilometer (Ω/km) is a unit that measures electrical resistance over a distance of one kilometer.
+   - Ohm per kilometer (Ω/km) is a unit that measures the electrical resistance of one kilometer of a cable or wire.
 
 2. **How do I convert ohm per kilometer to ohm per meter?**
    - To convert Ω/km to Ω/m, divide the value by 1,000 (1 km = 1,000 m).

@@ -12,11 +12,15 @@ The concept of density has been around since ancient times, with Archimedes bein
 ### Example Calculation
 To calculate the density of a substance, you can use the formula:
 
-\[ \text{Density} = \frac{\text{Mass}}{\text{Volume}} \]
+$$
+\text{Density} = \frac{\text{Mass}}{\text{Volume}}
+$$
 
 For example, if you have a mass of 500 kg and a volume of 2 m³, the density would be:
 
-\[ \text{Density} = \frac{500 \text{ kg}}{2 \text{ m³}} = 250 \text{ kg/m³} \]
+$$
+\text{Density} = \frac{500 \text{ kg}}{2 \text{ m³}} = 250 \text{ kg/m³}
+$$
 
 ### Use of the Units
 Density is used in numerous applications, such as determining buoyancy in fluids, calculating material properties in engineering, and analyzing environmental impacts. It is also essential in converting between different units of mass and volume, making it a valuable tool for scientists, engineers, and students alike.

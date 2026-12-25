@@ -12,9 +12,9 @@ The concept of capacitance dates back to the early 19th century, with the invent
 ### Example Calculation
 To convert capacitance from farads to megafarads, simply divide the value in farads by 1,000,000. For example, if you have a capacitance of 5,000,000 farads, the conversion to megafarads would be:
 
-\[ 
-5,000,000 \, \text{F} \div 1,000,000 = 5 \, \text{MF} 
-\]
+$$
+5{,}000{,}000 \, \text{F} \div 1{,}000{,}000 = 5 \, \text{MF}
+$$
 
 ### Use of the Units
 The megafarad is primarily used in applications that require high capacitance, such as:

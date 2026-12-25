@@ -12,9 +12,9 @@ The concept of measuring flow rates dates back to the early studies of fluid dyn
 ### Example Calculation
 To illustrate the use of the Flow Rate (Mole) tool, consider a scenario where a chemical reaction produces 0.5 moles of a substance in 10 seconds. The flow rate can be calculated as follows:
 
-\[
+$$
 \text{Flow Rate} = \frac{\text{Amount of Substance}}{\text{Time}} = \frac{0.5 \text{ moles}}{10 \text{ seconds}} = 0.05 \text{ moles/second}
-\]
+$$
 
 ### Use of the Units
 The Flow Rate (Mole) tool supports various units, including:

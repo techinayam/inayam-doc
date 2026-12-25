@@ -12,9 +12,9 @@ The concept of angular speed has evolved significantly over the centuries. Ancie
 ### Example Calculation
 To illustrate the use of degrees per second cubed, consider an object that increases its angular velocity from 0°/s to 90°/s in 3 seconds. The angular acceleration can be calculated as follows:
 
-\[
+$$
 \text{Angular Acceleration} = \frac{\Delta \text{Angular Velocity}}{\Delta \text{Time}} = \frac{90°/s - 0°/s}{3 s} = 30°/s³
-\]
+$$
 
 ### Use of the Units
 Degrees per second cubed is particularly useful in applications involving rotational dynamics, such as in the design of motors, gyroscopes, and other mechanical systems. It helps engineers and scientists quantify how quickly an object can accelerate or decelerate in its rotational motion.

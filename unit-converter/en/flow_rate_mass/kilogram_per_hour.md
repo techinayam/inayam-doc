@@ -4,7 +4,7 @@
 The kilogram per hour (kg/h) is a unit of measurement that quantifies the flow rate of mass. It indicates how many kilograms of a substance pass through a specific point in one hour. This unit is particularly useful in various industries, including manufacturing, food processing, and chemical engineering, where precise measurement of mass flow is essential.
 
 ### Standardization
-The kilogram per hour is part of the International System of Units (SI). The base unit of mass is the kilogram (kg), and the hour is a standard unit of time. This standardization ensures consistency and accuracy across different applications and industries, making kg/h a reliable metric for measuring mass flow rates.
+The kilogram (kg) is an SI base unit, and the hour is accepted for use with the International System of Units (SI). The SI unit for mass flow is the kilogram per second (kg/s), and 1 kg/s equals 3,600 kg/h. This standardization ensures consistency and accuracy across different applications and industries, making kg/h a reliable metric for measuring mass flow rates.
 
 ### History and Evolution
 The concept of measuring mass flow has evolved significantly over the years. Initially, flow rates were estimated using rudimentary methods. However, with advancements in technology and the establishment of standardized units, the kilogram per hour has become a critical metric in modern engineering and scientific research.
@@ -12,9 +12,9 @@ The concept of measuring mass flow has evolved significantly over the years. Ini
 ### Example Calculation
 To illustrate how to use the kilogram per hour unit, consider a scenario where a factory produces 500 kg of product in 5 hours. To calculate the flow rate in kg/h, you would divide the total mass by the total time:
 
-\[ 
-\text{Flow Rate} = \frac{500 \text{ kg}}{5 \text{ hours}} = 100 \text{ kg/h} 
-\]
+$$
+\text{Flow Rate} = \frac{500 \text{ kg}}{5 \text{ hours}} = 100 \text{ kg/h}
+$$
 
 ### Use of the Units
 The kg/h unit is widely used in various applications, including:
@@ -24,11 +24,10 @@ The kg/h unit is widely used in various applications, including:
 
 ### Usage Guide
 To use the kilogram per hour converter tool effectively, follow these steps:
-1. **Access the Tool**: Visit [Kilogram per Hour Converter](https://www.inayam.co/unit-converter/flow_rate_mass).
-2. **Input Values**: Enter the mass flow rate you wish to convert in kilograms per hour.
-3. **Select Units**: Choose the units you want to convert to or from.
-4. **Calculate**: Click on the 'Convert' button to obtain your results.
-5. **Review Results**: The tool will display the converted value, allowing you to make informed decisions based on accurate data.
+1. **Open the Tool**: Visit [Kilogram per Hour Converter](https://www.inayam.co/unit-converter/flow_rate_mass).
+2. **Enter the Value**: Type the number you wish to convert in kg/h.
+3. **Select the Unit**: Choose the unit you want to convert to, such as g/s. For mol/h, you also need the molar mass of the substance.
+4. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - **Double-Check Inputs**: Ensure that the values entered are accurate to avoid conversion errors.

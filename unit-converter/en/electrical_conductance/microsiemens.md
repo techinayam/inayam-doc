@@ -11,9 +11,9 @@ The concept of electrical conductance has evolved significantly since the early 
 
 ### Example Calculation
 To convert conductance from siemens to microsiemens, simply multiply the value in siemens by 1,000,000. For example, if a material has a conductance of 0.005 S, the equivalent in microsiemens would be:
-\[ 
-0.005 \, S \times 1,000,000 = 5000 \, µS 
-\]
+$$
+0.005 \, S \times 1{,}000{,}000 = 5000 \, µS
+$$
 
 ### Use of the Units
 Microsiemens is commonly used in various fields, including:

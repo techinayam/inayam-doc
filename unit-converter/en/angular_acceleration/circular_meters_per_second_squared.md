@@ -12,9 +12,9 @@ The concept of angular acceleration has evolved significantly since the early st
 ### Example Calculation
 To illustrate the use of circular meters per second squared, consider a rotating disk that accelerates from rest to a speed of 10 radians per second in 5 seconds. The angular acceleration can be calculated as follows:
 
-\[
+$$
 \text{Angular Acceleration} = \frac{\Delta \omega}{\Delta t} = \frac{10 \, \text{rad/s} - 0 \, \text{rad/s}}{5 \, \text{s}} = 2 \, \text{rad/s²}
-\]
+$$
 
 ### Use of the Units
 Circular meters per second squared is widely used in fields such as mechanical engineering, robotics, and aerospace. It helps engineers design systems that involve rotational motion, ensuring safety and efficiency in machinery and vehicles.

@@ -11,10 +11,14 @@ The concept of frequency has evolved significantly since its inception. The term
 
 ### Example Calculation
 To convert a frequency from hertz to microhertz, you can use the following formula:
-\[ \text{Frequency in μHz} = \text{Frequency in Hz} \times 1,000,000 \]
+$$
+\text{Frequency in μHz} = \text{Frequency in Hz} \times 1{,}000{,}000
+$$
 
 For instance, if you have a frequency of 0.005 Hz, the conversion to microhertz would be:
-\[ 0.005 \, \text{Hz} \times 1,000,000 = 5000 \, \mu\text{Hz} \]
+$$
+0.005 \, \text{Hz} \times 1{,}000{,}000 = 5000 \, \mu\text{Hz}
+$$
 
 ### Use of the Units
 Microhertz is particularly useful in fields such as seismology, where it is used to measure the frequency of seismic waves, and in electronics, where it can describe the frequency of signals in low-frequency circuits. Understanding how to convert and utilize microhertz is essential for professionals working in these areas.

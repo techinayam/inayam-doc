@@ -11,9 +11,13 @@ The concept of angular acceleration has evolved significantly since the early st
 
 ### Example Calculation
 To calculate angular acceleration in rev/min², you can use the formula:
-\[ \text{Angular Acceleration} = \frac{\Delta \text{Angular Velocity}}{\Delta \text{Time}} \]
+$$
+\text{Angular Acceleration} = \frac{\Delta \text{Angular Velocity}}{\Delta \text{Time}}
+$$
 For instance, if an object increases its rotational speed from 100 rev/min to 300 rev/min in 5 seconds, the angular acceleration would be:
-\[ \text{Angular Acceleration} = \frac{300 \, \text{rev/min} - 100 \, \text{rev/min}}{5 \, \text{s}} = \frac{200 \, \text{rev/min}}{5 \, \text{s}} = 40 \, \text{rev/min²} \]
+$$
+\text{Angular Acceleration} = \frac{300 \, \text{rev/min} - 100 \, \text{rev/min}}{5 \, \text{s}} = \frac{200 \, \text{rev/min}}{5 \, \text{s}} = 40 \, \text{rev/min²}
+$$
 
 ### Use of the Units
 Revolution per minute squared is commonly used in various applications, including:
@@ -38,7 +42,7 @@ To use the Revolution Per Minute Squared tool effectively, follow these steps:
    - Revolution per minute squared is a unit of angular acceleration that measures how quickly an object's rotational speed changes over time.
 
 2. **How do I convert rev/min² to rad/s²?**
-   - To convert rev/min² to rad/s², use the conversion factor: \(1 \, \text{rev/min²} = \frac{2\pi}{60^2} \, \text{rad/s²}\).
+   - To convert rev/min² to rad/s², use the conversion factor: $1 \, \text{rev/min²} = \frac{2\pi}{60^2} \, \text{rad/s²}$.
 
 3. **In what applications is rev/min² commonly used?**
    - It is commonly used in automotive engineering, robotics, and physics experiments to assess rotational dynamics.

@@ -12,8 +12,12 @@ The concept of torque has been around since the early days of mechanics, with th
 ### Example Calculation
 To illustrate how to use the erg/radian converter, consider a scenario where a force of 10 ergs is applied at a distance of 2 centimeters from the pivot point. The torque can be calculated as follows:
 
-\[ \text{Torque} = \text{Force} \times \text{Distance} \]
-\[ \text{Torque} = 10 \, \text{ergs} \times 2 \, \text{cm} = 20 \, \text{erg-cm} \]
+$$
+\text{Torque} = \text{Force} \times \text{Distance}
+$$
+$$
+\text{Torque} = 10 \, \text{ergs} \times 2 \, \text{cm} = 20 \, \text{erg-cm}
+$$
 
 ### Use of the Units
 The erg/radian is particularly useful in fields such as mechanical engineering, physics, and materials science, where precise measurements of torque are necessary for designing and analyzing systems involving rotational motion. Understanding this unit allows professionals to communicate effectively about forces and their effects on objects.

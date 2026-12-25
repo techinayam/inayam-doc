@@ -12,11 +12,15 @@ The concept of torque has been utilized since ancient times, but the formalizati
 ### Example Calculation
 To illustrate how to calculate torque in pound-force feet, consider a scenario where a force of 10 pounds is applied at a distance of 3 feet from the pivot point. The torque can be calculated using the formula:
 
-\[ \text{Torque (lbf·ft)} = \text{Force (lbs)} \times \text{Distance (ft)} \]
+$$
+\text{Torque (lbf·ft)} = \text{Force (lbs)} \times \text{Distance (ft)}
+$$
 
 So, in this case:
 
-\[ \text{Torque} = 10 \, \text{lbs} \times 3 \, \text{ft} = 30 \, \text{lbf·ft} \]
+$$
+\text{Torque} = 10 \, \text{lbs} \times 3 \, \text{ft} = 30 \, \text{lbf·ft}
+$$
 
 ### Use of the Units
 The pound-force foot is commonly used in engineering specifications, automotive design, and construction projects. It helps engineers and technicians determine the amount of force required to turn or rotate an object, ensuring that machinery operates efficiently and safely.

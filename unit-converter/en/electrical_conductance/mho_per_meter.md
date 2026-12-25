@@ -12,16 +12,20 @@ The concept of electrical conductance dates back to the early studies of electri
 ### Example Calculation
 To illustrate the use of mho per meter, consider a copper wire with a conductance of 5 ℧/m. If you apply a voltage of 10 volts across this wire, the current flowing through it can be calculated using Ohm's Law:
 
-\[ I = V \times G \]
+$$
+I = V \times G
+$$
 
 Where:
-- \( I \) is the current in amperes (A),
-- \( V \) is the voltage in volts (V),
-- \( G \) is the conductance in siemens (S) or mho.
+- $I$ is the current in amperes (A),
+- $V$ is the voltage in volts (V),
+- $G$ is the conductance in siemens (S) or mho.
 
 In this case:
 
-\[ I = 10 \, V \times 5 \, ℧/m = 50 \, A \]
+$$
+I = 10 \, V \times 5 \, ℧/m = 50 \, A
+$$
 
 ### Use of the Units
 The mho per meter unit is primarily used in electrical engineering to evaluate the conductance of various materials, especially in applications involving wiring, circuit design, and electronic components. Understanding this unit is crucial for ensuring efficient energy transmission and minimizing energy losses.

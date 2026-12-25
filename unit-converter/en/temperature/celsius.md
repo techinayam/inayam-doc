@@ -9,7 +9,7 @@ The Celsius scale defines **$0^\circ\text{C}$** as the exact freezing point of w
 
 ### Quick Celsius Temperature Conversion Reference Table
 
-Search engines frequently extract temperature reference tables for search snippets. Use this quick reference table for thermal conversions:
+Use this quick reference table for thermal conversions:
 
 | Celsius (°C) | Fahrenheit (°F) | Kelvin (K) | Rankine (°R) | Description / Thermal Benchmark |
 | :--- | :--- | :--- | :--- | :--- |
@@ -49,8 +49,8 @@ The scale was invented in 1742 by Swedish astronomer **Anders Celsius**. Origina
 
 ### Related Temperature Converters
 Convert thermal metrics across international temperature scales:
-- [Fahrenheit (°F) to Celsius Converter](https://www.inayam.co/unit-converter/temperature/fahrenheit) – Convert Fahrenheit to Celsius.
-- [Kelvin (K) to Celsius Converter](https://www.inayam.co/unit-converter/temperature/kelvin) – Convert Kelvin thermodynamic scale to Celsius.
+- [Fahrenheit (°F) to Celsius Converter](https://www.inayam.co/unit-converter/temperature/fahrenheit-to-celsius) – Convert Fahrenheit to Celsius.
+- [Kelvin (K) to Celsius Converter](https://www.inayam.co/unit-converter/temperature/kelvin-to-celsius) – Convert Kelvin thermodynamic scale to Celsius.
 
 ---
 

@@ -9,7 +9,7 @@ Under US liquid standards, **1 US liquid pint** equals **16 US fluid ounces**, *
 
 ### Quick Pint Volume Conversion Reference Table
 
-Search engines frequently feature liquid volume reference tables in search snippets:
+Use this table for quick conversions:
 
 | Pints (US pt) | Milliliters (mL) | US Fluid Ounces (fl oz) | US Cups | US Quarts (qt) | Imperial Pints (imp pt) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -46,9 +46,9 @@ $$\text{Volume (mL)} = 1 \text{ pt} \times 473.176 \text{ mL/pt} \approx 473.18 
 
 ### Related Volume Unit Converters
 Convert liquid metrics across culinary and international standards:
-- [Quart (qt) Converter](https://www.inayam.co/unit-converter/volume/quart) – Convert quarts to pints.
-- [Cup Converter](https://www.inayam.co/unit-converter/volume/cup) – Convert cups to pints.
-- [Fluid Ounce (fl oz) Converter](https://www.inayam.co/unit-converter/volume/fluid_ounce) – Convert fluid ounces to pints.
+- [Quart (qt) Converter](https://www.inayam.co/unit-converter/volume/quart-to-pint) – Convert quarts to pints.
+- [Cup Converter](https://www.inayam.co/unit-converter/volume/cup-to-pint) – Convert cups to pints.
+- [Fluid Ounce (fl oz) Converter](https://www.inayam.co/unit-converter/volume/fluid_ounce-to-pint) – Convert fluid ounces to pints.
 
 ---
 

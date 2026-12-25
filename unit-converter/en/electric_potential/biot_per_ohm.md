@@ -12,16 +12,20 @@ The concept of electric potential has evolved significantly since the early days
 ### Example Calculation
 To illustrate the use of the Biot per Ohm, consider a simple circuit with a current of 2 amperes flowing through a resistor of 4 ohms. The electric potential (V) can be calculated using Ohm's Law:
 
-\[ V = I \times R \]
+$$
+V = I \times R
+$$
 
 Where:
-- \( V \) = electric potential in volts (V)
-- \( I \) = current in amperes (A)
-- \( R \) = resistance in ohms (Ω)
+- $V$ = electric potential in volts (V)
+- $I$ = current in amperes (A)
+- $R$ = resistance in ohms (Ω)
 
 Substituting the values:
 
-\[ V = 2 \, \text{A} \times 4 \, \text{Ω} = 8 \, \text{V} \]
+$$
+V = 2 \, \text{A} \times 4 \, \text{Ω} = 8 \, \text{V}
+$$
 
 This calculation demonstrates how the Biot per Ohm can be utilized to determine electric potential in a circuit.
 

@@ -11,9 +11,9 @@ The concept of measuring rotational speed dates back to early mechanical enginee
 
 ### Example Calculation
 To illustrate how to convert rolls per second to other units, consider an object that rolls 10 times in 5 seconds. The calculation for RPS would be:
-\[ 
-\text{RPS} = \frac{\text{Total Rolls}}{\text{Time in Seconds}} = \frac{10 \text{ rolls}}{5 \text{ seconds}} = 2 \text{ RPS} 
-\]
+$$
+\text{RPS} = \frac{\text{Total Rolls}}{\text{Time in Seconds}} = \frac{10 \text{ rolls}}{5 \text{ seconds}} = 2 \text{ RPS}
+$$
 
 ### Use of the Units
 RPS is commonly used in various applications, including:

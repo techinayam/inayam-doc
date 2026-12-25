@@ -12,9 +12,9 @@ The evolution of data measurement units began with the need for more precise def
 ### Example Calculation
 To illustrate how to use the mebibyte per second (MiB/s) unit, consider a scenario where you are transferring a file that is 100 MiB in size. If the transfer speed is 10 MiB/s, the time taken to complete the transfer can be calculated as follows:
 
-\[
+$$
 \text{Time (seconds)} = \frac{\text{File Size (MiB)}}{\text{Transfer Speed (MiB/s)}} = \frac{100 \text{ MiB}}{10 \text{ MiB/s}} = 10 \text{ seconds}
-\]
+$$
 
 ### Use of the Units
 Mebibyte per second is particularly useful in various applications, including:

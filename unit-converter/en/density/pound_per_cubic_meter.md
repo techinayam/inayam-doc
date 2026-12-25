@@ -12,11 +12,15 @@ The concept of density has been studied for centuries, with early contributions 
 ### Example Calculation
 To convert a density value from kilograms per cubic meter (kg/m³) to pounds per cubic meter (lb/m³), you can use the following formula:
 
-\[ \text{Density (lb/m³)} = \text{Density (kg/m³)} \times 2.20462 \]
+$$
+\text{Density (lb/m³)} = \text{Density (kg/m³)} \times 2.20462
+$$
 
 For example, if a material has a density of 500 kg/m³:
 
-\[ 500 \, \text{kg/m³} \times 2.20462 = 1102.31 \, \text{lb/m³} \]
+$$
+500 \, \text{kg/m³} \times 2.20462 = 1102.31 \, \text{lb/m³}
+$$
 
 ### Use of the Units
 The lb/m³ unit is commonly used in various applications, including:

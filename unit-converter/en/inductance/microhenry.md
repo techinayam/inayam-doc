@@ -11,14 +11,18 @@ The concept of inductance was first introduced by Michael Faraday in the 19th ce
 
 ### Example Calculation
 To illustrate the use of microhenry, consider an inductor with an inductance of 10 µH. If the current flowing through it changes at a rate of 5 A/s, the induced voltage can be calculated using the formula:
-\[ V = L \frac{di}{dt} \]
+$$
+V = L \frac{di}{dt}
+$$
 Where:
-- \( V \) = induced voltage (in volts)
-- \( L \) = inductance (in henries)
-- \( di/dt \) = rate of change of current (in amperes per second)
+- $V$ = induced voltage (in volts)
+- $L$ = inductance (in henries)
+- $di/dt$ = rate of change of current (in amperes per second)
 
 Substituting the values:
-\[ V = 10 \times 10^{-6} H \times 5 A/s = 0.00005 V = 50 µV \]
+$$
+V = 10 \times 10^{-6} H \times 5 A/s = 0.00005 V = 50 µV
+$$
 
 ### Use of the Units
 Microhenries are commonly used in various applications, including:

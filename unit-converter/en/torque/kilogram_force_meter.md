@@ -14,8 +14,12 @@ The concept of torque has been around since the early days of mechanics, but the
 ### Example Calculation
 To illustrate the use of the kilogram force meter, consider a scenario where a force of 5 kgf is applied at the end of a lever arm that is 2 meters long. The torque can be calculated as follows:
 
-\[ \text{Torque (kgf·m)} = \text{Force (kgf)} \times \text{Distance (m)} \]
-\[ \text{Torque} = 5 \, \text{kgf} \times 2 \, \text{m} = 10 \, \text{kgf·m} \]
+$$
+\text{Torque (kgf·m)} = \text{Force (kgf)} \times \text{Distance (m)}
+$$
+$$
+\text{Torque} = 5 \, \text{kgf} \times 2 \, \text{m} = 10 \, \text{kgf·m}
+$$
 
 ### Use of the Units
 The kilogram force meter is widely used in various applications, including:

@@ -4,19 +4,23 @@
 Mole per liter (mol/L) is a unit of concentration that expresses the amount of a substance (in moles) present in one liter of solution. This metric is crucial in chemistry and various scientific fields, as it allows for precise measurements of solute concentrations in solutions.
 
 ### Standardization
-The mole per liter is standardized by the International System of Units (SI) and is widely accepted in scientific literature and laboratories. It provides a consistent method for expressing concentrations, making it easier for researchers and professionals to communicate and compare results.
+The mole is an SI base unit, and the liter is accepted for use with the International System of Units (SI). In SI units, 1 mol/L equals 1,000 mol/m³. The unit is widely accepted in scientific literature and laboratories. It provides a consistent method for expressing concentrations, making it easier for researchers and professionals to communicate and compare results.
 
 ### History and Evolution
-The concept of molarity dates back to the early 19th century when chemists sought a standardized way to express the concentration of solutions. The term "mole" was introduced in the 1900s, and the unit mol/L became a fundamental aspect of chemical education and practice. Over the years, the use of this unit has expanded beyond chemistry into fields such as biology and environmental science.
+Chemists of the 19th century looked for a standard way to express the concentration of solutions. The term "mole" was introduced by Wilhelm Ostwald in the 1890s, and the unit mol/L became a fundamental aspect of chemical education and practice. Over the years, the use of this unit has expanded beyond chemistry into fields such as biology and environmental science.
 
 ### Example Calculation
 To calculate the concentration in mol/L, use the formula:
 
-\[ \text{Concentration (mol/L)} = \frac{\text{Number of moles of solute}}{\text{Volume of solution (L)}} \]
+$$
+\text{Concentration (mol/L)} = \frac{\text{Number of moles of solute}}{\text{Volume of solution (L)}}
+$$
 
-For example, if you dissolve 0.5 moles of sodium chloride (NaCl) in 2 liters of water, the concentration would be:
+For example, if you dissolve 0.5 moles of sodium chloride (NaCl) in water and fill up to 2 liters of solution, the concentration would be:
 
-\[ \text{Concentration} = \frac{0.5 \text{ moles}}{2 \text{ L}} = 0.25 \text{ mol/L} \]
+$$
+\text{Concentration} = \frac{0.5 \text{ moles}}{2 \text{ L}} = 0.25 \text{ mol/L}
+$$
 
 ### Use of the Units
 Mole per liter is essential for various applications, including:
@@ -26,10 +30,10 @@ Mole per liter is essential for various applications, including:
 
 ### Usage Guide
 To use the Mole per Liter converter tool effectively:
-1. Visit the [Mole per Liter Converter](https://www.inayam.co/unit-converter/concentration_molar).
-2. Input the number of moles of solute in the designated field.
-3. Enter the volume of the solution in liters.
-4. Click on the "Convert" button to obtain the concentration in mol/L.
+1. **Open the Tool**: Visit [Mole per Liter Converter](https://www.inayam.co/unit-converter/concentration_molar).
+2. **Enter the Value**: Type the number you wish to convert in mol/L.
+3. **Select the Unit**: Choose the unit you want to convert to, such as mmol/L. For mass units such as g/L, you also need the molar mass of the substance.
+4. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices
 - Always ensure that your measurements of moles and volume are accurate to achieve reliable results.
@@ -48,7 +52,7 @@ To convert moles to mol/L, divide the number of moles of solute by the volume of
 Molarity is crucial because it allows chemists to prepare solutions with precise concentrations, which is essential for accurate experimental results.
 
 **4. Can I use this tool for different solutes?**  
-Yes, the Mole per Liter converter can be used for any solute, as long as you know the number of moles and the volume of the solution.
+Yes. Units such as mmol/L or nmol/L convert without extra values. For mass units such as mg/L, you need the molar mass of the solute.
 
 **5. What are some common applications of molarity?**  
 Molarity is commonly used in laboratory settings for preparing solutions, conducting titrations, and analyzing reaction kinetics.

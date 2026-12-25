@@ -11,9 +11,13 @@ The concept of the bit was introduced by Claude Shannon in 1948 as part of his g
 
 ### Example Calculation
 To convert bits to bytes, you can use the following formula:
-\[ \text{Bytes} = \frac{\text{Bits}}{8} \]
+$$
+\text{Bytes} = \frac{\text{Bits}}{8}
+$$
 For example, if you have 32 bits:
-\[ \text{Bytes} = \frac{32}{8} = 4 \text{ Bytes} \]
+$$
+\text{Bytes} = \frac{32}{8} = 4 \text{ Bytes}
+$$
 
 ### Use of the Units
 Bits are crucial in various applications, including:

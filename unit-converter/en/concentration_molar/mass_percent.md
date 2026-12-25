@@ -10,19 +10,23 @@ Mass percent, often referred to as weight percent, is defined as the mass of a s
 
 In scientific contexts, mass percent is standardized to ensure consistency across various applications. The formula used is:
 
-\[ \text{Mass Percent} = \left( \frac{\text{Mass of Solute}}{\text{Mass of Solution}} \right) \times 100 \]
+$$
+\text{Mass Percent} = \left( \frac{\text{Mass of Solute}}{\text{Mass of Solution}} \right) \times 100
+$$
 
 This standardization allows for reliable comparisons and calculations in both academic and industrial settings.
 
 ### History and Evolution
 
-The concept of mass percent has evolved over centuries as chemistry has advanced. Initially used in alchemical practices, it became a fundamental aspect of modern chemistry in the 19th century. The need for precise measurements and formulations led to the widespread adoption of mass percent calculations in laboratories and manufacturing processes.
+Mass percent became a fundamental aspect of modern chemistry in the 19th century, when chemists began to describe substances by the mass of their parts. The need for precise measurements and formulations led to the widespread adoption of mass percent calculations in laboratories and manufacturing processes.
 
 ### Example Calculation
 
 To illustrate how to calculate mass percent, consider a solution containing 5 grams of salt dissolved in 95 grams of water. The total mass of the solution is 100 grams.
 
-\[ \text{Mass Percent} = \left( \frac{5 \text{ g}}{100 \text{ g}} \right) \times 100 = 5\% \]
+$$
+\text{Mass Percent} = \left( \frac{5 \text{ g}}{100 \text{ g}} \right) \times 100 = 5\%
+$$
 
 This means that the solution is 5% salt by mass.
 
@@ -38,9 +42,9 @@ Mass percent is widely used in various applications, including:
 
 To interact with the Mass Percent tool effectively, follow these steps:
 
-1. **Input the Mass of Solute**: Enter the mass of the solute you wish to analyze.
-2. **Input the Mass of Solution**: Enter the total mass of the solution, including both solute and solvent.
-3. **Calculate**: Click the calculate button to obtain the mass percent.
+1. **Enter the Value**: Type the number you wish to convert in %mass.
+2. **Select the Unit**: Choose the unit you want to convert to, such as ppm. For g/L, you also need the density of the solution.
+3. **Read the Result**: The converted value appears while you type.
 
 For more detailed calculations, visit our [Mass Percent Tool](https://www.inayam.co/unit-converter/concentration_molar).
 
@@ -57,7 +61,7 @@ For more detailed calculations, visit our [Mass Percent Tool](https://www.inayam
    - Mass percent is the mass of a solute divided by the total mass of the solution, expressed as a percentage.
 
 2. **How do I calculate mass percent?**
-   - Use the formula: \[ \text{Mass Percent} = \left( \frac{\text{Mass of Solute}}{\text{Mass of Solution}} \right) \times 100 \]
+   - Use the formula: $\text{Mass Percent} = \left( \frac{\text{Mass of Solute}}{\text{Mass of Solution}} \right) \times 100$
 
 3. **What are common applications of mass percent?**
    - It is commonly used in chemical formulations, pharmaceuticals, and environmental science.

@@ -12,8 +12,12 @@ The concept of measuring tempo dates back centuries, with early musicians relyin
 ### Example Calculation
 To illustrate how BPM works, consider a song that has a tempo of 120 BPM. This means that there are 120 beats in one minute. If you want to calculate the number of beats in a 3-minute song, you would multiply the BPM by the duration in minutes:
 
-\[ \text{Total Beats} = \text{BPM} \times \text{Duration in Minutes} \]
-\[ \text{Total Beats} = 120 \, \text{BPM} \times 3 \, \text{minutes} = 360 \, \text{beats} \]
+$$
+\text{Total Beats} = \text{BPM} \times \text{Duration in Minutes}
+$$
+$$
+\text{Total Beats} = 120 \, \text{BPM} \times 3 \, \text{minutes} = 360 \, \text{beats}
+$$
 
 ### Use of the Units
 BPM is widely used in various fields, including:

@@ -12,9 +12,9 @@ The concept of electric charge has evolved significantly since the early days of
 ### Example Calculation
 To illustrate the use of millicoulombs, consider a scenario where a capacitor stores a charge of 5 mC. If you need to convert this to coulombs, you would perform the following calculation:
 
-\[ 
-5 \, \text{mC} = 5 \times 10^{-3} \, \text{C} = 0.005 \, \text{C} 
-\]
+$$
+5 \, \text{mC} = 5 \times 10^{-3} \, \text{C} = 0.005 \, \text{C}
+$$
 
 This conversion is essential for understanding the charge in relation to other electrical parameters.
 

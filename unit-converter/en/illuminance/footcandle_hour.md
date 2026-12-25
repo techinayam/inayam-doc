@@ -11,9 +11,9 @@ The concept of measuring light exposure dates back to the early 20th century whe
 
 ### Example Calculation
 To calculate footcandle hours, multiply the illuminance in footcandles by the duration in hours. For example, if a space is illuminated at 50 footcandles for 4 hours, the total light exposure would be:
-\[ 
-\text{Footcandle Hours} = 50 \, \text{fc} \times 4 \, \text{h} = 200 \, \text{fc·h} 
-\]
+$$
+\text{Footcandle Hours} = 50 \, \text{fc} \times 4 \, \text{h} = 200 \, \text{fc·h}
+$$
 
 ### Use of the Units
 Footcandle hours are particularly useful in various industries:

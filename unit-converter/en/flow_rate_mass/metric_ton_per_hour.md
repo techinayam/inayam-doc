@@ -18,9 +18,13 @@ The metric ton was introduced in the late 18th century during the metrication mo
 
 To illustrate the use of the metric ton per hour, consider a factory that processes 5 metric tons of raw material in 4 hours. The flow rate can be calculated as follows:
 
-\[ \text{Flow Rate (t/h)} = \frac{\text{Total Mass (t)}}{\text{Total Time (h)}} \]
+$$
+\text{Flow Rate (t/h)} = \frac{\text{Total Mass (t)}}{\text{Total Time (h)}}
+$$
 
-\[ \text{Flow Rate (t/h)} = \frac{5 \text{ t}}{4 \text{ h}} = 1.25 \text{ t/h} \]
+$$
+\text{Flow Rate (t/h)} = \frac{5 \text{ t}}{4 \text{ h}} = 1.25 \text{ t/h}
+$$
 
 ### Use of the Units
 

@@ -18,15 +18,15 @@ The concept of power and current dates back to the late 19th century, with pione
 
 To illustrate the use of the W/A converter, consider a scenario where an electric device operates at 120 watts and draws a current of 10 amperes. To find the power per ampere, you would use the formula:
 
-\[ 
-\text{Power (W/A)} = \frac{\text{Power (W)}}{\text{Current (A)}} 
-\]
+$$
+\text{Power (W/A)} = \frac{\text{Power (W)}}{\text{Current (A)}}
+$$
 
 In this case:
 
-\[ 
-\text{Power (W/A)} = \frac{120 \text{ W}}{10 \text{ A}} = 12 \text{ W/A} 
-\]
+$$
+\text{Power (W/A)} = \frac{120 \text{ W}}{10 \text{ A}} = 12 \text{ W/A}
+$$
 
 ### Use of the Units
 
@@ -58,7 +58,7 @@ To use the Watt per Ampere converter effectively:
    - Watts measure power, while amperes measure current. The Watt per Ampere (W/A) ratio helps understand how much power is consumed per unit of current.
 
 2. **How do I convert watts to amperes?**
-   - To convert watts to amperes, divide the power in watts by the voltage in volts using the formula: \( \text{Amperes} = \frac{\text{Watts}}{\text{Volts}} \).
+   - To convert watts to amperes, divide the power in watts by the voltage in volts using the formula: $\text{Amperes} = \frac{\text{Watts}}{\text{Volts}}$.
 
 3. **What is the significance of the W/A unit in electrical engineering?**
    - The W/A unit is significant as it helps engineers and technicians evaluate the efficiency and performance of electrical devices.

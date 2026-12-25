@@ -11,9 +11,13 @@ The Celsius scale was developed by Swedish astronomer Anders Celsius in 1742. In
 
 ### Example Calculation
 To convert 25°C to Fahrenheit (°F), you can use the formula:
-\[ °F = (°C \times \frac{9}{5}) + 32 \]
+$$
+°F = (°C \times \frac{9}{5}) + 32
+$$
 So, for 25°C:
-\[ °F = (25 \times \frac{9}{5}) + 32 = 77°F \]
+$$
+°F = (25 \times \frac{9}{5}) + 32 = 77°F
+$$
 
 ### Use of the Units
 The polar temperature converter is not only useful for converting Celsius to Fahrenheit but also to Kelvin (K) and other temperature units. This versatility makes it an invaluable tool for anyone involved in scientific research, cooking, weather forecasting, and more.
@@ -35,10 +39,10 @@ To use the polar temperature converter tool, simply follow these steps:
 ### Frequently Asked Questions (FAQs)
 
 1. **What is the formula to convert Celsius to Fahrenheit?**
-   - The formula is \( °F = (°C \times \frac{9}{5}) + 32 \).
+   - The formula is $°F = (°C \times \frac{9}{5}) + 32$.
 
 2. **How do I convert Celsius to Kelvin?**
-   - To convert Celsius to Kelvin, use the formula \( K = °C + 273.15 \).
+   - To convert Celsius to Kelvin, use the formula $K = °C + 273.15$.
 
 3. **Can I convert negative Celsius values?**
    - Yes, the polar temperature converter can handle both positive and negative Celsius values.

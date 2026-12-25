@@ -18,11 +18,15 @@ The concept of horsepower was introduced by James Watt in the late 18th century 
 
 To calculate energy in horsepower hours, you can use the following formula:
 
-\[ \text{Energy (hph)} = \text{Power (hp)} \times \text{Time (hours)} \]
+$$
+\text{Energy (hph)} = \text{Power (hp)} \times \text{Time (hours)}
+$$
 
 For example, if a machine operates at 5 horsepower for 3 hours, the energy consumed would be:
 
-\[ \text{Energy} = 5 \, \text{hp} \times 3 \, \text{hours} = 15 \, \text{hph} \]
+$$
+\text{Energy} = 5 \, \text{hp} \times 3 \, \text{hours} = 15 \, \text{hph}
+$$
 
 ### Use of the Units
 

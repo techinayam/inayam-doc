@@ -12,9 +12,11 @@ The concept of measuring angles dates back to ancient civilizations, with the Ba
 ### Example Calculation
 To illustrate the functionality of the Full Circle unit converter, consider the following example: If you have an angle of 90 degrees and wish to convert it to radians, you can use the formula:
 
-\[ \text{Radians} = \text{Degrees} \times \left(\frac{\pi}{180}\right) \]
+$$
+\text{Radians} = \text{Degrees} \times \left(\frac{\pi}{180}\right)
+$$
 
-Thus, \( 90 \, \text{degrees} = 90 \times \left(\frac{\pi}{180}\right) = \frac{\pi}{2} \, \text{radians} \).
+Thus, $90 \, \text{degrees} = 90 \times \left(\frac{\pi}{180}\right) = \frac{\pi}{2} \, \text{radians}$.
 
 ### Use of the Units
 Understanding the conversion between degrees and radians is crucial in various applications, including trigonometry, calculus, and physics. The Full Circle unit converter allows users to seamlessly switch between these two units, enhancing their ability to solve problems involving angular measurements.
@@ -38,7 +40,7 @@ To interact with the Full Circle unit converter, follow these simple steps:
    - Degrees are a unit of angular measurement where a full circle is divided into 360 parts, while radians measure angles based on the radius of a circle.
 
 2. **How do I convert 180 degrees to radians?**
-   - To convert 180 degrees to radians, use the formula: \( \text{Radians} = 180 \times \left(\frac{\pi}{180}\right) = \pi \, \text{radians} \).
+   - To convert 180 degrees to radians, use the formula: $\text{Radians} = 180 \times \left(\frac{\pi}{180}\right) = \pi \, \text{radians}$.
 
 3. **Can I use the Full Circle converter for other angular measurements?**
    - Yes, the Full Circle unit converter is specifically designed for converting between degrees and radians.

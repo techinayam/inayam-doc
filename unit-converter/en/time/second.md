@@ -9,7 +9,7 @@ Since 1967, the second is officially defined by the International Bureau of Weig
 
 ### Quick Second Time Conversion Reference Table
 
-Search engines frequently feature time reference tables in search snippets:
+Use this table for quick conversions:
 
 | Seconds (s) | Minutes (min) | Hours (h) | Days (d) | Milliseconds (ms) | Microseconds (μs) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -42,9 +42,9 @@ If a video stream duration is **5,400 seconds**, convert the runtime to hours an
 
 ### Related Time Unit Converters
 Convert temporal metrics across standard SI units:
-- [Minute (min) Converter](https://www.inayam.co/unit-converter/time/minute) – Convert minutes to seconds.
-- [Hour (h) Converter](https://www.inayam.co/unit-converter/time/hour) – Convert hours to seconds.
-- [Day (d) Converter](https://www.inayam.co/unit-converter/time/day) – Convert days to seconds.
+- [Minute (min) Converter](https://www.inayam.co/unit-converter/time/minute-to-second) – Convert minutes to seconds.
+- [Hour (h) Converter](https://www.inayam.co/unit-converter/time/hour-to-second) – Convert hours to seconds.
+- [Day (d) Converter](https://www.inayam.co/unit-converter/time/day-to-second) – Convert days to seconds.
 
 ---
 

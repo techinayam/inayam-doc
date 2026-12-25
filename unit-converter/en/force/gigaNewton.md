@@ -4,7 +4,7 @@
 The GigaNewton (GN) is a unit of force in the International System of Units (SI) that represents one billion newtons. It is commonly used in engineering and physics to quantify large forces, such as those encountered in structural analysis and aerospace applications. Understanding how to convert between different units of force, including GigaNewtons, is crucial for professionals in these fields.
 
 ### Standardization
-The GigaNewton is standardized under the SI unit system, where one GigaNewton is equivalent to \(10^9\) newtons. This standardization ensures consistency and accuracy in scientific calculations and engineering designs across various applications.
+The GigaNewton is standardized under the SI unit system, where one GigaNewton is equivalent to $10^9$ newtons. This standardization ensures consistency and accuracy in scientific calculations and engineering designs across various applications.
 
 ### History and Evolution
 The concept of force has evolved significantly since Sir Isaac Newton first formulated his laws of motion in the 17th century. The newton, named after Newton, became the standard unit of force in the SI system. As technology advanced and the need for measuring larger forces grew, the GigaNewton emerged as a practical unit, allowing engineers and scientists to work with forces that are more manageable in scale.
@@ -13,9 +13,9 @@ The concept of force has evolved significantly since Sir Isaac Newton first form
 To illustrate how to convert GigaNewtons to other units of force, consider the following example: 
 
 If you have a force of 5 GigaNewtons, you can convert it to newtons:
-\[ 
-5 \, \text{GN} = 5 \times 10^9 \, \text{N} = 5,000,000,000 \, \text{N} 
-\]
+$$
+5 \, \text{GN} = 5 \times 10^9 \, \text{N} = 5{,}000{,}000{,}000 \, \text{N}
+$$
 
 ### Use of the Units
 GigaNewtons are particularly useful in fields such as civil engineering, aerospace engineering, and physics, where forces can reach extremely high values. For example, the force exerted by large structures, such as bridges or skyscrapers, can be measured in GigaNewtons.
@@ -38,7 +38,7 @@ To interact with our GigaNewton conversion tool, follow these simple steps:
 ### Frequently Asked Questions (FAQs)
 
 1. **What is 1 GigaNewton in newtons?**
-   - 1 GigaNewton is equal to \(10^9\) newtons, or 1,000,000,000 newtons.
+   - 1 GigaNewton is equal to $10^9$ newtons, or 1,000,000,000 newtons.
 
 2. **How do I convert GigaNewtons to other units of force?**
    - You can use our GigaNewton conversion tool to easily convert between GigaNewtons and other units such as newtons, kilonewtons, and pounds-force.

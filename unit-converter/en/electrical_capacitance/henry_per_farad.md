@@ -12,7 +12,9 @@ The concepts of inductance and capacitance have evolved significantly since thei
 ### Example Calculation
 To illustrate the use of H/F, consider a circuit with an inductance of 2 H and a capacitance of 0.5 F. The value in henry per farad can be calculated as follows:
 
-\[ \text{Value (H/F)} = \frac{\text{Inductance (H)}}{\text{Capacitance (F)}} = \frac{2 \, H}{0.5 \, F} = 4 \, H/F \]
+$$
+\text{Value (H/F)} = \frac{\text{Inductance (H)}}{\text{Capacitance (F)}} = \frac{2 \, H}{0.5 \, F} = 4 \, H/F
+$$
 
 This calculation shows the relationship between the inductive and capacitive properties of the circuit.
 

@@ -12,8 +12,12 @@ The concept of measuring electric charge dates back to the early days of electri
 
 ### Example Calculation
 To illustrate how to calculate ampere-hours, consider a battery that supplies a current of 2 amperes for 5 hours. The total charge in ampere-hours can be calculated as follows:
-\[ \text{Total Charge (Ah)} = \text{Current (A)} \times \text{Time (h)} \]
-\[ \text{Total Charge (Ah)} = 2 \, \text{A} \times 5 \, \text{h} = 10 \, \text{Ah} \]
+$$
+\text{Total Charge (Ah)} = \text{Current (A)} \times \text{Time (h)}
+$$
+$$
+\text{Total Charge (Ah)} = 2 \, \text{A} \times 5 \, \text{h} = 10 \, \text{Ah}
+$$
 
 ### Use of the Units
 The ampere-hour is widely used in various fields, including:

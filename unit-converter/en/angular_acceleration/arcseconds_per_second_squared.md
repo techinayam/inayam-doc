@@ -19,12 +19,12 @@ The concept of measuring angular acceleration has evolved significantly over the
 To illustrate how to use the arcseconds per second squared converter, consider an object that has an angular velocity change from 0 to 180 degrees in 2 seconds. 
 
 1. Convert 180 degrees to arcseconds: 
-   \(180 \text{ degrees} = 180 \times 3600 \text{ arcseconds} = 648000 \text{ arcseconds}\)
+   $180 \text{ degrees} = 180 \times 3600 \text{ arcseconds} = 648000 \text{ arcseconds}$
    
 2. Calculate the angular acceleration:
-   \[
+   $$
    \text{Angular Acceleration} = \frac{\Delta \text{Angular Velocity}}{\Delta t} = \frac{648000 \text{ arcseconds}}{2 \text{ seconds}} = 324000 \text{ arcsec/s²}
-   \]
+   $$
 
 ### Use of the Units
 

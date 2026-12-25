@@ -11,9 +11,13 @@ The concept of density has been around for centuries, with early civilizations u
 
 ### Example Calculation
 To calculate the density of a material in pounds per cubic foot, you can use the formula:
-\[ \text{Density (lb/ft³)} = \frac{\text{Mass (lb)}}{\text{Volume (ft³)}} \]
+$$
+\text{Density (lb/ft³)} = \frac{\text{Mass (lb)}}{\text{Volume (ft³)}}
+$$
 For instance, if you have a material weighing 50 pounds and occupying a volume of 2 cubic feet, the density would be:
-\[ \text{Density} = \frac{50 \text{ lb}}{2 \text{ ft³}} = 25 \text{ lb/ft³} \]
+$$
+\text{Density} = \frac{50 \text{ lb}}{2 \text{ ft³}} = 25 \text{ lb/ft³}
+$$
 
 ### Use of the Units
 The lb/ft³ unit is widely used in various industries, including construction, where it helps in selecting materials based on their weight and structural integrity. It is also essential in shipping and logistics, where understanding the density of goods can influence transportation costs and methods.

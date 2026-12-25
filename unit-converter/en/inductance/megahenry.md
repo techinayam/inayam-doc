@@ -12,9 +12,9 @@ The concept of inductance was first introduced by Michael Faraday in the 19th ce
 ### Example Calculation
 To convert inductance from henries to megahenries, simply divide the value in henries by 1,000,000. For example, if you have an inductance of 2,500,000 H, the conversion to megahenries would be:
 
-\[ 
-2,500,000 \, H \div 1,000,000 = 2.5 \, MH 
-\]
+$$
+2{,}500{,}000 \, H \div 1{,}000{,}000 = 2.5 \, MH
+$$
 
 ### Use of the Units
 Megahenries are commonly used in high-power electrical applications, such as power transmission systems, electric motors, and inductive components in electronic circuits. Understanding and converting inductance values is essential for engineers and technicians working in these fields.

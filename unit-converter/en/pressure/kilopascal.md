@@ -35,19 +35,13 @@ Using the kilopascal tool on our website is straightforward. Follow these steps:
 
 ### Frequently Asked Questions (FAQs)
 
-**1. What is 100 miles to km?**  
-100 miles is approximately 160.934 kilometers.
+**1. What is normal air pressure in kilopascals?**  
+At sea level it is about 101.3 kPa. It falls as you go higher.
 
-**2. How do I convert bar to pascal?**  
-To convert bar to pascal, multiply the bar value by 100,000. For example, 1 bar equals 100,000 pascals.
+**2. How do I convert kilopascal to pound per square inch?**  
+Multiply by 0.145038. For example, 5 kPa = 0.725189 psi.
 
-**3. What is the relationship between tonne and kg?**  
-1 tonne is equal to 1,000 kilograms.
-
-**4. How do I calculate date differences?**  
-You can use our date difference calculator to find the number of days, months, or years between two dates.
-
-**5. What is the conversion from megapascal to pascal?**  
-1 megapascal (MPa) is equal to 1,000,000 pascals (Pa).
+**3. How do I convert kilopascal to bar?**  
+Divide by 100. For example, 5 kPa = 0.05 bar.
 
 By utilizing the kilopascal tool effectively, you can enhance your understanding of pressure measurements and ensure accurate conversions for various applications. This will not only improve your knowledge but also assist in practical scenarios where pressure measurement is crucial.

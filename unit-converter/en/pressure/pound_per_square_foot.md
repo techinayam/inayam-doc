@@ -18,7 +18,9 @@ The concept of pressure measurement has evolved significantly over time. The psf
 
 To illustrate the use of the psf unit, consider a scenario where a load of 200 pounds is distributed evenly over a surface area of 10 square feet. The pressure exerted can be calculated as follows:
 
-\[ \text{Pressure (psf)} = \frac{\text{Force (pounds)}}{\text{Area (square feet)}} = \frac{200 \text{ pounds}}{10 \text{ square feet}} = 20 \text{ psf} \]
+$$
+\text{Pressure (psf)} = \frac{\text{Force (pounds)}}{\text{Area (square feet)}} = \frac{200 \text{ pounds}}{10 \text{ square feet}} = 20 \text{ psf}
+$$
 
 ### Use of the Units
 

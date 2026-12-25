@@ -11,9 +11,13 @@ The concept of density has been studied since ancient times, but the formalizati
 
 ### Example Calculation
 To calculate the density of a substance, use the formula:
-\[ \text{Density} = \frac{\text{Mass}}{\text{Volume}} \]
+$$
+\text{Density} = \frac{\text{Mass}}{\text{Volume}}
+$$
 For example, if you have a mass of 200 kg and a volume of 0.5 m³, the density would be:
-\[ \text{Density} = \frac{200 \text{ kg}}{0.5 \text{ m}³} = 400 \text{ kg/m}³ \]
+$$
+\text{Density} = \frac{200 \text{ kg}}{0.5 \text{ m}³} = 400 \text{ kg/m}³
+$$
 
 ### Use of the Units
 Kilogram per cubic meter is widely used in various industries, including construction, manufacturing, and environmental science. It helps in determining material properties, assessing buoyancy in fluids, and calculating load-bearing capacities.

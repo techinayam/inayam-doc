@@ -12,13 +12,19 @@ The concept of torque has been studied for centuries, with roots tracing back to
 ### Example Calculation
 To illustrate the use of the Newton Meter per Second, consider a scenario where a force of 10 N is applied to a lever arm of 2 meters. The torque can be calculated as follows:
 
-\[ \text{Torque (N·m)} = \text{Force (N)} \times \text{Distance (m)} \]
+$$
+\text{Torque (N·m)} = \text{Force (N)} \times \text{Distance (m)}
+$$
 
-\[ \text{Torque} = 10 \, \text{N} \times 2 \, \text{m} = 20 \, \text{N·m} \]
+$$
+\text{Torque} = 10 \, \text{N} \times 2 \, \text{m} = 20 \, \text{N·m}
+$$
 
 If this torque is applied over a duration of 5 seconds, the value in Newton Meter per Second would be:
 
-\[ \text{Torque per Second} = \frac{20 \, \text{N·m}}{5 \, \text{s}} = 4 \, \text{N·m/s} \]
+$$
+\text{Torque per Second} = \frac{20 \, \text{N·m}}{5 \, \text{s}} = 4 \, \text{N·m/s}
+$$
 
 ### Use of the Units
 The Newton Meter per Second is widely used in engineering and physics to quantify the effectiveness of motors, engines, and other mechanical systems. It is particularly relevant in applications involving rotational motion, such as in automotive engineering, robotics, and machinery design.

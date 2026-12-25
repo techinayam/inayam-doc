@@ -12,11 +12,15 @@ The concept of torque has been studied for centuries, with early applications in
 ### Example Calculation
 To illustrate the use of kilonewton meters, consider a scenario where a force of 5 kN is applied at a distance of 2 meters from a pivot point. The torque can be calculated using the formula:
 
-\[ \text{Torque (kN·m)} = \text{Force (kN)} \times \text{Distance (m)} \]
+$$
+\text{Torque (kN·m)} = \text{Force (kN)} \times \text{Distance (m)}
+$$
 
 Thus, the torque would be:
 
-\[ \text{Torque} = 5 \, \text{kN} \times 2 \, \text{m} = 10 \, \text{kN·m} \]
+$$
+\text{Torque} = 5 \, \text{kN} \times 2 \, \text{m} = 10 \, \text{kN·m}
+$$
 
 ### Use of the Units
 Kilonewton meters are commonly used in various engineering applications, including:

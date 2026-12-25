@@ -12,11 +12,15 @@ The use of mercury in pressure measurement dates back to the 17th century when E
 ### Example Calculation
 To convert pressure from pascals (Pa) to inches of mercury (inHg), you can use the following formula:
 
-\[ \text{Pressure (inHg)} = \frac{\text{Pressure (Pa)}}{3386.39} \]
+$$
+\text{Pressure (inHg)} = \frac{\text{Pressure (Pa)}}{3386.39}
+$$
 
 For instance, if you have a pressure of 101325 Pa (standard atmospheric pressure), the conversion would be:
 
-\[ \text{Pressure (inHg)} = \frac{101325}{3386.39} \approx 29.92 \text{ inHg} \]
+$$
+\text{Pressure (inHg)} = \frac{101325}{3386.39} \approx 29.92 \text{ inHg}
+$$
 
 ### Use of the Units
 Inches of mercury is primarily used in meteorology to report atmospheric pressure. It is also utilized in various engineering applications, including HVAC systems, where precise pressure measurements are crucial for system efficiency and safety.

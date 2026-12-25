@@ -1,7 +1,7 @@
 ## Zettabyte Per Second (ZBps) Tool Description
 
 ### Definition
-The zettabyte per second (ZBps) is a unit of data transfer rate that quantifies the amount of data transmitted in zettabytes over a second. One zettabyte equals \(10^{21}\) bytes, making this unit particularly relevant in the context of large-scale data transmission and storage, especially in cloud computing and data centers.
+The zettabyte per second (ZBps) is a unit of data transfer rate that quantifies the amount of data transmitted in zettabytes over a second. One zettabyte equals $10^{21}$ bytes, making this unit particularly relevant in the context of large-scale data transmission and storage, especially in cloud computing and data centers.
 
 ### Standardization
 The zettabyte per second is standardized within the International System of Units (SI) and is part of the broader metric system that includes other data transfer units such as gigabytes per second (GBps) and terabytes per second (TBps). This standardization ensures consistency across various applications and industries, facilitating easier comparisons and calculations.

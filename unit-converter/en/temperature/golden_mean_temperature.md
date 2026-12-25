@@ -11,9 +11,13 @@ The concept of the golden ratio dates back to ancient Greece and has been utiliz
 
 ### Example Calculation
 To convert a temperature from Celsius to Golden Mean Temperature, you can use the formula:
-\[ \text{Golden Mean Temperature} = \text{Celsius} \times \frac{1.618}{1} \]
+$$
+\text{Golden Mean Temperature} = \text{Celsius} \times \frac{1.618}{1}
+$$
 For example, if you have a temperature of 20°C, the calculation would be:
-\[ 20°C \times 1.618 = 32.36 \text{ Golden Mean Temperature} \]
+$$
+20°C \times 1.618 = 32.36 \text{ Golden Mean Temperature}
+$$
 
 ### Use of the Units
 Understanding the Golden Mean Temperature can be beneficial for various applications, including:

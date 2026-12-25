@@ -12,11 +12,15 @@ The concept of frequency has evolved significantly since the early days of physi
 ### Example Calculation
 To convert a frequency from hertz to nanohertz, you can use the following formula:
 
-\[ \text{Frequency in nHz} = \text{Frequency in Hz} \times 1,000,000,000 \]
+$$
+\text{Frequency in nHz} = \text{Frequency in Hz} \times 1{,}000{,}000{,}000
+$$
 
 For example, if you have a frequency of 0.000001 Hz (1 microhertz), the conversion to nanohertz would be:
 
-\[ 0.000001 \, \text{Hz} \times 1,000,000,000 = 1,000 \, \text{nHz} \]
+$$
+0.000001 \, \text{Hz} \times 1{,}000{,}000{,}000 = 1{,}000 \, \text{nHz}
+$$
 
 ### Use of the Units
 Nanohertz is particularly useful in fields such as geophysics, where it is used to measure the frequency of seismic waves, and in telecommunications, where it helps in analyzing low-frequency signals. Understanding and converting nanohertz can aid engineers and scientists in their research and development processes.

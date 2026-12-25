@@ -11,17 +11,17 @@ The concept of inductance was first introduced by Michael Faraday in the 19th ce
 
 ### Example Calculation
 To illustrate the use of kilohenry, consider an inductor with an inductance of 2 kH. If the current flowing through the inductor changes at a rate of 3 A/s, the induced electromotive force (EMF) can be calculated using the formula:
-\[ 
-EMF = -L \frac{di}{dt} 
-\]
+$$
+EMF = -L \frac{di}{dt}
+$$
 Where:
-- \( L \) is the inductance in henries (2 kH = 2000 H)
-- \( \frac{di}{dt} \) is the rate of change of current (3 A/s)
+- $L$ is the inductance in henries (2 kH = 2000 H)
+- $\frac{di}{dt}$ is the rate of change of current (3 A/s)
 
 Thus, 
-\[ 
-EMF = -2000 \times 3 = -6000 \text{ volts} 
-\]
+$$
+EMF = -2000 \times 3 = -6000 \text{ volts}
+$$
 
 ### Use of the Units
 Kilohenry is commonly used in high-frequency circuits, transformers, and inductors where large inductance values are necessary. Understanding and converting between kilohenries and other units of inductance can enhance the design and analysis of electrical systems.

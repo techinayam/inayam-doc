@@ -12,7 +12,9 @@ The concept of mass flow rate has evolved significantly since the early days of 
 ### Example Calculation
 To illustrate the use of slug/s, consider a scenario where a fluid with a mass of 10 slugs flows through a pipe in 2 seconds. The mass flow rate can be calculated as follows:
 
-\[ \text{Mass Flow Rate} = \frac{\text{Mass}}{\text{Time}} = \frac{10 \text{ slugs}}{2 \text{ seconds}} = 5 \text{ slug/s} \]
+$$
+\text{Mass Flow Rate} = \frac{\text{Mass}}{\text{Time}} = \frac{10 \text{ slugs}}{2 \text{ seconds}} = 5 \text{ slug/s}
+$$
 
 ### Use of the Units
 The slug/s unit is commonly used in various applications, including:

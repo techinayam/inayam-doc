@@ -12,9 +12,13 @@ The concept of density has been studied since ancient times, with Archimedes fam
 ### Example Calculation
 To illustrate how to calculate density using the gram per cubic centimeter, consider a scenario where you have a substance with a mass of 200 grams and a volume of 50 cubic centimeters. The density can be calculated using the formula:
 
-\[ \text{Density} = \frac{\text{Mass}}{\text{Volume}} \]
+$$
+\text{Density} = \frac{\text{Mass}}{\text{Volume}}
+$$
 
-\[ \text{Density} = \frac{200 \text{ g}}{50 \text{ cm}³} = 4 \text{ g/cm}³ \]
+$$
+\text{Density} = \frac{200 \text{ g}}{50 \text{ cm}³} = 4 \text{ g/cm}³
+$$
 
 ### Use of the Units
 The gram per cubic centimeter is widely used in various fields, including:

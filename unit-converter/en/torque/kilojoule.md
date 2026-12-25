@@ -11,9 +11,9 @@ The concept of energy measurement has evolved significantly over time. The joule
 
 ### Example Calculation
 To convert energy from joules to kilojoules, simply divide the number of joules by 1,000. For example, if you have 5,000 joules of energy, the calculation would be:
-\[ 
-5,000 \text{ J} \div 1,000 = 5 \text{ kJ} 
-\]
+$$
+5{,}000 \text{ J} \div 1{,}000 = 5 \text{ kJ}
+$$
 
 ### Use of the Units
 Kilojoules are frequently used in various applications, including:
@@ -36,19 +36,13 @@ Using the kilojoule converter tool is straightforward:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is 100 miles to km?**
-   - 100 miles is approximately 160.934 kilometers.
+1. **Is a kilojoule a unit of torque?**
+   - No, it is a unit of energy: 1 kJ = 1,000 joules. Torque is measured in newton-meters (N·m). Both are built from newtons and meters, but they describe different things.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000.
+2. **How do I get the energy from a torque?**
+   - Multiply the torque in N·m by the angle in radians. A torque of 100 N·m over one full turn (about 6.283 radians) is about 628 joules, or 0.628 kJ.
 
-3. **What is the difference between tonne and kg?**
-   - One tonne is equal to 1,000 kilograms.
-
-4. **How can I calculate the date difference?**
-   - Use our date difference calculator tool to find the duration between two dates easily.
-
-5. **What is the conversion from megajoules to joules?**
-   - To convert megajoules to joules, multiply the value in megajoules by 1,000,000.
+3. **How many joules are in one kilojoule?**
+   - Exactly 1,000 joules. One kilojoule is also about 0.239 kilocalories.
 
 By utilizing the kilojoule converter tool effectively, you can enhance your understanding of energy measurements and make informed decisions in both personal and professional contexts. For more information, visit our [Kilojoule Converter Tool](https://www.inayam.co/unit-converter/torque).

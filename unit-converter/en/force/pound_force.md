@@ -9,7 +9,7 @@ One pound-force equals exactly **4.4482216152605 newtons** ($\approx 4.448 \text
 
 ### Quick Pound-Force Conversion Reference Table
 
-Search engines frequently feature force conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Pounds-Force (lbf) | Newtons (N) | Kilonewtons (kN) | Kilograms-Force (kgf) | Dynes (dyn) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -44,9 +44,9 @@ In civil engineering and architecture, **1 Kip** (kilo-pound) equals exactly **1
 
 ### Related Force Unit Converters
 Convert force metrics across physics and engineering standards:
-- [Newton (N) Converter](https://www.inayam.co/unit-converter/force/newton) – Convert newtons to pounds-force.
-- [Kilonewton (kN) Converter](https://www.inayam.co/unit-converter/force/kilonewton) – Convert kilonewtons to pounds-force.
-- [Kilogram-Force (kgf) Converter](https://www.inayam.co/unit-converter/force/kilogram_force) – Convert kilograms-force to pounds-force.
+- [Newton (N) Converter](https://www.inayam.co/unit-converter/force/newton-to-pound_force) – Convert newtons to pounds-force.
+- [Kilonewton (kN) Converter](https://www.inayam.co/unit-converter/force/kilonewton-to-pound_force) – Convert kilonewtons to pounds-force.
+- [Kilogram-Force (kgf) Converter](https://www.inayam.co/unit-converter/force/kilogram_force-to-pound_force) – Convert kilograms-force to pounds-force.
 
 ---
 

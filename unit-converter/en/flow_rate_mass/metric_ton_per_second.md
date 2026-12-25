@@ -12,9 +12,9 @@ The concept of mass flow rate has evolved significantly since the early days of 
 ### Example Calculation
 To illustrate how to use the metric ton per second measurement, consider a factory that produces steel. If the factory produces 500 metric tons of steel in 10 seconds, the flow rate can be calculated as follows:
 
-\[ 
-\text{Flow Rate} = \frac{\text{Total Mass}}{\text{Time}} = \frac{500 \text{ metric tons}}{10 \text{ seconds}} = 50 \text{ t/s} 
-\]
+$$
+\text{Flow Rate} = \frac{\text{Total Mass}}{\text{Time}} = \frac{500 \text{ metric tons}}{10 \text{ seconds}} = 50 \text{ t/s}
+$$
 
 ### Use of the Units
 The metric ton per second is commonly used in various fields, including:

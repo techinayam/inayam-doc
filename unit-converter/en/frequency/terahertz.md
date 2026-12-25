@@ -11,9 +11,9 @@ The concept of terahertz frequencies emerged in the late 20th century, coincidin
 
 ### Example Calculation
 To convert terahertz to hertz, simply multiply the terahertz value by 10^12. For instance, if you have a frequency of 2 THz, the calculation would be:
-\[ 
-2 \, \text{THz} \times 10^{12} = 2 \times 10^{12} \, \text{Hz} 
-\]
+$$
+2 \, \text{THz} \times 10^{12} = 2 \times 10^{12} \, \text{Hz}
+$$
 
 ### Use of the Units
 Terahertz frequencies are utilized in numerous applications, including:

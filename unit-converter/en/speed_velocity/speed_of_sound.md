@@ -44,7 +44,7 @@ To interact with the speed of sound converter tool, follow these simple steps:
    - Yes, the speed of sound varies in different mediums such as air, water, and solids. Our tool allows you to convert between these units.
 
 4. **What is the formula for calculating the speed of sound?**
-   - The speed of sound can be calculated using the formula: \( v = \sqrt{\frac{E}{\rho}} \), where \( E \) is the modulus of elasticity and \( \rho \) is the density of the medium.
+   - The speed of sound can be calculated using the formula: $v = \sqrt{\frac{E}{\rho}}$, where $E$ is the modulus of elasticity and $\rho$ is the density of the medium.
 
 5. **Why is understanding the speed of sound important?**
    - Understanding the speed of sound is essential in various fields such as aviation, acoustics, and meteorology, as it affects how sound waves travel and interact with the environment.

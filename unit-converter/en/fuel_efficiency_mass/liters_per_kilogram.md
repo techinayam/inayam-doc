@@ -11,9 +11,9 @@ The concept of measuring substances by both volume and mass dates back centuries
 
 ### Example Calculation
 To illustrate the use of liters per kilogram, consider a substance with a density of 0.8 kg/L. To find the liters per kilogram, you would calculate:
-\[ 
-\text{Liters per Kilogram} = \frac{1}{\text{Density (kg/L)}} = \frac{1}{0.8} = 1.25 \, \text{L/kg} 
-\]
+$$
+\text{Liters per Kilogram} = \frac{1}{\text{Density (kg/L)}} = \frac{1}{0.8} = 1.25 \, \text{L/kg}
+$$
 This means that for every kilogram of the substance, there are 1.25 liters.
 
 ### Use of the Units
@@ -50,5 +50,3 @@ Yes, industries such as automotive, chemical manufacturing, and food production 
 
 ### 5. How can I access the liters per kilogram tool?
 You can access the liters per kilogram tool by visiting [this link](https://www.inayam.co/unit-converter/fuel_efficiency_mass). 
-
-By incorporating these elements, the content is designed to engage users, improve search engine rankings, and provide valuable information about the liters per kilogram measurement tool.

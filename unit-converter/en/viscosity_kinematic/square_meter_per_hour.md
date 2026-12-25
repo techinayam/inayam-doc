@@ -12,9 +12,9 @@ The concept of measuring area dates back to ancient civilizations, where land wa
 ### Example Calculation
 To illustrate the use of square meter per hour, consider a scenario where a painter can cover 120 m² in 4 hours. To find the rate in m²/h, divide the total area by the time taken:
 
-\[ 
-\text{Rate} = \frac{120 \, \text{m}²}{4 \, \text{h}} = 30 \, \text{m}²/h 
-\]
+$$
+\text{Rate} = \frac{120 \, \text{m}²}{4 \, \text{h}} = 30 \, \text{m}²/h
+$$
 
 This means the painter can effectively cover 30 square meters per hour.
 

@@ -7,13 +7,13 @@ Milligram per liter (mg/L) is a unit of concentration commonly used in chemistry
 The milligram per liter is part of the metric system and is widely recognized in scientific literature and regulatory frameworks. It provides a standardized way to report concentrations, ensuring consistency across various studies and applications. This unit is particularly useful in areas such as pharmacology, environmental monitoring, and food safety.
 
 ### History and Evolution
-The concept of measuring concentrations dates back to the early days of chemistry, but the specific use of milligrams per liter became more prominent in the late 20th century as environmental awareness grew. Regulatory agencies began to adopt this unit to monitor pollutants in water and air, leading to its widespread acceptance in scientific and industrial applications.
+The concept of measuring concentrations dates back to the early days of chemistry, but the specific use of milligrams per liter became more prominent in the late 20th century as environmental awareness grew. Regulatory agencies began to adopt this unit to monitor pollutants in water, leading to its widespread acceptance in scientific and industrial applications.
 
 ### Example Calculation
 To convert a concentration from grams per liter (g/L) to milligrams per liter (mg/L), simply multiply the value by 1,000. For instance, if a solution has a concentration of 0.5 g/L, the calculation would be:
-\[ 
-0.5 \, \text{g/L} \times 1000 = 500 \, \text{mg/L} 
-\]
+$$
+0.5 \, \text{g/L} \times 1000 = 500 \, \text{mg/L}
+$$
 
 ### Use of the Units
 Milligram per liter is essential in various fields, including:
@@ -23,10 +23,9 @@ Milligram per liter is essential in various fields, including:
 
 ### Usage Guide
 To use the milligram per liter converter tool effectively:
-1. **Input Value**: Enter the concentration value you wish to convert.
-2. **Select Units**: Choose the appropriate units from the dropdown menu.
-3. **Convert**: Click the "Convert" button to see the equivalent concentration in mg/L.
-4. **Review Results**: The tool will display the converted value along with any relevant information.
+1. **Enter the Value**: Type the number you wish to convert in mg/L.
+2. **Select the Unit**: Choose the unit you want to convert to, such as g/L. For mole units such as nmol/L, you also need the molar mass of the substance.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - **Double-check Input**: Ensure that the value you enter is accurate to avoid conversion errors.
@@ -46,7 +45,7 @@ To convert mg/L to g/L, divide the mg/L value by 1,000. For example, 500 mg/L is
 mg/L is crucial in water quality testing as it helps determine the concentration of pollutants and nutrients, ensuring safe and healthy water for consumption and environmental sustainability.
 
 **4. Can I use the milligram per liter converter for other units?**
-Yes, the milligram per liter converter can also convert to and from other concentration units, such as grams per liter (g/L) and parts per million (ppm).
+Yes. Grams per liter and micrograms per liter need no extra value. For ppm you need the density of the solution: in water, 1 mg/L is about 1 ppm. For mol/L you need the molar mass of the substance.
 
 **5. Where can I find the milligram per liter converter tool?**
 You can access the milligram per liter converter tool [here](https://www.inayam.co/unit-converter/concentration_molar).

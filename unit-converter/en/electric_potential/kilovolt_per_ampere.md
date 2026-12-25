@@ -12,9 +12,9 @@ The concept of measuring electrical quantities dates back to the early 19th cent
 ### Example Calculation
 To illustrate the use of kilovolt per ampere, consider a system with a voltage of 10 kV and a current of 5 A. The calculation would be as follows:
 
-\[ 
-\text{Kilovolt per Ampere} = \frac{\text{Voltage (kV)}}{\text{Current (A)}} = \frac{10 \text{ kV}}{5 \text{ A}} = 2 \text{ kV/A} 
-\]
+$$
+\text{Kilovolt per Ampere} = \frac{\text{Voltage (kV)}}{\text{Current (A)}} = \frac{10 \text{ kV}}{5 \text{ A}} = 2 \text{ kV/A}
+$$
 
 This means that for every ampere of current flowing through the system, there is a corresponding electric potential of 2 kilovolts.
 
@@ -41,7 +41,7 @@ To use the Kilovolt per Ampere converter tool effectively, follow these steps:
    - Kilovolt per ampere is a unit that measures the ratio of electric potential in kilovolts to electric current in amperes.
 
 2. **How do I convert kilovolt to ampere?**
-   - To convert kilovolt to ampere, you can use the formula: \( \text{Amperes} = \frac{\text{Voltage (kV)}}{\text{Kilovolt per Ampere (kV/A)}} \).
+   - To convert kilovolt to ampere, you can use the formula: $\text{Amperes} = \frac{\text{Voltage (kV)}}{\text{Kilovolt per Ampere (kV/A)}}$.
 
 3. **What is the significance of using kV/A in electrical systems?**
    - kV/A helps engineers assess the efficiency and performance of electrical devices, ensuring they operate within safe parameters.

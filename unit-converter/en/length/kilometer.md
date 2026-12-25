@@ -9,7 +9,7 @@ The kilometer is used universally across the world (except in the US and UK for 
 
 ### Quick Kilometer Conversion Reference Table
 
-Search engines frequently feature quick conversion tables in search snippets. Reference this table for common distance conversions:
+Reference this table for common distance conversions:
 
 | Kilometers (km) | Miles (mi) | Meters (m) | Feet (ft) | Yards (yd) | Nautical Miles (nmi) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -45,9 +45,8 @@ The word **kilometer** combines the Greek prefix *chilioi* (meaning 1,000) with 
 
 ### Related Distance Unit Converters
 Convert road and geographic distance metrics:
-- [Mile (mi) to Kilometer Converter](https://www.inayam.co/unit-converter/length/mile) – Convert statute miles to kilometers for US/UK travel.
-- [Meter (m) to Kilometer Converter](https://www.inayam.co/unit-converter/length/meter) – Convert meters to kilometers.
-- [Nautical Mile (nmi) Converter](https://www.inayam.co/unit-converter/length/square_nautical_mile) – Convert sea navigation distances to kilometers.
+- [Mile (mi) to Kilometer Converter](https://www.inayam.co/unit-converter/length/mile-to-kilometer) – Convert statute miles to kilometers for US/UK travel.
+- [Meter (m) to Kilometer Converter](https://www.inayam.co/unit-converter/length/meter-to-kilometer) – Convert meters to kilometers.
 
 ---
 

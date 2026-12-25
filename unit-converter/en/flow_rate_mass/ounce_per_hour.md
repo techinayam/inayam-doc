@@ -12,7 +12,9 @@ The ounce has a rich history, tracing back to ancient Roman and medieval Europea
 ### Example Calculation
 To illustrate the utility of the ounce per hour, consider a scenario where a beverage factory needs to determine the flow rate of a syrup. If the factory processes 240 ounces of syrup in 2 hours, the flow rate can be calculated as follows:
 
-\[ \text{Flow Rate} = \frac{\text{Total Ounces}}{\text{Total Hours}} = \frac{240 \text{ oz}}{2 \text{ h}} = 120 \text{ oz/h} \]
+$$
+\text{Flow Rate} = \frac{\text{Total Ounces}}{\text{Total Hours}} = \frac{240 \text{ oz}}{2 \text{ h}} = 120 \text{ oz/h}
+$$
 
 ### Use of the Units
 The ounce per hour is commonly used in various applications, including:

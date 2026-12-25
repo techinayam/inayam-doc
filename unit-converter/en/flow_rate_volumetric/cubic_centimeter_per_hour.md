@@ -12,11 +12,15 @@ The concept of measuring flow rates dates back to ancient civilizations, where w
 ### Example Calculation
 To illustrate how to use the cubic centimeter per hour measurement, consider a scenario where a pump delivers 500 cm³ of water in 2 hours. To calculate the flow rate in cm³/h, use the formula:
 
-\[ \text{Flow Rate (cm³/h)} = \frac{\text{Total Volume (cm³)}}{\text{Time (h)}} \]
+$$
+\text{Flow Rate (cm³/h)} = \frac{\text{Total Volume (cm³)}}{\text{Time (h)}}
+$$
 
 In this case:
 
-\[ \text{Flow Rate} = \frac{500 \text{ cm³}}{2 \text{ h}} = 250 \text{ cm³/h} \]
+$$
+\text{Flow Rate} = \frac{500 \text{ cm³}}{2 \text{ h}} = 250 \text{ cm³/h}
+$$
 
 ### Use of the Units
 Cubic centimeter per hour is widely used in various applications, including:

@@ -11,13 +11,17 @@ The concept of inductance was first introduced in the 19th century, with Joseph 
 
 ### Example Calculation
 To illustrate the use of gigahenry, consider a circuit with an inductor of 2 GH. If the current flowing through the inductor changes at a rate of 3 A/s, the induced electromotive force (emf) can be calculated using the formula:
-\[ \text{emf} = -L \frac{di}{dt} \]
+$$
+\text{emf} = -L \frac{di}{dt}
+$$
 Where:
-- \( L \) is the inductance in henries (2 GH = 2,000,000,000 H)
-- \( \frac{di}{dt} \) is the rate of change of current (3 A/s)
+- $L$ is the inductance in henries (2 GH = 2,000,000,000 H)
+- $\frac{di}{dt}$ is the rate of change of current (3 A/s)
 
 Thus, the induced emf would be:
-\[ \text{emf} = -2,000,000,000 \times 3 = -6,000,000,000 \text{ volts} \]
+$$
+\text{emf} = -2{,}000{,}000{,}000 \times 3 = -6{,}000{,}000{,}000 \text{ volts}
+$$
 
 ### Use of the Units
 Gigahenries are primarily used in high-frequency electrical circuits, telecommunications, and power systems. They help engineers design circuits that require precise inductance values to ensure optimal performance.

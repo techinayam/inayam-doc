@@ -9,7 +9,7 @@ Gigahertz is used universally to measure computer central processing unit (CPU) 
 
 ### Quick Gigahertz Frequency Conversion Reference Table
 
-Search engines frequently feature frequency reference tables in search snippets:
+Use this table for quick conversions:
 
 | Gigahertz (GHz) | Megahertz (MHz) | Kilohertz (kHz) | Hertz (Hz) | Period Time ($T = 1/f$) | Technology Application |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -44,9 +44,9 @@ $$T = \frac{1}{5.0 \text{ GHz}} = \frac{1}{5 \times 10^9 \text{ Hz}} = 0.2 \time
 
 ### Related Frequency Unit Converters
 Convert frequency metrics across electronics and physics standards:
-- [Megahertz (MHz) Converter](https://www.inayam.co/unit-converter/frequency/megahertz) – Convert megahertz to gigahertz.
-- [Kilohertz (kHz) Converter](https://www.inayam.co/unit-converter/frequency/kilohertz) – Convert kilohertz to gigahertz.
-- [Hertz (Hz) Converter](https://www.inayam.co/unit-converter/frequency/hertz) – Convert hertz to gigahertz.
+- [Megahertz (MHz) Converter](https://www.inayam.co/unit-converter/frequency/megahertz-to-gigahertz) – Convert megahertz to gigahertz.
+- [Kilohertz (kHz) Converter](https://www.inayam.co/unit-converter/frequency/kilohertz-to-gigahertz) – Convert kilohertz to gigahertz.
+- [Hertz (Hz) Converter](https://www.inayam.co/unit-converter/frequency/hertz-to-gigahertz) – Convert hertz to gigahertz.
 
 ---
 

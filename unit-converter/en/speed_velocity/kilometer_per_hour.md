@@ -9,7 +9,7 @@ It is the official unit used for highway speed limits, vehicle speedometers, rai
 
 ### Quick Kilometer per Hour Conversion Reference Table
 
-Search engines frequently feature speed conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Speed (km/h) | Miles per Hour (mph) | Meters per Second (m/s) | Knots (kt) | Feet per Second (ft/s) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -51,9 +51,9 @@ $$\text{Speed (m/s)} = \frac{\text{Speed (km/h)}}{3.6}$$
 
 ### Related Speed & Velocity Converters
 Convert speed metrics across international units:
-- [Mile per Hour (mph) Converter](https://www.inayam.co/unit-converter/speed_velocity/mile_per_hour) – Convert mph to km/h.
-- [Meter per Second (m/s) Converter](https://www.inayam.co/unit-converter/speed_velocity/meter_per_second) – Convert m/s to km/h.
-- [Knot (kt) Converter](https://www.inayam.co/unit-converter/speed_velocity/knot) – Convert nautical knots to km/h.
+- [Mile per Hour (mph) Converter](https://www.inayam.co/unit-converter/speed_velocity/mile_per_hour-to-kilometer_per_hour) – Convert mph to km/h.
+- [Meter per Second (m/s) Converter](https://www.inayam.co/unit-converter/speed_velocity/meter_per_second-to-kilometer_per_hour) – Convert m/s to km/h.
+- [Knot (kt) Converter](https://www.inayam.co/unit-converter/speed_velocity/knot-to-kilometer_per_hour) – Convert nautical knots to km/h.
 
 ---
 

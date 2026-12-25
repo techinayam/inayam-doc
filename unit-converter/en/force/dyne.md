@@ -12,11 +12,11 @@ The dyne has its roots in the early development of the CGS system in the 19th ce
 ### Example Calculation
 To illustrate the use of the dyne, consider an example where a force of 10 dynes is applied to a mass of 5 grams. The acceleration (a) can be calculated using Newton's second law, F = ma:
 
-\[ 
+$$
 F = m \cdot a \\
 10 \, \text{dynes} = 5 \, \text{grams} \cdot a \\
-a = \frac{10 \, \text{dynes}}{5 \, \text{grams}} = 2 \, \text{cm/s}^2 
-\]
+a = \frac{10 \, \text{dynes}}{5 \, \text{grams}} = 2 \, \text{cm/s}^2
+$$
 
 ### Use of the Units
 The dyne is primarily used in scientific research, particularly in physics and material science, where small forces need to be measured accurately. It is also used in various engineering applications, especially in the design and testing of mechanical systems.

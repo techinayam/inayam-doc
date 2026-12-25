@@ -12,9 +12,9 @@ The concept of viscosity dates back to the 17th century, with early studies cond
 ### Example Calculation
 To illustrate how to calculate viscosity using N·s/m², consider a fluid with a shear stress of 10 N/m² and a shear rate of 5 s⁻¹. The dynamic viscosity (η) can be calculated as follows:
 
-\[ 
-η = \frac{\text{Shear Stress}}{\text{Shear Rate}} = \frac{10 \, \text{N/m²}}{5 \, \text{s⁻¹}} = 2 \, \text{N·s/m²} 
-\]
+$$
+η = \frac{\text{Shear Stress}}{\text{Shear Rate}} = \frac{10 \, \text{N/m²}}{5 \, \text{s⁻¹}} = 2 \, \text{N·s/m²}
+$$
 
 ### Use of the Units
 The N·s/m² unit is crucial for engineers and scientists when analyzing fluid behavior in various applications, including hydraulics, aerodynamics, and material science. Understanding viscosity helps in designing systems that involve fluid flow, such as pipelines, pumps, and engines.

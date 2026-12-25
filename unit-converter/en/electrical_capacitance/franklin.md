@@ -12,7 +12,9 @@ The concept of capacitance and the unit of measurement have evolved significantl
 ### Example Calculation
 To illustrate the conversion from franklin to farad, consider a capacitor with a capacitance of 5 Fr. To convert this to farads, you would use the following calculation:
 
-\[ 5 \, \text{Fr} = 5 \, \text{F} \]
+$$
+5 \, \text{Fr} = 5 \, \text{F}
+$$
 
 ### Use of the Units
 While the franklin is largely of historical interest, it can still be beneficial for educational purposes and in specific contexts where older literature is referenced. Understanding both units allows engineers and students to grasp the evolution of electrical measurement.

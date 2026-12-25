@@ -11,9 +11,9 @@ The concept of measuring time has evolved significantly over the centuries. The 
 
 ### Example Calculation
 To illustrate the use of milliseconds, consider a scenario where a computer processes data at a speed of 500 milliseconds per operation. If you need to process 10 operations, the total time taken would be:
-\[ 
-\text{Total Time} = 10 \, \text{operations} \times 500 \, \text{ms/operation} = 5000 \, \text{ms} 
-\]
+$$
+\text{Total Time} = 10 \, \text{operations} \times 500 \, \text{ms/operation} = 5000 \, \text{ms}
+$$
 This calculation shows how milliseconds can be used to quantify time in practical applications.
 
 ### Use of the Units

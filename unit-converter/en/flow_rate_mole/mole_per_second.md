@@ -14,9 +14,9 @@ To illustrate the use of mole per second, consider a chemical reaction where 2 m
 
 1. Determine the moles produced: 1 mole of B.
 2. Calculate the flow rate: 
-   \[
+   $$
    \text{Flow Rate} = \frac{\text{Moles of B}}{\text{Time}} = \frac{1 \text{ mol}}{5 \text{ s}} = 0.2 \text{ mol/s}
-   \]
+   $$
 
 This calculation demonstrates how to quantify the rate of a reaction using the mole per second unit.
 

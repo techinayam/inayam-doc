@@ -12,9 +12,13 @@ The term "gibibyte" was introduced in 1998 by the IEC to provide clarity in data
 ### Example Calculation
 To illustrate how to calculate data transfer in gibibytes per hour, consider a scenario where a server transfers 10 GiB of data in 2 hours. The calculation would be:
 
-\[ \text{Data Rate} = \frac{\text{Total Data Transferred (GiB)}}{\text{Time (hours)}} \]
+$$
+\text{Data Rate} = \frac{\text{Total Data Transferred (GiB)}}{\text{Time (hours)}}
+$$
 
-\[ \text{Data Rate} = \frac{10 \text{ GiB}}{2 \text{ hours}} = 5 \text{ GiB/h} \]
+$$
+\text{Data Rate} = \frac{10 \text{ GiB}}{2 \text{ hours}} = 5 \text{ GiB/h}
+$$
 
 ### Use of the Units
 Gibibyte per hour is widely used in various applications, including:

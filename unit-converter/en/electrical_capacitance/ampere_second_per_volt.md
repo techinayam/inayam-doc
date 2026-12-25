@@ -12,16 +12,20 @@ The concept of capacitance has evolved significantly since the early days of ele
 ### Example Calculation
 To illustrate the use of ampere seconds per volt, consider a capacitor with a capacitance of 10 A·s/V (or 10 F). If a voltage of 5 volts is applied across this capacitor, the charge stored can be calculated using the formula:
 
-\[ Q = C \times V \]
+$$
+Q = C \times V
+$$
 
 Where:
-- \( Q \) is the charge in coulombs (C),
-- \( C \) is the capacitance in farads (F),
-- \( V \) is the voltage in volts (V).
+- $Q$ is the charge in coulombs (C),
+- $C$ is the capacitance in farads (F),
+- $V$ is the voltage in volts (V).
 
 Substituting the values:
 
-\[ Q = 10 \, \text{F} \times 5 \, \text{V} = 50 \, \text{C} \]
+$$
+Q = 10 \, \text{F} \times 5 \, \text{V} = 50 \, \text{C}
+$$
 
 This means the capacitor stores 50 coulombs of charge.
 
@@ -49,7 +53,7 @@ To interact with the ampere second per volt tool, follow these simple steps:
    - Ampere second per volt is a unit of electrical capacitance equivalent to one farad (F), measuring a capacitor's ability to store charge.
 
 2. **How is capacitance calculated using A·s/V?**
-   - Capacitance can be calculated using the formula \( Q = C \times V \), where \( Q \) is charge, \( C \) is capacitance in A·s/V, and \( V \) is voltage.
+   - Capacitance can be calculated using the formula $Q = C \times V$, where $Q$ is charge, $C$ is capacitance in A·s/V, and $V$ is voltage.
 
 3. **What are the practical applications of A·s/V?**
    - This unit is used in electrical engineering for designing circuits, selecting capacitors, and analyzing electrical systems.

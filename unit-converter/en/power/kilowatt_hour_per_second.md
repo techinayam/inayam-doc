@@ -12,9 +12,9 @@ The concept of measuring energy consumption and production has evolved significa
 ### Example Calculation
 To illustrate the application of kWh/s, consider a solar panel system that generates 5 kWh of energy in one hour. To convert this to kWh/s, you would divide the total energy by the number of seconds in an hour (3600 seconds):
 
-\[ 
-\text{Power (kWh/s)} = \frac{5 \text{ kWh}}{3600 \text{ seconds}} \approx 0.00139 \text{ kWh/s} 
-\]
+$$
+\text{Power (kWh/s)} = \frac{5 \text{ kWh}}{3600 \text{ seconds}} \approx 0.00139 \text{ kWh/s}
+$$
 
 ### Use of the Units
 The kilowatt hour per second is commonly used in energy audits, renewable energy system design, and efficiency assessments. It helps users understand how much energy is being generated or consumed at any given moment, making it an essential tool for energy management.

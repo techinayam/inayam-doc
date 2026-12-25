@@ -12,9 +12,9 @@ The concept of angular acceleration has evolved significantly since the early st
 ### Example Calculation
 To illustrate the use of rev/s², consider a wheel that accelerates from rest to 10 revolutions per second in 5 seconds. The angular acceleration can be calculated as follows:
 
-\[
+$$
 \text{Angular Acceleration} = \frac{\Delta \text{Angular Velocity}}{\Delta \text{Time}} = \frac{10 \text{ rev/s} - 0 \text{ rev/s}}{5 \text{ s}} = 2 \text{ rev/s²}
-\]
+$$
 
 ### Use of the Units
 Revolution per second squared is widely used in various applications, including:
@@ -41,7 +41,7 @@ To use the Revolution Per Second Squared tool effectively, follow these steps:
    - Revolution per second squared is a unit of angular acceleration that measures how quickly an object is changing its rotational speed in terms of revolutions per second.
 
 2. **How do I convert rev/s² to other units?**
-   - To convert rev/s² to radians per second squared, multiply by \(2\pi\) since one revolution is equal to \(2\pi\) radians.
+   - To convert rev/s² to radians per second squared, multiply by $2\pi$ since one revolution is equal to $2\pi$ radians.
 
 3. **What is the significance of angular acceleration in engineering?**
    - Angular acceleration is crucial in engineering as it helps in designing systems that involve rotational motion, ensuring they operate safely and efficiently.

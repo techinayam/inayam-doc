@@ -6,9 +6,11 @@ The geohm (GΩ) is a unit of electrical conductance, representing one billion oh
 ### Standardization
 The geohm is part of the International System of Units (SI), where it is derived from the ohm (Ω), the standard unit of electrical resistance. Conductance is the reciprocal of resistance, making the geohm an integral part of electrical measurements. The relationship can be expressed as:
 
-\[ G = \frac{1}{R} \]
+$$
+G = \frac{1}{R}
+$$
 
-where \( G \) is conductance in siemens (S), and \( R \) is resistance in ohms (Ω).
+where $G$ is conductance in siemens (S), and $R$ is resistance in ohms (Ω).
 
 ### History and Evolution
 The concept of electrical conductance has evolved significantly since the 19th century when scientists like Georg Simon Ohm laid the groundwork for understanding electrical circuits. The introduction of the siemens as a unit of conductance in the late 1800s paved the way for the geohm, allowing for more precise measurements in high-resistance applications.
@@ -16,7 +18,9 @@ The concept of electrical conductance has evolved significantly since the 19th c
 ### Example Calculation
 To illustrate the use of geohm, consider a circuit with a resistance of 1 GΩ. The conductance can be calculated as follows:
 
-\[ G = \frac{1}{1 \, \text{GΩ}} = 1 \, \text{nS} \]
+$$
+G = \frac{1}{1 \, \text{GΩ}} = 1 \, \text{nS}
+$$
 
 This means the conductance of the circuit is 1 nanosiemens (nS), indicating a very low ability for current to flow.
 

@@ -11,13 +11,13 @@ The concept of dividing a circle into equal parts dates back to ancient civiliza
 
 ### Example Calculation
 To convert One Eighth Circle to degrees, you can use the following formula:
-\[ 
-\text{Degrees} = \text{OEC} \times 360^\circ 
-\]
+$$
+\text{Degrees} = \text{OEC} \times 360^\circ
+$$
 For example, if you have 1 OEC:
-\[ 
-1 \, \text{OEC} = 1 \times 360^\circ = 45^\circ 
-\]
+$$
+1 \, \text{OEC} = 1 \times 360^\circ = 45^\circ
+$$
 
 ### Use of the Units
 The One Eighth Circle is widely used in fields such as:
@@ -45,7 +45,7 @@ To use the One Eighth Circle tool effectively, follow these steps:
    - One Eighth Circle is equivalent to 45 degrees.
 
 2. **How do I convert One Eighth Circle to radians?**
-   - To convert, use the formula: \( \text{Radians} = \text{OEC} \times \frac{\pi}{4} \).
+   - To convert, use the formula: $\text{Radians} = \text{OEC} \times \frac{\pi}{4}$.
 
 3. **What are the applications of One Eighth Circle?**
    - It is used in engineering, physics, and computer graphics for precise angle measurements.

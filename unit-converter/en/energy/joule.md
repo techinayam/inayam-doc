@@ -9,7 +9,7 @@ In electrical systems, 1 joule is the work required to produce 1 watt of power f
 
 ### Quick Joule Energy Conversion Reference Table
 
-Search engines frequently feature energy conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Joules (J) | Kilojoules (kJ) | Calories (cal) | Kilocalories (kcal) | Watt-Hours (Wh) | Electronvolts (eV) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -47,9 +47,9 @@ The unit is named after British physicist **James Prescott Joule**, whose 1840s 
 
 ### Related Energy Unit Converters
 Convert energy metrics across physics and engineering standards:
-- [Kilojoule (kJ) Converter](https://www.inayam.co/unit-converter/energy/kilojoule) – Convert kilojoules to joules and calories.
-- [Kilocalorie (kcal / Calorie) Converter](https://www.inayam.co/unit-converter/energy/kilocalorie) – Convert food calories to joules and kilojoules.
-- [Watt-Hour (Wh) Converter](https://www.inayam.co/unit-converter/energy/watt_hour) – Convert electrical watt-hours to joules.
+- [Kilojoule (kJ) Converter](https://www.inayam.co/unit-converter/energy/kilojoule-to-joule) – Convert kilojoules to joules and calories.
+- [Kilocalorie (kcal / Calorie) Converter](https://www.inayam.co/unit-converter/energy/kilocalorie-to-joule) – Convert food calories to joules and kilojoules.
+- [Watt-Hour (Wh) Converter](https://www.inayam.co/unit-converter/energy/watt_hour-to-joule) – Convert electrical watt-hours to joules.
 
 ---
 

@@ -12,11 +12,15 @@ The concept of measuring electric current dates back to the 19th century, with t
 ### Example Calculation
 To convert microamperes (µA) to nanoamperes (nA), you can use the following formula:
 
-\[ \text{nA} = \text{µA} \times 1000 \]
+$$
+\text{nA} = \text{µA} \times 1000
+$$
 
 For example, if you have a current of 5 µA, the conversion to nanoamperes would be:
 
-\[ 5 \, \text{µA} \times 1000 = 5000 \, \text{nA} \]
+$$
+5 \, \text{µA} \times 1000 = 5000 \, \text{nA}
+$$
 
 ### Use of the Units
 Nanoamperes are particularly useful in applications such as:

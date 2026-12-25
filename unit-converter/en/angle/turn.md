@@ -4,7 +4,7 @@ The **Turn Converter** is an essential online tool designed to simplify the conv
 
 ### Definition
 
-A **turn** is a unit of angular measurement that signifies a complete rotation around a point. One turn is equivalent to 360 degrees or \(2\pi\) radians. This unit is particularly useful in contexts where full rotations are relevant, such as in circular motion, robotics, and navigation.
+A **turn** is a unit of angular measurement that signifies a complete rotation around a point. One turn is equivalent to 360 degrees or $2\pi$ radians. This unit is particularly useful in contexts where full rotations are relevant, such as in circular motion, robotics, and navigation.
 
 ### Standardization
 
@@ -20,9 +20,9 @@ To illustrate the use of the turn in calculations, consider the following exampl
 - If you have an angle of 1.5 turns, how many degrees does that represent?
   
   Calculation:
-  \[
+  $$
   1.5 \text{ turns} \times 360 \text{ degrees/turn} = 540 \text{ degrees}
-  \]
+  $$
 
 ### Use of the Units
 
@@ -50,7 +50,7 @@ To interact with the Turn Converter tool effectively, follow these steps:
 ### Frequently Asked Questions (FAQs)
 
 1. **What is a turn in angular measurement?**
-   - A turn is a unit of angular measurement that represents a complete rotation of 360 degrees or \(2\pi\) radians.
+   - A turn is a unit of angular measurement that represents a complete rotation of 360 degrees or $2\pi$ radians.
 
 2. **How do I convert turns to degrees?**
    - To convert turns to degrees, multiply the number of turns by 360. For example, 1 turn equals 360 degrees.

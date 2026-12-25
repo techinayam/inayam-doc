@@ -12,15 +12,15 @@ The concept of measuring angles dates back to ancient civilizations, with the Ba
 ### Example Calculation
 To convert an angle from degrees to half circles, you can use the following formula:
 
-\[
+$$
 \text{Half Circles (HC)} = \frac{\text{Degrees}}{180}
-\]
+$$
 
 For instance, if you have an angle of 90 degrees:
 
-\[
+$$
 \text{HC} = \frac{90}{180} = 0.5 \text{ HC}
-\]
+$$
 
 ### Use of the Units
 The half circle is widely used in various applications, including:

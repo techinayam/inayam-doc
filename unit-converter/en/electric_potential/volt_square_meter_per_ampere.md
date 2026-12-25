@@ -14,13 +14,13 @@ The concept of electric potential has evolved significantly since the early days
 ### Example Calculation
 To illustrate the use of the Volt Square Meter per Ampere, consider a scenario where you have a voltage of 10 volts applied across an area of 2 square meters with a current of 5 amperes. The calculation would be as follows:
 
-\[ 
-\text{V·m²/A} = \frac{\text{Voltage (V)} \times \text{Area (m²)}}{\text{Current (A)}} 
-\]
+$$
+\text{V·m²/A} = \frac{\text{Voltage (V)} \times \text{Area (m²)}}{\text{Current (A)}}
+$$
 
-\[ 
-\text{V·m²/A} = \frac{10 \, \text{V} \times 2 \, \text{m²}}{5 \, \text{A}} = 4 \, \text{V·m²/A} 
-\]
+$$
+\text{V·m²/A} = \frac{10 \, \text{V} \times 2 \, \text{m²}}{5 \, \text{A}} = 4 \, \text{V·m²/A}
+$$
 
 ### Use of the Units
 The Volt Square Meter per Ampere is commonly used in electrical engineering, physics, and related fields. It helps in evaluating the performance of electrical components, optimizing designs, and ensuring safety standards are met.

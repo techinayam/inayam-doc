@@ -9,7 +9,7 @@ Kilobytes are commonly used to measure plain text file sizes, small document fil
 
 ### Quick Kilobyte Conversion Reference Table
 
-Search engines frequently feature data storage reference tables in search snippets:
+Use this table for quick conversions:
 
 | Kilobytes (KB) | Bytes (B) | Bits (b) | Megabytes (MB) | Gigabytes (GB) | Kibibytes (KiB) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -49,9 +49,9 @@ If an icon image file size is **250 KB**, convert the file size to Bytes and Meg
 
 ### Related Data Storage Converters
 Convert digital capacity metrics across standard units:
-- [Byte (B) Converter](https://www.inayam.co/unit-converter/data_storage_si/byte) – Convert bytes to kilobytes.
-- [Megabyte (MB) Converter](https://www.inayam.co/unit-converter/data_storage_si/megabyte) – Convert kilobytes to megabytes.
-- [Gigabyte (GB) Converter](https://www.inayam.co/unit-converter/data_storage_si/gigabyte) – Convert kilobytes to gigabytes.
+- [Byte (B) Converter](https://www.inayam.co/unit-converter/data_storage_si/byte-to-kilobyte) – Convert bytes to kilobytes.
+- [Megabyte (MB) Converter](https://www.inayam.co/unit-converter/data_storage_si/megabyte-to-kilobyte) – Convert kilobytes to megabytes.
+- [Gigabyte (GB) Converter](https://www.inayam.co/unit-converter/data_storage_si/gigabyte-to-kilobyte) – Convert kilobytes to gigabytes.
 
 ---
 

@@ -11,9 +11,13 @@ The concept of torque has evolved over centuries, with early applications in mec
 
 ### Example Calculation
 To calculate torque, you can use the formula:
-\[ \text{Torque (N·m)} = \text{Force (N)} \times \text{Distance (m)} \]
+$$
+\text{Torque (N·m)} = \text{Force (N)} \times \text{Distance (m)}
+$$
 For instance, if a force of 10 N is applied at a distance of 0.5 m from the pivot point, the torque would be:
-\[ \text{Torque} = 10 \, \text{N} \times 0.5 \, \text{m} = 5 \, \text{N·m} \]
+$$
+\text{Torque} = 10 \, \text{N} \times 0.5 \, \text{m} = 5 \, \text{N·m}
+$$
 
 ### Use of the Units
 Torque is widely used in various applications, including:

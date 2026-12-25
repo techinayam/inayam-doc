@@ -11,9 +11,13 @@ The concept of temperature has evolved significantly over centuries. The Celsius
 
 ### Example Calculation
 To convert 100 degrees Celsius to Fahrenheit, you can use the formula:
-\[ F = (C \times \frac{9}{5}) + 32 \]
+$$
+F = (C \times \frac{9}{5}) + 32
+$$
 So, for 100°C:
-\[ F = (100 \times \frac{9}{5}) + 32 = 212°F \]
+$$
+F = (100 \times \frac{9}{5}) + 32 = 212°F
+$$
 
 ### Use of the Units
 Different temperature units are used in various contexts. For example, Celsius is commonly used in weather forecasts, while Kelvin is used in scientific research and thermodynamics. Understanding when to use each unit can improve communication and accuracy in temperature-related discussions.
@@ -52,7 +56,7 @@ To use the Temperature Conversion Tool, simply follow these steps:
    The boiling point of water is 212°F at standard atmospheric pressure.
 
 7. **How do I convert Fahrenheit to Celsius?**
-   To convert Fahrenheit to Celsius, use the formula: \( C = (F - 32) \times \frac{5}{9} \).
+   To convert Fahrenheit to Celsius, use the formula: $C = (F - 32) \times \frac{5}{9}$.
 
 8. **Is there a temperature unit for very low temperatures?**
    Yes, Kelvin is often used for very low temperatures in scientific research.

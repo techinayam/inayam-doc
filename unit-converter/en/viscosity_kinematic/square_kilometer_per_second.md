@@ -14,9 +14,9 @@ The concept of measuring area and time has evolved significantly over the centur
 ### Example Calculation
 To illustrate the use of square kilometers per second, consider a scenario where a flood spreads across a region. If the flood covers an area of 5 km² in 10 seconds, the rate of area coverage can be calculated as follows:
 
-\[
+$$
 \text{Rate} = \frac{\text{Area}}{\text{Time}} = \frac{5 \text{ km}²}{10 \text{ s}} = 0.5 \text{ km}²/\text{s}
-\]
+$$
 
 ### Use of the Units
 Square kilometers per second is widely used in various applications, including:

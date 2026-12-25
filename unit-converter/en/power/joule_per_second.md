@@ -13,9 +13,9 @@ The concept of power measurement has evolved significantly since the early days 
 
 ### Example Calculation
 To illustrate the use of Joules per Second, consider a light bulb that consumes 60 Watts. This means it uses 60 Joules of energy every second. If you want to calculate the total energy consumed over a period, simply multiply the power by the time in seconds. For example, in one hour (3600 seconds), the energy consumed would be:
-\[ 
-Energy (J) = Power (W) \times Time (s) = 60 \, W \times 3600 \, s = 216,000 \, J 
-\]
+$$
+Energy (J) = Power (W) \times Time (s) = 60 \, W \times 3600 \, s = 216{,}000 \, J
+$$
 
 ### Use of the Units
 Understanding Joules per Second is crucial for various applications, including:

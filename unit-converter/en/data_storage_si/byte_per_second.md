@@ -12,9 +12,9 @@ The concept of measuring data transfer rates emerged alongside the development o
 ### Example Calculation
 To illustrate the use of Bps, consider a scenario where a file of 500 megabytes (MB) is downloaded in 100 seconds. The calculation for the download speed in bytes per second would be:
 
-\[ 
-\text{Speed (Bps)} = \frac{\text{File Size (bytes)}}{\text{Time (seconds)}} = \frac{500 \times 1024 \times 1024}{100} = 5,242,880 \text{ Bps} 
-\]
+$$
+\text{Speed (Bps)} = \frac{\text{File Size (bytes)}}{\text{Time (seconds)}} = \frac{500 \times 1024 \times 1024}{100} = 5{,}242{,}880 \text{ Bps}
+$$
 
 ### Use of the Units
 The byte per second is widely used in various applications, including:

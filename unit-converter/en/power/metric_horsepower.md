@@ -11,10 +11,14 @@ The concept of horsepower was first introduced by James Watt in the late 18th ce
 
 ### Example Calculation
 To convert horsepower to kilowatts, you can use the following formula:
-\[ \text{Power (kW)} = \text{Power (hp(M))} \times 0.7355 \]
+$$
+\text{Power (kW)} = \text{Power (hp(M))} \times 0.7355
+$$
 
 For example, if you have an engine that produces 100 hp(M):
-\[ 100 \, \text{hp(M)} \times 0.7355 = 73.55 \, \text{kW} \]
+$$
+100 \, \text{hp(M)} \times 0.7355 = 73.55 \, \text{kW}
+$$
 
 ### Use of the Units
 Metric horsepower is widely used in automotive specifications, machinery ratings, and engineering calculations. It helps consumers understand the power output of vehicles and equipment, allowing for informed decisions when purchasing or comparing products.

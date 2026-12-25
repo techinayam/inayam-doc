@@ -11,9 +11,13 @@ The concept of measuring angles dates back to ancient civilizations, where the c
 
 ### Example Calculation
 To convert a Three-Eighth Circle to radians, you can use the following formula:
-\[ \text{Radians} = \text{Degrees} \times \left(\frac{\pi}{180}\right) \]
+$$
+\text{Radians} = \text{Degrees} \times \left(\frac{\pi}{180}\right)
+$$
 For a Three-Eighth Circle:
-\[ 135 \times \left(\frac{\pi}{180}\right) \approx 2.356 \text{ radians} \]
+$$
+135 \times \left(\frac{\pi}{180}\right) \approx 2.356 \text{ radians}
+$$
 
 ### Use of the Units
 The Three-Eighth Circle is commonly used in:
@@ -42,7 +46,7 @@ To utilize the Three-Eighth Circle Converter Tool effectively:
    - A Three-Eighth Circle is equivalent to 135 degrees.
 
 2. **How do I convert a Three-Eighth Circle to radians?**
-   - To convert, multiply 135 degrees by \(\frac{\pi}{180}\), resulting in approximately 2.356 radians.
+   - To convert, multiply 135 degrees by $\frac{\pi}{180}$, resulting in approximately 2.356 radians.
 
 3. **In what fields is the Three-Eighth Circle used?**
    - It is commonly used in engineering, architecture, and graphic design.

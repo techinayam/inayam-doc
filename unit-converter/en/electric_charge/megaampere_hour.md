@@ -11,8 +11,12 @@ The concept of measuring electric charge dates back to the early discoveries of 
 
 ### Example Calculation
 To illustrate how to use the megaampere-hour, consider a scenario where a battery discharges at a current of 2 MAh for 5 hours. The total charge delivered can be calculated as follows:
-\[ \text{Total Charge (MAh)} = \text{Current (MA)} \times \text{Time (h)} \]
-\[ \text{Total Charge} = 2 \, \text{MA} \times 5 \, \text{h} = 10 \, \text{MAh} \]
+$$
+\text{Total Charge (MAh)} = \text{Current (MA)} \times \text{Time (h)}
+$$
+$$
+\text{Total Charge} = 2 \, \text{MA} \times 5 \, \text{h} = 10 \, \text{MAh}
+$$
 
 ### Use of the Units
 The megaampere-hour is particularly useful in applications such as:

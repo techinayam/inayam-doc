@@ -12,7 +12,9 @@ The concept of measuring electric potential dates back to the early studies of e
 ### Example Calculation
 To illustrate how to use the millivolt per second unit, consider a sensor that outputs a voltage change of 50 mV over a time period of 2 seconds. The rate of change can be calculated as follows:
 
-\[ \text{Rate of Change} = \frac{\text{Change in Voltage}}{\text{Time}} = \frac{50 \text{ mV}}{2 \text{ s}} = 25 \text{ mV/s} \]
+$$
+\text{Rate of Change} = \frac{\text{Change in Voltage}}{\text{Time}} = \frac{50 \text{ mV}}{2 \text{ s}} = 25 \text{ mV/s}
+$$
 
 ### Use of the Units
 Millivolt per second is particularly useful in applications such as:

@@ -12,8 +12,12 @@ The concept of measuring light dates back to the early 20th century when scienti
 ### Example Calculation
 To illustrate how to calculate lux-hours, consider a scenario where a workspace is illuminated with a light source providing 500 lux for 3 hours. The calculation would be as follows:
 
-\[ \text{Lux-Hours} = \text{Illuminance (lux)} \times \text{Time (hours)} \]
-\[ \text{Lux-Hours} = 500 \, \text{lx} \times 3 \, \text{h} = 1500 \, \text{lx·h} \]
+$$
+\text{Lux-Hours} = \text{Illuminance (lux)} \times \text{Time (hours)}
+$$
+$$
+\text{Lux-Hours} = 500 \, \text{lx} \times 3 \, \text{h} = 1500 \, \text{lx·h}
+$$
 
 This means that the workspace received a total of 1500 lux-hours of light during that period.
 

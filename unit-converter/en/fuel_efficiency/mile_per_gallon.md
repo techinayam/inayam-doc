@@ -9,7 +9,7 @@ Under US standards, **1 US MPG** uses a US liquid gallon ($3.785 \text{ L}$). Un
 
 ### Quick MPG Fuel Efficiency Conversion Reference Table
 
-Search engines frequently feature fuel economy reference tables in search snippets:
+Use this table for quick conversions:
 
 | US Miles per Gallon (US MPG) | Kilometers per Liter (km/L) | Liters per 100 km (L/100 km) | UK Imperial MPG | Fuel Economy Category |
 | :--- | :--- | :--- | :--- | :--- |
@@ -50,9 +50,9 @@ If an automobile EPA rating is **38 US MPG**, convert the fuel economy rating to
 
 ### Related Fuel Economy Converters
 Convert fuel consumption metrics across international standards:
-- [Kilometer per Liter (km/L) Converter](https://www.inayam.co/unit-converter/fuel_efficiency/kilometer_per_liter) – Convert MPG to km/L.
-- [Mile per Hour (mph) Converter](https://www.inayam.co/unit-converter/speed_velocity/mile_per_hour) – Convert vehicle speed.
-- [Gallon (gal) Converter](https://www.inayam.co/unit-converter/volume/gallon) – Convert fuel volume.
+- [Kilometer per Liter (km/L) Converter](https://www.inayam.co/unit-converter/fuel_efficiency_volume/kilometers_per_liter-to-miles_per_gallon) – Convert MPG to km/L.
+- [Mile per Hour (mph) Converter](https://www.inayam.co/unit-converter/speed_velocity/mile_per_hour-to-meter_per_second) – Convert vehicle speed.
+- [Gallon (gal) Converter](https://www.inayam.co/unit-converter/volume/gallon-to-liter) – Convert fuel volume.
 
 ---
 

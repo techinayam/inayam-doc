@@ -11,9 +11,9 @@ The concept of power has evolved significantly since its inception. Initially, p
 
 ### Example Calculation
 To illustrate the conversion of power units, consider a scenario where an electric heater operates at 2 kilowatts (kW). To convert this to watts:
-\[ 
-2 \text{ kW} = 2 \times 1000 \text{ W} = 2000 \text{ W} 
-\]
+$$
+2 \text{ kW} = 2 \times 1000 \text{ W} = 2000 \text{ W}
+$$
 This conversion is essential for understanding energy consumption and efficiency in residential and industrial settings.
 
 ### Use of the Units

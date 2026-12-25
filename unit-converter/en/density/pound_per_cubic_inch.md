@@ -35,19 +35,13 @@ To interact with the Pound per Cubic Inch Density Converter tool:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is 100 miles to km?**
-   - 100 miles is approximately 160.93 kilometers.
+1. **How dense is steel in pounds per cubic inch?**
+   - Steel is about 0.28 lb/in³. Aluminum is about 0.098 lb/in³ and gold about 0.70 lb/in³.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000 (1 bar = 100,000 pascals).
+2. **How do I convert pound per cubic inch to gram per cubic centimeter?**
+   - Multiply by 27.6799. For example, 5 lb/in³ = 138.4 g/cm³.
 
-3. **What is the difference between tonne and kg?**
-   - 1 tonne is equal to 1,000 kilograms.
-
-4. **How can I calculate the date difference?**
-   - Use a date difference calculator to find the number of days, months, or years between two dates.
-
-5. **What is the conversion from milliampere to ampere?**
-   - To convert milliampere to ampere, divide the value in milliampere by 1,000 (1 milliampere = 0.001 ampere).
+3. **How do I convert pound per cubic inch to pound per cubic foot?**
+   - Multiply by 1,728. For example, 5 lb/in³ = 8,640 lb/ft³.
 
 By utilizing the Pound per Cubic Inch Density Converter tool effectively, users can enhance their understanding of material properties and make informed decisions in their respective fields. For more conversions and tools, visit [Inayam's Unit Converter](https://www.inayam.co/unit-converter/density).

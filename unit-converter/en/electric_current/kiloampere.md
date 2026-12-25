@@ -12,9 +12,9 @@ The concept of electric current has evolved significantly since the early days o
 ### Example Calculation
 To illustrate the use of the kiloampere, consider a scenario where an industrial machine operates at a current of 5 kA. This is equivalent to 5,000 amperes. If you need to convert this value to amperes, simply multiply by 1,000:
 
-\[ 
-5 \, \text{kA} \times 1,000 = 5,000 \, \text{A} 
-\]
+$$
+5 \, \text{kA} \times 1{,}000 = 5{,}000 \, \text{A}
+$$
 
 ### Use of the Units
 Kiloamperes are particularly useful in high-power electrical systems, such as those found in power generation, transmission, and large-scale industrial applications. Understanding how to convert between kiloamperes and other units of current, such as amperes or milliampere, is crucial for engineers and technicians working in these fields.

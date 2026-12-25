@@ -12,7 +12,9 @@ The concept of measuring speed dates back to ancient civilizations, where early 
 ### Example Calculation
 To illustrate the use of the Speed of Run tool, consider a runner who completes a 5-kilometer race in 25 minutes. To calculate their speed in kilometers per hour, you would convert the time into hours (25 minutes = 0.4167 hours) and then use the formula:
 
-\[ \text{Speed} = \frac{\text{Distance}}{\text{Time}} = \frac{5 \text{ km}}{0.4167 \text{ hours}} \approx 12 \text{ km/h} \]
+$$
+\text{Speed} = \frac{\text{Distance}}{\text{Time}} = \frac{5 \text{ km}}{0.4167 \text{ hours}} \approx 12 \text{ km/h}
+$$
 
 ### Use of the Units
 The units of speed are essential in various applications:

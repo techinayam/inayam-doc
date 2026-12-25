@@ -12,9 +12,9 @@ The concept of measuring angular speed has evolved significantly since the early
 ### Example Calculation
 To illustrate how to calculate rolls per second, consider a wheel that completes 5 full rotations in 2 seconds. The calculation would be as follows:
 
-\[ 
-\text{rps} = \frac{\text{Number of Rolls}}{\text{Time in Seconds}} = \frac{5 \text{ rolls}}{2 \text{ seconds}} = 2.5 \text{ rps} 
-\]
+$$
+\text{rps} = \frac{\text{Number of Rolls}}{\text{Time in Seconds}} = \frac{5 \text{ rolls}}{2 \text{ seconds}} = 2.5 \text{ rps}
+$$
 
 ### Use of the Units
 Rolls per second is commonly used in various applications, including:

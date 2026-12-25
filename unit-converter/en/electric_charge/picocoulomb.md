@@ -12,7 +12,9 @@ The concept of electric charge dates back to the early studies of electricity in
 ### Example Calculation
 To illustrate the use of picocoulombs, consider a scenario where a capacitor stores a charge of 5 pC. If you need to convert this charge into coulombs, the calculation would be:
 
-\[ 5 \, \text{pC} = 5 \times 10^{-12} \, \text{C} \]
+$$
+5 \, \text{pC} = 5 \times 10^{-12} \, \text{C}
+$$
 
 This conversion is essential for understanding the behavior of electrical components in circuits.
 

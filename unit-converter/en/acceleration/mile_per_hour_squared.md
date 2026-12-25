@@ -14,9 +14,9 @@ To illustrate how to use the mile per hour squared, consider a car that accelera
 
 1. Convert the time from seconds to hours: 3 seconds = 0.000833 hours.
 2. Calculate the acceleration: 
-   \[
+   $$
    \text{Acceleration} = \frac{\Delta v}{\Delta t} = \frac{60 \text{ mi/h}}{0.000833 \text{ h}} \approx 72000 \text{ mi/h}^2
-   \]
+   $$
 
 ### Use of the Units
 Mile per hour squared is mainly used in automotive contexts, such as determining the acceleration capabilities of vehicles. It is also relevant in physics experiments and simulations where acceleration needs to be quantified in familiar units.

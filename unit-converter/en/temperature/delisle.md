@@ -5,7 +5,9 @@ The Delisle scale, denoted by the symbol °D, is a temperature scale that is pri
 
 ### Standardization
 The Delisle scale is not as widely adopted as other temperature scales, but it is standardized in scientific literature. The conversion from Delisle to Celsius is given by the formula:  
-\[ °C = 100 - °D \]  
+$$
+°C = 100 - °D
+$$
 This formula allows users to easily convert Delisle values into Celsius, facilitating better understanding and application in various scientific fields.
 
 ### History and Evolution
@@ -13,7 +15,9 @@ The Delisle scale was developed in the 18th century by the French physicist Jose
 
 ### Example Calculation
 To illustrate how to convert Delisle to Celsius, consider a temperature of 50 °D. Using the conversion formula:  
-\[ °C = 100 - 50 = 50 °C \]  
+$$
+°C = 100 - 50 = 50 °C
+$$
 This example demonstrates how straightforward it is to use the Delisle scale with our converter tool.
 
 ### Use of the Units
@@ -38,7 +42,7 @@ To use the Delisle temperature converter tool on our website, follow these steps
    The Delisle scale is primarily used in scientific contexts, particularly in discussions related to historical temperature measurements.
 
 2. **How do I convert Delisle to Celsius?**
-   You can convert Delisle to Celsius using the formula: \( °C = 100 - °D \). Our tool simplifies this process for you.
+   You can convert Delisle to Celsius using the formula: $°C = 100 - °D$. Our tool simplifies this process for you.
 
 3. **Is the Delisle scale still in use today?**
    While not commonly used in everyday applications, the Delisle scale is still relevant in certain scientific discussions and calculations.

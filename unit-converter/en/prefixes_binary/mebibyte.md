@@ -11,9 +11,9 @@ The term "mebibyte" was introduced in 1998 as part of the IEC's effort to standa
 
 ### Example Calculation
 To convert mebibytes to bytes, simply multiply the number of mebibytes by 1,048,576. For example, if you have 5 MiB, the calculation would be:
-\[ 
-5 \text{ MiB} \times 1,048,576 \text{ bytes/MiB} = 5,242,880 \text{ bytes} 
-\]
+$$
+5 \text{ MiB} \times 1{,}048{,}576 \text{ bytes/MiB} = 5{,}242{,}880 \text{ bytes}
+$$
 
 ### Use of the Units
 Mebibytes are particularly useful in computing contexts where binary data sizes are relevant, such as RAM capacities, file sizes in operating systems, and data transfer rates. Understanding mebibytes can help users make informed decisions about storage solutions and data management.

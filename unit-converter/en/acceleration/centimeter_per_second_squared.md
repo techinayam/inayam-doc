@@ -12,11 +12,15 @@ The concept of acceleration dates back to the early studies of motion by scienti
 ### Example Calculation
 To illustrate how to use the centimeter per second squared unit, consider an object that accelerates from rest to a speed of 100 cm/s in 5 seconds. The acceleration can be calculated using the formula:
 
-\[ \text{Acceleration} = \frac{\text{Final Velocity} - \text{Initial Velocity}}{\text{Time}} \]
+$$
+\text{Acceleration} = \frac{\text{Final Velocity} - \text{Initial Velocity}}{\text{Time}}
+$$
 
 Substituting the values:
 
-\[ \text{Acceleration} = \frac{100 \, \text{cm/s} - 0 \, \text{cm/s}}{5 \, \text{s}} = 20 \, \text{cm/s}² \]
+$$
+\text{Acceleration} = \frac{100 \, \text{cm/s} - 0 \, \text{cm/s}}{5 \, \text{s}} = 20 \, \text{cm/s}²
+$$
 
 ### Use of the Units
 The centimeter per second squared is commonly used in various applications, including:

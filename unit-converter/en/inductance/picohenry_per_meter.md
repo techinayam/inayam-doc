@@ -12,9 +12,13 @@ The concept of inductance was first introduced in the 19th century, with Joseph 
 ### Example Calculation
 To illustrate the use of picohenry per meter, consider a scenario where you need to calculate the inductance of a wire with a length of 2 meters and a uniform inductance of 5 pH/m. The total inductance (L) can be calculated using the formula:
 
-\[ L = \text{inductance per meter} \times \text{length} \]
+$$
+L = \text{inductance per meter} \times \text{length}
+$$
 
-\[ L = 5 \, \text{pH/m} \times 2 \, \text{m} = 10 \, \text{pH} \]
+$$
+L = 5 \, \text{pH/m} \times 2 \, \text{m} = 10 \, \text{pH}
+$$
 
 This calculation demonstrates how the pH/m unit can be applied in practical scenarios.
 

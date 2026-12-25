@@ -12,16 +12,20 @@ The term "ampere" is named after the French physicist André-Marie Ampère, who 
 ### Example Calculation
 To illustrate the use of the ampere, consider a simple circuit with a battery and a resistor. If a battery provides a voltage of 12 volts and the resistor has a resistance of 4 ohms, you can calculate the current using Ohm's Law:
 
-\[ I = \frac{V}{R} \]
+$$
+I = \frac{V}{R}
+$$
 
 Where:
-- \( I \) = current in amperes (A)
-- \( V \) = voltage in volts (V)
-- \( R \) = resistance in ohms (Ω)
+- $I$ = current in amperes (A)
+- $V$ = voltage in volts (V)
+- $R$ = resistance in ohms (Ω)
 
 Substituting the values:
 
-\[ I = \frac{12V}{4Ω} = 3A \]
+$$
+I = \frac{12V}{4Ω} = 3A
+$$
 
 This means that a current of 3 amperes flows through the circuit.
 
@@ -50,7 +54,7 @@ To effectively use the Ampere Unit Converter Tool, follow these steps:
    - One ampere is equal to 1,000 milliamperes (mA). To convert amperes to milliamperes, multiply the value in amperes by 1,000.
 
 2. **How do I convert amperes to coulombs?**
-   - To convert amperes to coulombs, multiply the current in amperes by the time in seconds. The formula is \( Q = I \times t \), where \( Q \) is charge in coulombs, \( I \) is current in amperes, and \( t \) is time in seconds.
+   - To convert amperes to coulombs, multiply the current in amperes by the time in seconds. The formula is $Q = I \times t$, where $Q$ is charge in coulombs, $I$ is current in amperes, and $t$ is time in seconds.
 
 3. **Can I use the ampere unit converter for different electrical applications?**
    - Yes, the ampere unit converter is versatile and can be used in various electrical applications, including circuit design, power calculations, and safety assessments.

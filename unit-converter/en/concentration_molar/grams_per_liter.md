@@ -4,7 +4,7 @@
 Grams per liter (g/L) is a unit of concentration that measures the mass of a substance (in grams) present in one liter of solution. This metric is widely used in various scientific fields, including chemistry, biology, and environmental science, to quantify the concentration of solutes in solutions. Understanding g/L is crucial for accurate measurements in laboratory settings and industrial applications.
 
 ### Standardization
-The grams per liter unit is standardized under the International System of Units (SI). It provides a consistent method for measuring concentration, ensuring that results are comparable across different studies and applications. This standardization is essential for researchers and professionals who rely on precise measurements for their work.
+The gram is a metric unit, and the liter is accepted for use with the International System of Units (SI). In SI units, 1 g/L equals 1 kg/m³. The unit provides a consistent method for measuring concentration, ensuring that results are comparable across different studies and applications. This standardization is essential for researchers and professionals who rely on precise measurements for their work.
 
 ### History and Evolution
 The concept of measuring concentration dates back to the early days of chemistry when scientists sought to understand the properties of solutions. The use of grams per liter became more prevalent with the development of modern analytical techniques in the 19th and 20th centuries. Today, g/L is a fundamental unit in various scientific disciplines, facilitating communication and collaboration among researchers worldwide.
@@ -12,8 +12,12 @@ The concept of measuring concentration dates back to the early days of chemistry
 ### Example Calculation
 To illustrate how to convert a concentration from moles per liter (mol/L) to grams per liter (g/L), consider a solution of sodium chloride (NaCl) with a molarity of 1 mol/L. The molar mass of NaCl is approximately 58.44 g/mol. The calculation would be as follows:
 
-\[ \text{Concentration (g/L)} = \text{Molarity (mol/L)} \times \text{Molar Mass (g/mol)} \]
-\[ \text{Concentration (g/L)} = 1 \, \text{mol/L} \times 58.44 \, \text{g/mol} = 58.44 \, \text{g/L} \]
+$$
+\text{Concentration (g/L)} = \text{Molarity (mol/L)} \times \text{Molar Mass (g/mol)}
+$$
+$$
+\text{Concentration (g/L)} = 1 \, \text{mol/L} \times 58.44 \, \text{g/mol} = 58.44 \, \text{g/L}
+$$
 
 ### Use of the Units
 Grams per liter is commonly used in various applications, including:
@@ -24,10 +28,9 @@ Grams per liter is commonly used in various applications, including:
 
 ### Usage Guide
 To use the grams per liter conversion tool effectively, follow these steps:
-1. **Input the Value**: Enter the concentration value you wish to convert into the designated field.
-2. **Select the Unit**: Choose the appropriate unit of measurement from the dropdown menu (e.g., mol/L, mg/L).
-3. **Convert**: Click on the "Convert" button to obtain the concentration in grams per liter (g/L).
-4. **Review Results**: The converted value will be displayed, allowing you to use it in your calculations or analyses.
+1. **Enter the Value**: Type the number you wish to convert in g/L.
+2. **Select the Unit**: Choose the unit you want to convert to, such as mg/L. For mole units such as mol/L, you also need the molar mass of the substance.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices for Optimal Usage
 - **Double-Check Inputs**: Ensure that the values entered are accurate to avoid conversion errors.

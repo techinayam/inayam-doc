@@ -12,11 +12,15 @@ The concept of density dates back to ancient civilizations, but the formal defin
 ### Example Calculation
 To calculate the density of a substance, you can use the formula:
 
-\[ \text{Density (g/cm³)} = \frac{\text{Mass (g)}}{\text{Volume (cm³)}} \]
+$$
+\text{Density (g/cm³)} = \frac{\text{Mass (g)}}{\text{Volume (cm³)}}
+$$
 
 For instance, if you have a substance with a mass of 200 grams and a volume of 50 cubic centimeters, the density would be:
 
-\[ \text{Density} = \frac{200 \text{ g}}{50 \text{ cm³}} = 4 \text{ g/cm³} \]
+$$
+\text{Density} = \frac{200 \text{ g}}{50 \text{ cm³}} = 4 \text{ g/cm³}
+$$
 
 ### Use of the Units
 Grams per cubic centimeter is widely used to determine the density of solids and liquids. It is particularly useful in applications such as material selection, quality control, and in various calculations involving buoyancy and fluid dynamics.

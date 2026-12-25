@@ -11,9 +11,9 @@ The concept of measuring energy dates back to the late 19th century, with the jo
 
 ### Example Calculation
 To illustrate the usage of MJ/s, consider a solar panel system that generates 5 megajoules of energy in one second. The power output can be expressed as:
-\[ 
-Power (MJ/s) = \frac{Energy (MJ)}{Time (s)} 
-\]
+$$
+Power (MJ/s) = \frac{Energy (MJ)}{Time (s)}
+$$
 Thus, for 5 MJ generated in 1 second, the power output is 5 MJ/s.
 
 ### Use of the Units

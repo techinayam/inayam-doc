@@ -12,8 +12,12 @@ The concept of measuring mass flow rates dates back to the early scientific expl
 ### Example Calculation
 To illustrate the use of milligrams per second, consider a scenario where a laboratory experiment requires a substance to flow at a rate of 500 mg/s. If the experiment runs for 10 seconds, the total mass of the substance used would be calculated as follows:
 
-\[ \text{Total Mass} = \text{Flow Rate} \times \text{Time} \]
-\[ \text{Total Mass} = 500 \, \text{mg/s} \times 10 \, \text{s} = 5000 \, \text{mg} \]
+$$
+\text{Total Mass} = \text{Flow Rate} \times \text{Time}
+$$
+$$
+\text{Total Mass} = 500 \, \text{mg/s} \times 10 \, \text{s} = 5000 \, \text{mg}
+$$
 
 ### Use of the Units
 Milligrams per second is commonly used in various scientific and industrial applications, including:

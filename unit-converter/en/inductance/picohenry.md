@@ -11,9 +11,9 @@ The concept of inductance was first introduced by Joseph Henry in the 19th centu
 
 ### Example Calculation
 To illustrate the use of picohenry, consider an inductor with an inductance of 5 pH. If you need to convert this to henries, the calculation would be:
-\[ 
-5 \, \text{pH} = 5 \times 10^{-12} \, \text{H} 
-\]
+$$
+5 \, \text{pH} = 5 \times 10^{-12} \, \text{H}
+$$
 This conversion is essential for engineers working with various components in circuits.
 
 ### Use of the Units

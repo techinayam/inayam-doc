@@ -9,7 +9,7 @@ Unlike Celsius or Fahrenheit, the Kelvin scale is an **absolute scale** starting
 
 ### Quick Kelvin Temperature Conversion Reference Table
 
-Search engines frequently feature thermal conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Kelvin (K) | Celsius (°C) | Fahrenheit (°F) | Rankine (°R) | Description / Physical Benchmark |
 | :--- | :--- | :--- | :--- | :--- |
@@ -50,8 +50,8 @@ The unit is named after Belfast-born physicist **William Thomson, 1st Baron Kelv
 
 ### Related Temperature Converters
 Convert thermal metrics across international scales:
-- [Celsius (°C) Converter](https://www.inayam.co/unit-converter/temperature/celsius) – Convert Celsius to Kelvin.
-- [Fahrenheit (°F) Converter](https://www.inayam.co/unit-converter/temperature/fahrenheit) – Convert Fahrenheit to Kelvin.
+- [Celsius (°C) Converter](https://www.inayam.co/unit-converter/temperature/celsius-to-kelvin) – Convert Celsius to Kelvin.
+- [Fahrenheit (°F) Converter](https://www.inayam.co/unit-converter/temperature/fahrenheit-to-kelvin) – Convert Fahrenheit to Kelvin.
 
 ---
 

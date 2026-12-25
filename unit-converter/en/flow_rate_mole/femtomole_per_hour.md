@@ -12,7 +12,9 @@ The concept of measuring substances at the molecular level has evolved significa
 ### Example Calculation
 To illustrate the use of the femtomole per hour unit, consider a scenario where a chemical reaction produces 500 femtomoles of a substance over a period of 2 hours. To calculate the flow rate in femtomoles per hour, you would divide the total amount produced by the time taken:
 
-\[ \text{Flow Rate} = \frac{500 \, \text{fmol}}{2 \, \text{hours}} = 250 \, \text{fmol/h} \]
+$$
+\text{Flow Rate} = \frac{500 \, \text{fmol}}{2 \, \text{hours}} = 250 \, \text{fmol/h}
+$$
 
 ### Use of the Units
 Femtomole per hour is commonly used in laboratory settings to monitor reaction rates, analyze drug delivery systems, and assess environmental pollutants. Understanding this unit allows researchers to make informed decisions based on precise measurements.

@@ -12,11 +12,15 @@ The concept of density has been explored since ancient times, with Archimedes fa
 ### Example Calculation
 To calculate the density of a substance, you can use the formula:
 
-\[ \text{Density} = \frac{\text{Mass}}{\text{Volume}} \]
+$$
+\text{Density} = \frac{\text{Mass}}{\text{Volume}}
+$$
 
 For instance, if you have a substance with a mass of 200 grams and a volume of 100 cubic centimeters, the density would be:
 
-\[ \text{Density} = \frac{200 \text{ g}}{100 \text{ cm}^3} = 2 \text{ g/cm}^3 \]
+$$
+\text{Density} = \frac{200 \text{ g}}{100 \text{ cm}^3} = 2 \text{ g/cm}^3
+$$
 
 ### Use of the Units
 Density is utilized in various applications, such as:

@@ -12,15 +12,15 @@ The concept of force has evolved significantly since Sir Isaac Newton first form
 ### Example Calculation
 To illustrate the use of the centiNewton, consider an object with a mass of 0.5 kg that is subjected to an acceleration of 2 m/s². The force exerted on the object can be calculated using Newton's second law of motion (F = m·a):
 
-\[ 
-F = 0.5 \, \text{kg} \times 2 \, \text{m/s}² = 1 \, \text{N} 
-\]
+$$
+F = 0.5 \, \text{kg} \times 2 \, \text{m/s}² = 1 \, \text{N}
+$$
 
 To convert this force into centiNewtons:
 
-\[ 
-1 \, \text{N} = 100 \, \text{cN} 
-\]
+$$
+1 \, \text{N} = 100 \, \text{cN}
+$$
 
 Thus, the force exerted on the object is 100 centiNewtons.
 
@@ -45,19 +45,13 @@ To use the centiNewton tool on our website, follow these simple steps:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is 100 miles to km?**
-   - 100 miles is approximately 160.93 kilometers.
+1. **Where are centinewtons used?**
+   - For small forces, such as the tension of threads and yarns or the push needed for a key or button. One centinewton is about the weight of one gram.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000 (1 bar = 100,000 Pa).
+2. **How do I convert centinewton to newton?**
+   - Divide by 100. For example, 5 cN = 0.05 N.
 
-3. **What is the relationship between tonne and kg?**
-   - 1 tonne is equal to 1,000 kilograms.
-
-4. **How can I calculate the date difference?**
-   - Use our date difference calculator to find the number of days between two dates easily.
-
-5. **What is the conversion from milliampere to ampere?**
-   - To convert milliampere to ampere, divide the value in milliampere by 1,000 (1 mA = 0.001 A).
+3. **How do I convert centinewton to millinewton?**
+   - Multiply by 10. For example, 5 cN = 50 mN.
 
 By utilizing the centiNewton tool effectively, users can enhance their understanding of force measurements and improve their calculations in various scientific and engineering contexts.

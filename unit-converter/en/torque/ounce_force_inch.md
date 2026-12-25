@@ -12,9 +12,13 @@ The concept of torque has been around since the early days of mechanics, but the
 ### Example Calculation
 To illustrate how to use the ounce force inch, consider a scenario where a force of 5 ounces is applied at a distance of 3 inches from a pivot point. The torque can be calculated as follows:
 
-\[ \text{Torque (ozf·in)} = \text{Force (oz)} \times \text{Distance (in)} \]
+$$
+\text{Torque (ozf·in)} = \text{Force (oz)} \times \text{Distance (in)}
+$$
 
-\[ \text{Torque} = 5 \, \text{oz} \times 3 \, \text{in} = 15 \, \text{ozf·in} \]
+$$
+\text{Torque} = 5 \, \text{oz} \times 3 \, \text{in} = 15 \, \text{ozf·in}
+$$
 
 ### Use of the Units
 The ounce force inch is widely used in various applications, including:
@@ -40,16 +44,10 @@ To interact with the Ounce Force Inch tool, follow these steps:
 1. **What is the conversion of ounce force inch to other torque units?**
    - The ounce force inch can be converted to other torque units such as pound force feet (lbf·ft) or Newton meters (Nm) using appropriate conversion factors.
 
-2. **How do I convert 100 miles to kilometers?**
-   - To convert 100 miles to kilometers, multiply by 1.60934. Therefore, 100 miles is approximately 160.934 kilometers.
-
-3. **What is the significance of using ounce force inch in engineering?**
+2. **What is the significance of using ounce force inch in engineering?**
    - Using ounce force inch allows engineers to measure and apply precise torque, ensuring the safety and functionality of mechanical systems.
 
-4. **Can I use this tool for calculating torque in metric units?**
+3. **Can I use this tool for calculating torque in metric units?**
    - This tool is specifically designed for imperial units. For metric conversions, consider using a different tool that accommodates metric units.
-
-5. **How do I calculate the date difference using this tool?**
-   - This tool does not calculate date differences. For that purpose, please use our dedicated date difference calculator available on our website.
 
 For more information and to access the Ounce Force Inch tool, visit [Inayam's Torque Converter](https://www.inayam.co/unit-converter/torque). By utilizing this tool, you can ensure accurate torque measurements that are essential for your engineering projects.

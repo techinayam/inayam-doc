@@ -12,9 +12,13 @@ The concept of measuring data in bits dates back to the early days of computing.
 ### Example Calculation
 To illustrate the use of kilobits, consider a scenario where you want to download a file that is 8,000 kilobits in size. If your internet speed is 1,000 kilobits per second (Kbps), the time it would take to download the file can be calculated as follows:
 
-\[ \text{Time (seconds)} = \frac{\text{File Size (Kb)}}{\text{Speed (Kbps)}} \]
+$$
+\text{Time (seconds)} = \frac{\text{File Size (Kb)}}{\text{Speed (Kbps)}}
+$$
 
-\[ \text{Time} = \frac{8,000 \text{ Kb}}{1,000 \text{ Kbps}} = 8 \text{ seconds} \]
+$$
+\text{Time} = \frac{8{,}000 \text{ Kb}}{1{,}000 \text{ Kbps}} = 8 \text{ seconds}
+$$
 
 ### Use of the Units
 Kilobits are primarily used to measure data transfer rates in networking contexts, such as internet speeds, streaming quality, and data transmission. They are also utilized in various applications, including video conferencing, online gaming, and file sharing, where understanding data rates is crucial for optimal performance.

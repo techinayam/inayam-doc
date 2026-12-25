@@ -12,9 +12,9 @@ The concept of pressure has been studied for centuries, with early definitions d
 ### Example Calculation
 To illustrate the use of kg/m², consider a scenario where a 10 kg weight is placed evenly on a surface area of 2 m². The pressure exerted can be calculated as follows:
 
-\[ 
-\text{Pressure (kg/m²)} = \frac{\text{Weight (kg)}}{\text{Area (m²)}} = \frac{10 \text{ kg}}{2 \text{ m²}} = 5 \text{ kg/m²} 
-\]
+$$
+\text{Pressure (kg/m²)} = \frac{\text{Weight (kg)}}{\text{Area (m²)}} = \frac{10 \text{ kg}}{2 \text{ m²}} = 5 \text{ kg/m²}
+$$
 
 ### Use of the Units
 Kilogram per square meter is commonly used in various applications, including:

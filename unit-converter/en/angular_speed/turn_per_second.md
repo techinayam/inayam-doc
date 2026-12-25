@@ -4,7 +4,7 @@
 The term "turn per second" (symbol: turn/s) is a unit of angular speed that measures the number of complete rotations or turns an object makes in one second. This metric is crucial in various fields, including physics, engineering, and robotics, where understanding rotational motion is essential.
 
 ### Standardization
-The turn per second is part of the International System of Units (SI) and is standardized to ensure consistency across scientific and engineering applications. One complete turn is equivalent to 360 degrees or \(2\pi\) radians. This standardization allows for easy conversion between different units of angular speed, such as radians per second or degrees per second.
+The turn per second is part of the International System of Units (SI) and is standardized to ensure consistency across scientific and engineering applications. One complete turn is equivalent to 360 degrees or $2\pi$ radians. This standardization allows for easy conversion between different units of angular speed, such as radians per second or degrees per second.
 
 ### History and Evolution
 The concept of angular speed has been studied since ancient times, with early astronomers and mathematicians exploring the motion of celestial bodies. The formalization of angular speed as a measurable quantity has evolved significantly, particularly during the Renaissance, when advancements in mathematics and physics laid the groundwork for modern mechanics. The turn per second unit emerged as a practical way to quantify rotational motion, making it easier to communicate and calculate angular velocities.
@@ -12,9 +12,9 @@ The concept of angular speed has been studied since ancient times, with early as
 ### Example Calculation
 To illustrate the use of turn per second, consider a wheel that completes 3 turns in 2 seconds. The angular speed can be calculated as follows:
 
-\[
+$$
 \text{Angular Speed} = \frac{\text{Number of Turns}}{\text{Time in Seconds}} = \frac{3 \text{ turns}}{2 \text{ seconds}} = 1.5 \text{ turn/s}
-\]
+$$
 
 ### Use of the Units
 The turn per second unit is widely used in various applications, including:
@@ -43,7 +43,7 @@ To interact with the Turn Per Second tool, follow these simple steps:
    - Turn per second (turn/s) is a unit of angular speed that measures the number of complete rotations an object makes in one second.
 
 2. **How do I convert turn/s to radians per second?**
-   - To convert turn/s to radians per second, multiply the value in turn/s by \(2\pi\) (approximately 6.2832).
+   - To convert turn/s to radians per second, multiply the value in turn/s by $2\pi$ (approximately 6.2832).
 
 3. **What applications use turn per second?**
    - Turn per second is commonly used in robotics, mechanical engineering, and sports science to measure and analyze rotational motion.

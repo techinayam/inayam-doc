@@ -9,7 +9,7 @@ One kilocalorie is defined as the amount of heat energy required to raise the te
 
 ### Quick Kilocalorie Energy Conversion Reference Table
 
-Search engines frequently feature energy conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Food Calories (kcal) | Kilojoules (kJ) | Joules (J) | Watt-Hours (Wh) | Kilowatt-Hours (kWh) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -48,9 +48,9 @@ In human nutrition, macronutrient calorie density is defined using Atwater facto
 
 ### Related Energy Unit Converters
 Convert energy metrics across physics and engineering standards:
-- [Kilojoule (kJ) Converter](https://www.inayam.co/unit-converter/energy/kilojoule) – Convert kilojoules to kilocalories.
-- [Joule (J) Converter](https://www.inayam.co/unit-converter/energy/joule) – Convert joules to kilocalories.
-- [Watt-Hour (Wh) Converter](https://www.inayam.co/unit-converter/energy/watt_hour) – Convert watt-hours to kilocalories.
+- [Kilojoule (kJ) Converter](https://www.inayam.co/unit-converter/energy/kilojoule-to-kilocalorie) – Convert kilojoules to kilocalories.
+- [Joule (J) Converter](https://www.inayam.co/unit-converter/energy/joule-to-kilocalorie) – Convert joules to kilocalories.
+- [Watt-Hour (Wh) Converter](https://www.inayam.co/unit-converter/energy/watt_hour-to-kilocalorie) – Convert watt-hours to kilocalories.
 
 ---
 

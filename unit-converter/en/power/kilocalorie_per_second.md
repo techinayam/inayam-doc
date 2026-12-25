@@ -12,9 +12,9 @@ The concept of measuring energy dates back to the early 19th century, with the k
 ### Example Calculation
 To illustrate the use of the kilocalorie per second, consider a person who burns 300 kilocalories during a 30-minute workout. To find the power output in kcal/s, divide the total kilocalories by the time in seconds:
 
-\[ 
-\text{Power (kcal/s)} = \frac{300 \text{ kcal}}{30 \text{ minutes} \times 60 \text{ seconds/minute}} = \frac{300}{1800} = 0.167 \text{ kcal/s} 
-\]
+$$
+\text{Power (kcal/s)} = \frac{300 \text{ kcal}}{30 \text{ minutes} \times 60 \text{ seconds/minute}} = \frac{300}{1800} = 0.167 \text{ kcal/s}
+$$
 
 ### Use of the Units
 The kilocalorie per second is particularly useful for athletes, trainers, and health professionals who need to monitor energy expenditure during physical activities. It can also be applied in various engineering contexts where energy efficiency is a concern.

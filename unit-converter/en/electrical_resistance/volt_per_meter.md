@@ -12,9 +12,13 @@ The concept of electric fields dates back to the early studies of electricity in
 ### Example Calculation
 To illustrate the use of V/m, consider a scenario where an electric field strength of 10 V/m is applied across a distance of 5 meters. The potential difference (voltage) can be calculated using the formula:
 
-\[ \text{Voltage (V)} = \text{Electric Field (E)} \times \text{Distance (d)} \]
+$$
+\text{Voltage (V)} = \text{Electric Field (E)} \times \text{Distance (d)}
+$$
 
-\[ V = 10 \, \text{V/m} \times 5 \, \text{m} = 50 \, \text{V} \]
+$$
+V = 10 \, \text{V/m} \times 5 \, \text{m} = 50 \, \text{V}
+$$
 
 This calculation demonstrates how the electric field strength directly influences the voltage experienced over a given distance.
 

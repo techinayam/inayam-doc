@@ -12,9 +12,15 @@ The concept of force has evolved significantly over time, with the ounce force e
 ### Example Calculation
 To illustrate the use of the ounce force, consider an object weighing 16 ounces. The force exerted by this object under standard gravity can be calculated as follows:
 
-\[ \text{Force (ozf)} = \text{Mass (oz)} \times \text{Gravity (g)} \]
-\[ \text{Force (ozf)} = 16 \, \text{oz} \times 1 \, \text{ozf/oz} \]
-\[ \text{Force (ozf)} = 16 \, \text{ozf} \]
+$$
+\text{Force (ozf)} = \text{Mass (oz)} \times \text{Gravity (g)}
+$$
+$$
+\text{Force (ozf)} = 16 \, \text{oz} \times 1 \, \text{ozf/oz}
+$$
+$$
+\text{Force (ozf)} = 16 \, \text{ozf}
+$$
 
 This simple calculation demonstrates how the ounce force can be derived from mass, making it a valuable tool for engineers and scientists alike.
 

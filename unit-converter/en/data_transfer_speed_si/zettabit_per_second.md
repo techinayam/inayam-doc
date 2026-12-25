@@ -1,7 +1,7 @@
 ## Zettabit per Second (Zbps) Tool Description
 
 ### Definition
-The **Zettabit per Second (Zbps)** is a unit of measurement used to quantify data transfer speeds. It represents the transfer of one zettabit of data in one second. A zettabit is equivalent to \(10^{21}\) bits, making this unit particularly useful in fields such as telecommunications, networking, and data analysis, where large volumes of data are transmitted.
+The **Zettabit per Second (Zbps)** is a unit of measurement used to quantify data transfer speeds. It represents the transfer of one zettabit of data in one second. A zettabit is equivalent to $10^{21}$ bits, making this unit particularly useful in fields such as telecommunications, networking, and data analysis, where large volumes of data are transmitted.
 
 ### Standardization
 The Zbps is part of the International System of Units (SI) and is standardized for use in various scientific and engineering applications. It is essential for professionals in the tech industry to have a clear understanding of data transfer speeds, especially as the demand for faster internet and data processing continues to grow.
@@ -33,7 +33,7 @@ To interact with the Zbps tool, users can follow these simple steps:
 ### Frequently Asked Questions (FAQs)
 
 1. **What is Zbps?**
-   - Zbps stands for Zettabit per Second, a unit of measurement for data transfer speeds equivalent to \(10^{21}\) bits per second.
+   - Zbps stands for Zettabit per Second, a unit of measurement for data transfer speeds equivalent to $10^{21}$ bits per second.
 
 2. **How do I convert Zbps to Mbps?**
    - To convert Zbps to Mbps, multiply the number of Zbps by 1,000,000,000.

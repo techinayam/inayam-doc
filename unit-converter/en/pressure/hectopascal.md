@@ -12,9 +12,9 @@ The pascal was named after the French mathematician and physicist Blaise Pascal 
 ### Example Calculation
 To convert pressure from pascals to hectopascals, simply divide the value in pascals by 100. For example, if the pressure is 1500 Pa, the conversion to hPa would be:
 
-\[ 
-1500 \, \text{Pa} \div 100 = 15 \, \text{hPa} 
-\]
+$$
+1500 \, \text{Pa} \div 100 = 15 \, \text{hPa}
+$$
 
 ### Use of the Units
 The hectopascal is primarily used in meteorological reports, aviation, and various scientific fields. It helps in understanding weather patterns, predicting storms, and analyzing atmospheric conditions. Additionally, the hPa is also used in engineering applications where pressure measurements are crucial.

@@ -12,13 +12,13 @@ The concept of measuring fuel efficiency dates back to the early 20th century wh
 ### Example Calculation
 To illustrate how to calculate kilometers per gallon, consider a vehicle that travels 300 kilometers using 10 gallons of fuel. The calculation would be as follows:
 
-\[ 
-\text{Fuel Efficiency (km/gal)} = \frac{\text{Distance Traveled (km)}}{\text{Fuel Used (gal)}} 
-\]
+$$
+\text{Fuel Efficiency (km/gal)} = \frac{\text{Distance Traveled (km)}}{\text{Fuel Used (gal)}}
+$$
 
-\[ 
-\text{Fuel Efficiency} = \frac{300 \text{ km}}{10 \text{ gal}} = 30 \text{ km/gal} 
-\]
+$$
+\text{Fuel Efficiency} = \frac{300 \text{ km}}{10 \text{ gal}} = 30 \text{ km/gal}
+$$
 
 ### Use of the Units
 Kilometers per gallon is particularly useful for:

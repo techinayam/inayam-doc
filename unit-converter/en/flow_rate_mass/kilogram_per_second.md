@@ -11,9 +11,9 @@ The kilogram as a unit of mass was established in the late 18th century during t
 
 ### Example Calculation
 To illustrate the use of the kilogram per second, consider a scenario where water is flowing through a pipe at a rate of 5 kg/s. This means that every second, 5 kilograms of water pass through the pipe. If you need to calculate how much water flows in 10 seconds, simply multiply the flow rate by the time: 
-\[ 
-5 \, \text{kg/s} \times 10 \, \text{s} = 50 \, \text{kg} 
-\]
+$$
+5 \, \text{kg/s} \times 10 \, \text{s} = 50 \, \text{kg}
+$$
 
 ### Use of the Units
 The kilogram per second is widely used in various applications, including:

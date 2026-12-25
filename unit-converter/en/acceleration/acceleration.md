@@ -12,9 +12,9 @@ The concept of acceleration has its roots in classical mechanics, dating back to
 ### Example Calculation
 To illustrate how acceleration is calculated, consider a car that increases its speed from 20 m/s to 60 m/s in 5 seconds. The acceleration can be calculated as follows:
 
-\[
+$$
 \text{Acceleration} = \frac{\text{Change in Velocity}}{\text{Time}} = \frac{60 \, \text{m/s} - 20 \, \text{m/s}}{5 \, \text{s}} = \frac{40 \, \text{m/s}}{5 \, \text{s}} = 8 \, \text{m/s}²
-\]
+$$
 
 ### Use of the Units
 Different units of acceleration are used in various applications. For instance, in automotive engineering, acceleration is often expressed in meters per second squared (m/s²) or kilometers per hour squared (km/h²). In aeronautics, g-forces (g) are commonly used to describe the acceleration experienced by pilots and passengers. This tool provides a comprehensive list of units, including gal, milliG, and light speed per second squared, making it versatile for different fields.

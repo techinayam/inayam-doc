@@ -11,14 +11,18 @@ The concept of voltage drop has evolved alongside the development of electrical 
 
 ### Example Calculation
 To calculate voltage drop, you can use the formula:
-\[ V_d = I \times R \]
+$$
+V_d = I \times R
+$$
 Where:
-- \( V_d \) = Voltage drop (in volts)
-- \( I \) = Current (in amperes)
-- \( R \) = Resistance of the conductor (in ohms)
+- $V_d$ = Voltage drop (in volts)
+- $I$ = Current (in amperes)
+- $R$ = Resistance of the conductor (in ohms)
 
 For example, if a circuit carries 10A of current through a wire with a resistance of 2Ω, the voltage drop would be:
-\[ V_d = 10A \times 2Ω = 20V \]
+$$
+V_d = 10A \times 2Ω = 20V
+$$
 
 ### Use of the Units
 The unit of measurement for voltage drop is volts (V). Understanding how to measure and calculate voltage drop is essential for electricians, engineers, and anyone involved in electrical installations or maintenance.
@@ -43,7 +47,7 @@ To interact with the Voltage Drop Tool, follow these simple steps:
 Voltage drop is the reduction in voltage in an electrical circuit due to the resistance of the conductors, affecting the performance of electrical devices.
 
 **2. How is voltage drop calculated?**  
-Voltage drop is calculated using the formula \( V_d = I \times R \), where \( I \) is the current in amperes and \( R \) is the resistance in ohms.
+Voltage drop is calculated using the formula $V_d = I \times R$, where $I$ is the current in amperes and $R$ is the resistance in ohms.
 
 **3. What are the acceptable limits for voltage drop?**  
 Generally, voltage drop should not exceed 3% to 5% of the total voltage for efficient operation of electrical devices.

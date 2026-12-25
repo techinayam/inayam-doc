@@ -34,19 +34,13 @@ To use the Gigabyte Unit Converter Tool, follow these simple steps:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is 100 miles to km?**
-   - 100 miles is approximately 160.934 kilometers.
+1. **Why does my disk show fewer gigabytes than on the box?**
+   - Makers count 1 GB as 1,000,000,000 bytes. Some computers count 1,073,741,824 bytes. A disk sold as 500 GB therefore shows as about 465 GB.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000 (1 bar = 100,000 pascal).
+2. **How do I convert gigabyte to megabyte?**
+   - Multiply by 1,024. For example, 5 GB = 5,120 MB.
 
-3. **What is the difference between a tonne and a kilogram?**
-   - A tonne is equal to 1,000 kilograms.
+3. **How do I convert gigabyte to terabyte?**
+   - Divide by 1,024. For example, 5 GB = 0.00488281 TB.
 
-4. **How can I calculate the date difference?**
-   - Use a date difference calculator to input two dates and find the number of days, months, or years between them.
-
-5. **What is the conversion from milliampere to ampere?**
-   - To convert milliampere to ampere, divide the value in milliampere by 1,000 (1 milliampere = 0.001 ampere).
-
-By utilizing the Gigabyte Unit Converter Tool, users can easily navigate the complexities of digital storage measurements, ensuring they make informed decisions regarding their data needs. This tool not only enhances user experience but also contributes to improved search engine rankings through effective keyword optimization and content quality.
+By utilizing the Gigabyte Unit Converter Tool, users can easily navigate the complexities of digital storage measurements, ensuring they make informed decisions regarding their data needs.

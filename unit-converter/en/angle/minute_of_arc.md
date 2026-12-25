@@ -11,9 +11,9 @@ The concept of dividing angles into smaller units dates back to ancient civiliza
 
 ### Example Calculation
 To convert degrees to minutes of arc, simply multiply the degree measurement by 60. For instance, if you have an angle of 2 degrees:
-\[ 
-2 \text{ degrees} \times 60 = 120 \text{ arcmin} 
-\]
+$$
+2 \text{ degrees} \times 60 = 120 \text{ arcmin}
+$$
 
 ### Use of the Units
 The minute of arc is extensively used in various applications, including:
@@ -50,5 +50,3 @@ To utilize the Minute of Arc tool effectively, follow these steps:
 
 5. **Where can I find the Minute of Arc tool?**
    - You can access the Minute of Arc tool [here](https://www.inayam.co/unit-converter/angle).
-
-By integrating this content into your website, you can enhance user engagement while optimizing for search engines. The strategic use of keywords related to angular measurements will help improve your Google ranking and attract more visitors to your site.

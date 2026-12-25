@@ -11,9 +11,9 @@ The concept of capacitance has evolved significantly since its inception in the 
 
 ### Example Calculation
 To illustrate the use of the millifarad, consider a capacitor with a capacitance of 10 mF. If you want to convert this to farads, you would perform the following calculation:
-\[ 
-10 \, \text{mF} = 10 \times 0.001 \, \text{F} = 0.01 \, \text{F} 
-\]
+$$
+10 \, \text{mF} = 10 \times 0.001 \, \text{F} = 0.01 \, \text{F}
+$$
 This conversion is essential for engineers and technicians who need to work with standardized units.
 
 ### Use of the Units

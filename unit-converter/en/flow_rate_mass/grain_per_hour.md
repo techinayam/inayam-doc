@@ -12,7 +12,9 @@ The grain has a rich history, dating back to ancient civilizations where it was 
 ### Example Calculation
 To illustrate the use of the grain per hour unit, consider a scenario where a grain processing facility processes 5,000 grains in 2 hours. The calculation for the flow rate in grains per hour would be:
 
-\[ \text{Flow Rate (gr/h)} = \frac{\text{Total Grains}}{\text{Total Time (hours)}} = \frac{5000 \text{ grains}}{2 \text{ hours}} = 2500 \text{ gr/h} \]
+$$
+\text{Flow Rate (gr/h)} = \frac{\text{Total Grains}}{\text{Total Time (hours)}} = \frac{5000 \text{ grains}}{2 \text{ hours}} = 2500 \text{ gr/h}
+$$
 
 ### Use of the Units
 Grain per hour is particularly useful in industries where the measurement of grain flow is critical. This includes agricultural production, where monitoring the flow of seeds or grains can impact yield, and food processing, where precise measurements ensure product consistency and quality.

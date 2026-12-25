@@ -11,9 +11,9 @@ The term "Pferdestärke" originated in the late 19th century, attributed to the 
 
 ### Example Calculation
 To illustrate the use of Pferdestärke, consider an engine that produces 100 PS. To convert this to kilowatts (kW), the conversion factor is approximately 0.7355. Therefore, the power output in kilowatts would be:
-\[ 
-100 \, \text{PS} \times 0.7355 \, \text{kW/PS} \approx 73.55 \, \text{kW} 
-\]
+$$
+100 \, \text{PS} \times 0.7355 \, \text{kW/PS} \approx 73.55 \, \text{kW}
+$$
 
 ### Use of the Units
 Pferdestärke is predominantly used in the automotive industry to describe the power output of vehicles, including cars, motorcycles, and trucks. It is also utilized in various engineering applications, such as machinery and equipment specifications.

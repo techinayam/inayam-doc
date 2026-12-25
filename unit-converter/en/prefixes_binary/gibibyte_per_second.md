@@ -11,9 +11,9 @@ The term "gibibyte" was introduced in 1998 to address the confusion between bina
 
 ### Example Calculation
 To illustrate the concept of GiB/s, consider a network connection that transfers 5 GiB of data in 10 seconds. The calculation for the transfer rate would be:
-\[ 
-\text{Transfer Rate} = \frac{\text{Total Data}}{\text{Time}} = \frac{5 \text{ GiB}}{10 \text{ seconds}} = 0.5 \text{ GiB/s} 
-\]
+$$
+\text{Transfer Rate} = \frac{\text{Total Data}}{\text{Time}} = \frac{5 \text{ GiB}}{10 \text{ seconds}} = 0.5 \text{ GiB/s}
+$$
 
 ### Use of the Units
 Gibibyte per second is commonly used in various fields, including data center management, network engineering, and performance benchmarking. It helps professionals assess the speed of data transfers, ensuring that systems can handle the required workloads efficiently.

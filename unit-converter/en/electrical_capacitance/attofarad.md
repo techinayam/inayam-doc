@@ -12,9 +12,9 @@ The concept of capacitance dates back to the early 19th century, with the invent
 ### Example Calculation
 To illustrate the use of attofarads, consider a capacitor with a capacitance of 50 aF. If you need to convert this value to farads, you would perform the following calculation:
 
-\[ 
-50 \, \text{aF} = 50 \times 10^{-18} \, \text{F} = 5.0 \times 10^{-17} \, \text{F} 
-\]
+$$
+50 \, \text{aF} = 50 \times 10^{-18} \, \text{F} = 5.0 \times 10^{-17} \, \text{F}
+$$
 
 ### Use of the Units
 Attofarads are commonly used in applications involving microelectronic circuits, sensors, and other devices where small capacitance values are critical. Understanding and converting capacitance values into attofarads can help engineers and scientists design more efficient electronic components.

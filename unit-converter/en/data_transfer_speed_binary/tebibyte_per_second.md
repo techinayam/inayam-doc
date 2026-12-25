@@ -12,12 +12,12 @@ The concept of data transfer rates has evolved significantly since the advent of
 ### Example Calculation
 To illustrate the use of the tebibyte per second, consider a scenario where a server transfers data at a speed of 2 TiB/s. In one hour, the total amount of data transferred can be calculated as follows:
 
-\[ 
-\text{Total Data} = \text{Speed} \times \text{Time} 
-\]
-\[ 
-\text{Total Data} = 2 \, \text{TiB/s} \times 3600 \, \text{s} = 7200 \, \text{TiB} 
-\]
+$$
+\text{Total Data} = \text{Speed} \times \text{Time}
+$$
+$$
+\text{Total Data} = 2 \, \text{TiB/s} \times 3600 \, \text{s} = 7200 \, \text{TiB}
+$$
 
 ### Use of the Units
 The tebibyte per second is commonly used in high-performance computing, data centers, and network infrastructure where large volumes of data are processed and transferred. Understanding this unit is crucial for IT professionals, data engineers, and anyone involved in data-intensive applications.

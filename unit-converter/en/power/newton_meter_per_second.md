@@ -14,15 +14,21 @@ The concept of power has evolved significantly since the early days of physics. 
 ### Example Calculation
 To illustrate how to use the Newton Meter per Second in calculations, consider a scenario where a force of 10 Newtons is applied over a distance of 5 meters in 2 seconds. The power can be calculated as follows:
 
-\[ \text{Power (P)} = \frac{\text{Work (W)}}{\text{Time (t)}} \]
+$$
+\text{Power (P)} = \frac{\text{Work (W)}}{\text{Time (t)}}
+$$
 
 Where Work (W) = Force (F) × Distance (d):
 
-\[ W = 10 \, \text{N} \times 5 \, \text{m} = 50 \, \text{J} \]
+$$
+W = 10 \, \text{N} \times 5 \, \text{m} = 50 \, \text{J}
+$$
 
 Then, substituting into the power formula:
 
-\[ P = \frac{50 \, \text{J}}{2 \, \text{s}} = 25 \, \text{W} \]
+$$
+P = \frac{50 \, \text{J}}{2 \, \text{s}} = 25 \, \text{W}
+$$
 
 Thus, the power output is 25 N·m/s.
 

@@ -12,9 +12,9 @@ The concept of acceleration has been studied since the time of Galileo and Newto
 ### Example Calculation
 To illustrate how to use the meter per second squared, consider a car that accelerates from rest (0 m/s) to 20 m/s in 5 seconds. The acceleration can be calculated as follows:
 
-\[ 
-\text{Acceleration} = \frac{\text{Change in Velocity}}{\text{Time}} = \frac{20 \, \text{m/s} - 0 \, \text{m/s}}{5 \, \text{s}} = 4 \, \text{m/s}² 
-\]
+$$
+\text{Acceleration} = \frac{\text{Change in Velocity}}{\text{Time}} = \frac{20 \, \text{m/s} - 0 \, \text{m/s}}{5 \, \text{s}} = 4 \, \text{m/s}²
+$$
 
 This means the car's speed increases by 4 meters per second every second.
 

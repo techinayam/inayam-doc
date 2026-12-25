@@ -12,9 +12,9 @@ The concept of elementary charge has evolved significantly since the early 20th 
 ### Example Calculation
 To illustrate the application of elementary charge, consider a scenario where you have a charge of 3e. This means you have three times the elementary charge, which can be calculated as follows:
 
-\[ 
-\text{Total Charge} = 3 \times e = 3 \times 1.602 \times 10^{-19} \text{ C} \approx 4.806 \times 10^{-19} \text{ C} 
-\]
+$$
+\text{Total Charge} = 3 \times e = 3 \times 1.602 \times 10^{-19} \text{ C} \approx 4.806 \times 10^{-19} \text{ C}
+$$
 
 This calculation is essential in various fields, including chemistry and physics, where understanding the charge of particles is crucial.
 

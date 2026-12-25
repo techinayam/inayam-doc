@@ -12,9 +12,13 @@ The concept of pressure measurement dates back to the 17th century, with the pas
 ### Example Calculation
 To illustrate the use of gigapascals, consider a steel beam subjected to a tensile force. If the force applied is 500,000 newtons and the cross-sectional area of the beam is 0.01 square meters, the stress can be calculated as follows:
 
-\[ \text{Stress (Pa)} = \frac{\text{Force (N)}}{\text{Area (m}^2\text{)}} \]
+$$
+\text{Stress (Pa)} = \frac{\text{Force (N)}}{\text{Area (m}^2\text{)}}
+$$
 
-\[ \text{Stress} = \frac{500,000 \text{ N}}{0.01 \text{ m}^2} = 50,000,000,000 \text{ Pa} = 50 \text{ GPa} \]
+$$
+\text{Stress} = \frac{500{,}000 \text{ N}}{0.01 \text{ m}^2} = 50{,}000{,}000{,}000 \text{ Pa} = 50 \text{ GPa}
+$$
 
 This example demonstrates how to convert newtons and square meters into gigapascals.
 

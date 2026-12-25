@@ -12,9 +12,13 @@ The erg was first introduced in the late 19th century as scientists sought a mor
 ### Example Calculation
 To illustrate the use of the erg, consider a scenario where a force of 2 dynes is applied over a distance of 3 centimeters. The work done can be calculated as follows:
 
-\[ \text{Work (in ergs)} = \text{Force (in dynes)} \times \text{Distance (in cm)} \]
+$$
+\text{Work (in ergs)} = \text{Force (in dynes)} \times \text{Distance (in cm)}
+$$
 
-\[ \text{Work} = 2 \, \text{dynes} \times 3 \, \text{cm} = 6 \, \text{ergs} \]
+$$
+\text{Work} = 2 \, \text{dynes} \times 3 \, \text{cm} = 6 \, \text{ergs}
+$$
 
 ### Use of the Units
 The erg is primarily used in scientific research and academic settings where precise measurements of small energy quantities are necessary. It is particularly useful in fields such as physics, chemistry, and engineering, where energy conversions and calculations are commonplace.

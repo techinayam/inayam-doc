@@ -12,13 +12,13 @@ The concept of electrical conductance has evolved significantly since the early 
 ### Example Calculation
 To illustrate the use of Volt per Siemens, consider a circuit where a voltage of 10 volts is applied across a conductor with a conductance of 2 Siemens. The current flowing through the conductor can be calculated as follows:
 
-\[ 
-\text{Current (I)} = \text{Voltage (V)} \times \text{Conductance (G)} 
-\]
+$$
+\text{Current (I)} = \text{Voltage (V)} \times \text{Conductance (G)}
+$$
 
-\[ 
-I = 10 \, \text{V} \times 2 \, \text{S} = 20 \, \text{A} 
-\]
+$$
+I = 10 \, \text{V} \times 2 \, \text{S} = 20 \, \text{A}
+$$
 
 This example highlights how V/S is essential for understanding the flow of electricity in various applications.
 
@@ -47,7 +47,7 @@ To interact with the Volt per Siemens tool, follow these simple steps:
    - Volt per Siemens is a unit of electrical conductance that measures how easily electricity flows through a conductor when a voltage is applied.
 
 2. **How do I convert volts to amperes using V/S?**
-   - You can convert volts to amperes by multiplying the voltage by the conductance in Siemens. The formula is \( I = V \times G \).
+   - You can convert volts to amperes by multiplying the voltage by the conductance in Siemens. The formula is $I = V \times G$.
 
 3. **Why is it important to understand electrical conductance?**
    - Understanding electrical conductance is crucial for designing efficient electrical systems, troubleshooting circuits, and ensuring safety in electrical applications.

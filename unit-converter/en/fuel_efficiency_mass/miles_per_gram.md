@@ -12,9 +12,9 @@ The concept of measuring fuel efficiency has evolved significantly over the year
 ### Example Calculation
 To illustrate how to use the miles per gram converter, consider a vehicle that travels 300 miles on 10 grams of fuel. The calculation would be:
 
-\[ 
-\text{Efficiency} = \frac{300 \text{ miles}}{10 \text{ grams}} = 30 \text{ mi/g} 
-\]
+$$
+\text{Efficiency} = \frac{300 \text{ miles}}{10 \text{ grams}} = 30 \text{ mi/g}
+$$
 
 This means the vehicle achieves an efficiency of 30 miles per gram of fuel.
 

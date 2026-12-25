@@ -18,9 +18,9 @@ The concept of measuring speed dates back to ancient civilizations, where distan
 
 To illustrate the use of the Foot per Second Converter, consider an object moving at a speed of 60 ft/s. To convert this speed to meters per second, you would use the conversion factor:
 
-\[ 
-60 \, \text{ft/s} \times 0.3048 \, \text{m/ft} \approx 18.288 \, \text{m/s} 
-\]
+$$
+60 \, \text{ft/s} \times 0.3048 \, \text{m/ft} \approx 18.288 \, \text{m/s}
+$$
 
 ### Use of the Units
 
@@ -47,19 +47,13 @@ To use the Foot per Second Converter effectively, follow these steps:
 
 ### Frequently Asked Questions (FAQ)
 
-1. **What is the conversion of 100 miles to km?**
-   - 100 miles is approximately 160.934 kilometers.
+1. **Where are feet per second used?**
+   - For the speed of bullets, arrows and paintballs, and in engineering in the United States.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000.
+2. **How do I convert foot per second to meter per second?**
+   - Multiply by 0.3048. For example, 5 ft/s = 1.524 m/s.
 
-3. **What is the formula for calculating date differences?**
-   - The date difference can be calculated by subtracting one date from another, resulting in the number of days between them.
-
-4. **How do I convert 1 tonne to kg?**
-   - 1 tonne is equal to 1,000 kilograms.
-
-5. **What is the difference between milliampere and ampere?**
-   - 1 milliampere is equal to 0.001 amperes, making it a smaller unit of electric current.
+3. **How do I convert foot per second to mile per hour?**
+   - Multiply by 0.681818. For example, 5 ft/s = 3.40909 mph.
 
 By utilizing the Foot per Second Converter, users can easily navigate speed conversions, enhancing their understanding and application of speed measurements in various fields. For more conversions and tools, visit our [Speed and Velocity Converter](https://www.inayam.co/unit-converter/speed_velocity) page.

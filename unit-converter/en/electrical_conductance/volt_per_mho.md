@@ -12,16 +12,20 @@ The concept of electrical conductance has evolved significantly since the early 
 ### Example Calculation
 To illustrate the use of the volt per mho, consider a circuit with a voltage of 10 volts and a conductance of 2 mhos. The current (I) can be calculated using Ohm's Law:
 
-\[ I = V \times G \]
+$$
+I = V \times G
+$$
 
 Where:
-- \( I \) = Current (in amperes)
-- \( V \) = Voltage (in volts)
-- \( G \) = Conductance (in mhos)
+- $I$ = Current (in amperes)
+- $V$ = Voltage (in volts)
+- $G$ = Conductance (in mhos)
 
 Substituting the values:
 
-\[ I = 10 \, \text{V} \times 2 \, \text{℧} = 20 \, \text{A} \]
+$$
+I = 10 \, \text{V} \times 2 \, \text{℧} = 20 \, \text{A}
+$$
 
 This means that a current of 20 amperes flows through the circuit.
 

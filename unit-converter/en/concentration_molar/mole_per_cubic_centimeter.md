@@ -12,11 +12,15 @@ The concept of the mole was introduced in the early 20th century as chemists sou
 ### Example Calculation
 To calculate the concentration in mol/cm³, you can use the formula:
 
-\[ \text{Concentration (mol/cm³)} = \frac{\text{Number of moles of solute}}{\text{Volume of solution (cm³)}} \]
+$$
+\text{Concentration (mol/cm³)} = \frac{\text{Number of moles of solute}}{\text{Volume of solution (cm³)}}
+$$
 
 For example, if you dissolve 0.5 moles of sodium chloride (NaCl) in 250 cm³ of water, the concentration would be:
 
-\[ \text{Concentration} = \frac{0.5 \text{ moles}}{250 \text{ cm³}} = 0.002 \text{ mol/cm³} \]
+$$
+\text{Concentration} = \frac{0.5 \text{ moles}}{250 \text{ cm³}} = 0.002 \text{ mol/cm³}
+$$
 
 ### Use of the Units
 Mole per cubic centimeter is widely used in various scientific fields, including chemistry, biology, and environmental science. It is particularly useful in determining the concentration of reactants in chemical reactions, assessing the purity of substances, and studying the behavior of solutions.

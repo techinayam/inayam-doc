@@ -12,8 +12,12 @@ The concept of force has evolved significantly since Sir Isaac Newton formulated
 ### Example Calculation
 To illustrate the use of the force unit converter, consider a scenario where a 10 kg object is accelerated at a rate of 2 m/s². The force exerted on the object can be calculated as follows:
 
-\[ F = m \times a \]
-\[ F = 10 \, \text{kg} \times 2 \, \text{m/s}² = 20 \, \text{N} \]
+$$
+F = m \times a
+$$
+$$
+F = 10 \, \text{kg} \times 2 \, \text{m/s}² = 20 \, \text{N}
+$$
 
 Using our tool, users can convert this force into other units such as kilonewtons or pound-force effortlessly.
 

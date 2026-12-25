@@ -14,7 +14,9 @@ The concept of measuring fuel efficiency dates back to the early 20th century, w
 ### Example Calculation
 To calculate the fuel efficiency of a vehicle in L/100km, use the following formula:
 
-\[ \text{Fuel Efficiency (L/100km)} = \left( \frac{\text{Fuel Consumed (liters)}}{\text{Distance Traveled (km)}} \right) \times 100 \]
+$$
+\text{Fuel Efficiency (L/100km)} = \left( \frac{\text{Fuel Consumed (liters)}}{\text{Distance Traveled (km)}} \right) \times 100
+$$
 
 For example, if a vehicle consumes 8 liters of fuel to travel 100 kilometers, its fuel efficiency would be 8 L/100km.
 

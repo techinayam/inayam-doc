@@ -13,14 +13,18 @@ The unit is named after the American scientist Joseph Henry, who made significan
 
 ### Example Calculation
 To illustrate the concept of inductance, consider a circuit with an inductor of 2 henries. If the current through the inductor changes from 0 to 3 amperes in 1 second, the induced voltage can be calculated using the formula:
-\[ V = L \frac{di}{dt} \]
+$$
+V = L \frac{di}{dt}
+$$
 Where:
-- \( V \) = induced voltage (volts)
-- \( L \) = inductance (henries)
-- \( di/dt \) = rate of change of current (amperes per second)
+- $V$ = induced voltage (volts)
+- $L$ = inductance (henries)
+- $di/dt$ = rate of change of current (amperes per second)
 
 Substituting the values:
-\[ V = 2 \, H \times \frac{3 \, A - 0 \, A}{1 \, s} = 6 \, V \]
+$$
+V = 2 \, H \times \frac{3 \, A - 0 \, A}{1 \, s} = 6 \, V
+$$
 
 ### Use of the Units
 The henry is commonly used in electrical engineering to design and analyze circuits that involve inductors, transformers, and other components that rely on magnetic fields. Understanding this unit is essential for anyone working in electronics or electrical systems.

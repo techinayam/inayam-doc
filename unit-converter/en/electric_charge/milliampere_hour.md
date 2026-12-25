@@ -11,7 +11,9 @@ The concept of measuring electric charge dates back to the early 19th century wi
 
 ### Example Calculation
 To illustrate how milliampere-hours work, consider a battery rated at 2000 mAh. If a device draws a current of 200 mA, the battery can theoretically power the device for:
-\[ \text{Time (hours)} = \frac{\text{Battery Capacity (mAh)}}{\text{Current (mA)}} = \frac{2000 \text{ mAh}}{200 \text{ mA}} = 10 \text{ hours} \]
+$$
+\text{Time (hours)} = \frac{\text{Battery Capacity (mAh)}}{\text{Current (mA)}} = \frac{2000 \text{ mAh}}{200 \text{ mA}} = 10 \text{ hours}
+$$
 
 ### Use of the Units
 The milliampere-hour is widely used in various applications, including:

@@ -1,7 +1,7 @@
 ## Exabit (Eb) Unit Converter Tool
 
 ### Definition
-The exabit (symbol: Eb) is a unit of digital information storage that represents \(10^{18}\) bits. It is part of the binary measurement system, which is essential for understanding data storage capacities in modern computing. As data continues to grow exponentially, having a reliable tool to convert between various data storage units, including exabits, is crucial for both professionals and casual users.
+The exabit (symbol: Eb) is a unit of digital information storage that represents $10^{18}$ bits. It is part of the binary measurement system, which is essential for understanding data storage capacities in modern computing. As data continues to grow exponentially, having a reliable tool to convert between various data storage units, including exabits, is crucial for both professionals and casual users.
 
 ### Standardization
 The exabit is standardized under the International System of Units (SI) and is commonly used in data transfer rates and storage capacities. It is particularly relevant in contexts where large volumes of data are handled, such as cloud computing, big data analytics, and telecommunications.
@@ -11,13 +11,13 @@ The concept of measuring data storage began with bits and bytes, evolving throug
 
 ### Example Calculation
 To convert exabits to gigabits, you can use the following formula:
-\[ 
-1 \text{ Eb} = 1,000,000 \text{ Gb} 
-\]
+$$
+1 \text{ Eb} = 1{,}000{,}000 \text{ Gb}
+$$
 For instance, if you have 2 exabits, the conversion to gigabits would be:
-\[ 
-2 \text{ Eb} = 2 \times 1,000,000 \text{ Gb} = 2,000,000 \text{ Gb} 
-\]
+$$
+2 \text{ Eb} = 2 \times 1{,}000{,}000 \text{ Gb} = 2{,}000{,}000 \text{ Gb}
+$$
 
 ### Use of the Units
 Exabits are primarily used in data centers, cloud storage solutions, and high-capacity data transmission scenarios. Understanding this unit is essential for IT professionals, data scientists, and anyone involved in data management.
@@ -39,10 +39,10 @@ To use the Exabit Unit Converter tool effectively:
 ### Frequently Asked Questions (FAQ)
 
 1. **What is an exabit?**
-   An exabit (Eb) is a unit of digital information storage that equals \(10^{18}\) bits, commonly used in data transfer and storage capacities.
+   An exabit (Eb) is a unit of digital information storage that equals $10^{18}$ bits, commonly used in data transfer and storage capacities.
 
 2. **How do I convert exabits to gigabits?**
-   To convert exabits to gigabits, multiply the number of exabits by 1,000,000, as \(1 \text{ Eb} = 1,000,000 \text{ Gb}\).
+   To convert exabits to gigabits, multiply the number of exabits by 1,000,000, as $1 \text{ Eb} = 1{,}000{,}000 \text{ Gb}$.
 
 3. **When should I use exabits?**
    Exabits are typically used in contexts involving large data sets, such as cloud computing, data centers, and telecommunications.

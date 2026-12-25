@@ -12,11 +12,15 @@ The concept of light speed has evolved significantly over the centuries. Early t
 ### Example Calculation
 To convert light speed into kilometers per hour (km/h), you can use the following formula:
 
-\[ c \, (m/s) \times 3.6 = c \, (km/h) \]
+$$
+c \, (m/s) \times 3.6 = c \, (km/h)
+$$
 
 For instance, if you have the speed of light in meters per second:
 
-\[ 299,792,458 \, m/s \times 3.6 \approx 1,079,252,848.8 \, km/h \]
+$$
+299{,}792{,}458 \, m/s \times 3.6 \approx 1{,}079{,}252{,}848.8 \, km/h
+$$
 
 This calculation illustrates the immense speed at which light travels, emphasizing its significance in scientific studies.
 

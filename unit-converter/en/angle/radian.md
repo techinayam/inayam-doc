@@ -9,7 +9,7 @@ Because a full circle circumference is $2\pi r$, one complete turn contains exac
 
 ### Quick Radian Angle Conversion Reference Table
 
-Search engines frequently feature angle conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Radians (rad) | Degrees (°) | Exact Pi Notation | Gradians (gon) | Turns / Revolutions (rev) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -45,8 +45,8 @@ In mathematical analysis and calculus, trigonometric limit formulas such as $\li
 
 ### Related Angle Unit Converters
 Convert angular metrics across geometry and navigation standards:
-- [Degree (°) Converter](https://www.inayam.co/unit-converter/angle/degree) – Convert degrees to radians.
-- [Gradian (gon) Converter](https://www.inayam.co/unit-converter/angle/gradian) – Convert gradians to radians.
+- [Degree (°) Converter](https://www.inayam.co/unit-converter/angle/degree-to-radian) – Convert degrees to radians.
+- [Gradian (gon) Converter](https://www.inayam.co/unit-converter/angle/gradian-to-radian) – Convert gradians to radians.
 
 ---
 

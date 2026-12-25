@@ -7,14 +7,18 @@ The candela per square meter (cd/m²), commonly referred to as "nits," is a unit
 The candela per square meter is standardized by the International System of Units (SI) and is derived from the base unit of luminous intensity, the candela (cd). One candela per square meter is equivalent to one candela of luminous intensity emitted from a surface area of one square meter. This standardization ensures consistency in measuring brightness across various applications.
 
 ### History and Evolution
-The concept of luminance has evolved significantly since the early days of photometry. The candela was defined in the late 19th century, and the term "candela per square meter" was introduced as a way to quantify brightness in a more practical manner. Over the years, advancements in technology have led to the widespread use of this measurement in various fields, including television, computer displays, and architectural lighting.
+The concept of luminance has evolved significantly since the early days of photometry. In the 19th century, light was compared with standard candles and lamps, and each country used its own unit. The candela was adopted internationally in 1948, and the candela per square meter is the SI unit of luminance that follows from it. Over the years, advancements in technology have led to the widespread use of this measurement in various fields, including television, computer displays, and architectural lighting.
 
 ### Example Calculation
-To illustrate the use of the candela per square meter, consider a light source that emits 1000 candelas uniformly across a surface area of 2 square meters. The luminance can be calculated as follows:
+To illustrate the use of the candela per square meter, consider a flat light panel of 2 square meters that has a luminous intensity of 1000 candelas toward the viewer. The luminance can be calculated as follows:
 
-\[ \text{Luminance (cd/m²)} = \frac{\text{Luminous Intensity (cd)}}{\text{Area (m²)}} \]
+$$
+\text{Luminance (cd/m²)} = \frac{\text{Luminous Intensity (cd)}}{\text{Area (m²)}}
+$$
 
-\[ \text{Luminance} = \frac{1000 \, \text{cd}}{2 \, \text{m²}} = 500 \, \text{cd/m²} \]
+$$
+\text{Luminance} = \frac{1000 \, \text{cd}}{2 \, \text{m²}} = 500 \, \text{cd/m²}
+$$
 
 This calculation shows that the surface has a luminance of 500 cd/m².
 
@@ -28,9 +32,9 @@ The candela per square meter is widely used in various industries, including:
 ### Usage Guide
 To use the Candela per Square Meter tool effectively, follow these steps:
 
-1. **Input Values**: Enter the luminous intensity (in candelas) and the area (in square meters) into the designated fields.
-2. **Calculate**: Click the "Calculate" button to obtain the luminance in cd/m².
-3. **Interpret Results**: Review the results to understand the brightness of the surface in question.
+1. **Enter the Value**: Type the number you wish to convert in cd/m².
+2. **Select the Unit**: Choose the unit you want to convert to, such as nits or stilb. For lux, you also need the reflectance of the surface.
+3. **Read the Result**: The converted value appears while you type.
 
 ### Best Practices
 - **Accurate Measurements**: Ensure that the luminous intensity and area measurements are accurate for reliable results.
@@ -43,13 +47,13 @@ To use the Candela per Square Meter tool effectively, follow these steps:
    - The candela measures luminous intensity, while candela per square meter measures luminance, which considers the area from which the light is emitted.
 
 2. **How do I convert cd/m² to other luminance units?**
-   - You can use conversion factors to translate cd/m² into other units like foot-lamberts or nits, depending on your needs.
+   - The value in nits is the same. Divide by 10,000 to get stilb, or by 3.426 to get foot-lamberts.
 
 3. **Why is luminance important in display technology?**
    - Luminance is crucial for determining how bright a display appears, impacting user experience in terms of visibility and comfort.
 
 4. **What are typical luminance values for indoor lighting?**
-   - Indoor lighting typically ranges from 100 to 1000 cd/m², depending on the purpose of the space (e.g., offices, homes, or galleries).
+   - Room lighting is usually given in lux, not in cd/m². In an office with 500 lux, white paper has a luminance of about 130 cd/m². A computer screen is often set to 100 to 300 cd/m².
 
 5. **Can I use this tool for outdoor lighting calculations?**
    - Yes, the candela per square meter tool can be used for both indoor and outdoor lighting applications to assess brightness levels effectively.

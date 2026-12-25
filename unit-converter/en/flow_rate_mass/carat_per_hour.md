@@ -12,7 +12,9 @@ The term "carat" has its origins in the carob seeds that were historically used 
 ### Example Calculation
 To illustrate the use of the carat per hour unit, consider a scenario where a jeweler processes 500 carats of gemstones in a 5-hour workday. The calculation for the flow rate would be:
 
-\[ \text{Flow Rate (ct/h)} = \frac{\text{Total Carats}}{\text{Total Hours}} = \frac{500 \text{ ct}}{5 \text{ h}} = 100 \text{ ct/h} \]
+$$
+\text{Flow Rate (ct/h)} = \frac{\text{Total Carats}}{\text{Total Hours}} = \frac{500 \text{ ct}}{5 \text{ h}} = 100 \text{ ct/h}
+$$
 
 ### Use of the Units
 The carat per hour measurement is particularly beneficial for professionals in the jewelry industry, gemologists, and manufacturers who need to monitor and optimize their production processes. It allows for efficient tracking of material flow, ensuring that production goals are met while maintaining quality standards.

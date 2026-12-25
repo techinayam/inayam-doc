@@ -3,7 +3,7 @@
 The **Electronvolt per Elementary Charge (eV/e)** is a unit of electric potential energy, representing the amount of energy gained by a single elementary charge (like an electron) when it is accelerated through an electric potential difference of one volt. This tool is essential for physicists, engineers, and students who are working with concepts in quantum mechanics, particle physics, and electrical engineering.
 
 ### Definition
-An electronvolt (eV) is defined as the amount of kinetic energy gained by an electron when it is accelerated through an electric potential difference of one volt. The elementary charge (e) is the charge of a single proton or the negative of the charge of a single electron, approximately equal to \(1.602 \times 10^{-19}\) coulombs.
+An electronvolt (eV) is defined as the amount of kinetic energy gained by an electron when it is accelerated through an electric potential difference of one volt. The elementary charge (e) is the charge of a single proton or the negative of the charge of a single electron, approximately equal to $1.602 \times 10^{-19}$ coulombs.
 
 ### Standardization
 The electronvolt is a standard unit of energy in the International System of Units (SI) but is often used in fields such as atomic and particle physics. The relationship between eV and other energy units, such as joules (J), is crucial for accurate calculations and conversions.
@@ -14,8 +14,12 @@ The concept of the electronvolt emerged in the early 20th century as scientists 
 ### Example Calculation
 To illustrate the use of the electronvolt per elementary charge, consider an electron that is accelerated through a potential difference of 5 volts. The energy gained by the electron can be calculated as follows:
 
-\[ \text{Energy (in eV)} = \text{Voltage (in V)} \times \text{Charge (in e)} \]
-\[ \text{Energy} = 5 \, \text{V} \times 1 \, \text{e} = 5 \, \text{eV} \]
+$$
+\text{Energy (in eV)} = \text{Voltage (in V)} \times \text{Charge (in e)}
+$$
+$$
+\text{Energy} = 5 \, \text{V} \times 1 \, \text{e} = 5 \, \text{eV}
+$$
 
 ### Use of the Units
 The electronvolt is commonly used in various scientific fields, including:
@@ -37,7 +41,7 @@ To use the Electronvolt per Elementary Charge tool effectively:
 ### Frequently Asked Questions (FAQs)
 
 **1. What is the relationship between electronvolts and joules?**  
-The relationship is given by \(1 \, \text{eV} = 1.602 \times 10^{-19} \, \text{J}\). This conversion is essential for translating energy values in different contexts.
+The relationship is given by $1 \, \text{eV} = 1.602 \times 10^{-19} \, \text{J}$. This conversion is essential for translating energy values in different contexts.
 
 **2. How do I convert volts to electronvolts?**  
 To convert volts to electronvolts, multiply the voltage by the elementary charge (1 e). For example, 10 volts equals 10 eV.

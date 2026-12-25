@@ -12,9 +12,9 @@ The concept of electric potential has evolved significantly since the early days
 ### Example Calculation
 To illustrate the use of kilovolt per second, consider a scenario where the voltage of a power line increases from 5 kV to 15 kV in 5 seconds. The rate of change in voltage can be calculated as follows:
 
-\[
+$$
 \text{Rate of Change} = \frac{\text{Change in Voltage}}{\text{Time}} = \frac{15 \text{ kV} - 5 \text{ kV}}{5 \text{ s}} = \frac{10 \text{ kV}}{5 \text{ s}} = 2 \text{ kV/s}
-\]
+$$
 
 ### Use of the Units
 Kilovolt per second is widely used in various fields, including electrical engineering, telecommunications, and power systems. It helps professionals understand voltage fluctuations and their impact on system performance, ensuring safety and efficiency in electrical applications.

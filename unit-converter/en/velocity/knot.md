@@ -11,9 +11,13 @@ The term "knot" originates from the practice of measuring a ship's speed by coun
 
 ### Example Calculation
 To convert knots to kilometers per hour (km/h), you can use the following formula:
-\[ \text{Speed (km/h)} = \text{Speed (kn)} \times 1.852 \]
+$$
+\text{Speed (km/h)} = \text{Speed (kn)} \times 1.852
+$$
 For example, if a vessel is traveling at 20 knots:
-\[ 20 \text{ kn} \times 1.852 = 37.04 \text{ km/h} \]
+$$
+20 \text{ kn} \times 1.852 = 37.04 \text{ km/h}
+$$
 
 ### Use of the Units
 Knot is primarily used in maritime navigation, aviation, and meteorology. It allows for precise communication of speed, which is crucial for safety and efficiency in these fields. Understanding how to convert knots to other units, such as miles per hour or kilometers per hour, is essential for professionals and enthusiasts alike.

@@ -12,9 +12,9 @@ The concept of angular speed has evolved significantly since the early studies o
 ### Example Calculation
 To illustrate the use of the angular speed ratio, consider a wheel rotating at a speed of 300 degrees per second. To convert this to radians per second, use the conversion factor (1 radian = 57.2958 degrees):
 
-\[ 
-\text{Angular Speed (rad/s)} = \frac{300 \text{ degrees/sec}}{57.2958} \approx 5.24 \text{ rad/s} 
-\]
+$$
+\text{Angular Speed (rad/s)} = \frac{300 \text{ degrees/sec}}{57.2958} \approx 5.24 \text{ rad/s}
+$$
 
 ### Use of the Units
 The angular speed ratio is widely used in various applications, including:

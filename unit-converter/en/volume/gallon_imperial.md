@@ -11,9 +11,9 @@ The gallon has a rich history dating back to medieval England, where it was used
 
 ### Example Calculation
 To convert 5 gallons imperial to liters, you can use the following formula:
-\[ 
-5 \text{ gal} \times 4.54609 \text{ L/gal} = 22.73045 \text{ L} 
-\]
+$$
+5 \text{ gal} \times 4.54609 \text{ L/gal} = 22.73045 \text{ L}
+$$
 This calculation illustrates how the gallon imperial can be converted into liters, providing a clear understanding of volume in metric terms.
 
 ### Use of the Units
@@ -51,4 +51,4 @@ To interact with the Gallon Imperial Converter Tool, follow these simple steps:
 5. **What industries benefit from using the gallon imperial?**
    - Industries such as food and beverage, shipping, and pharmaceuticals benefit from the precise volume measurements provided by the gallon imperial.
 
-By utilizing the Gallon Imperial Converter Tool, users can easily navigate the complexities of volume measurements, ensuring accuracy and efficiency in their tasks. This tool not only enhances user experience but also contributes to improved Google search rankings through optimized content and relevant keywords.
+By utilizing the Gallon Imperial Converter Tool, users can easily navigate the complexities of volume measurements, ensuring accuracy and efficiency in their tasks.

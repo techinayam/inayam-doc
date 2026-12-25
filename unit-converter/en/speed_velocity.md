@@ -18,9 +18,9 @@ The **Speed & Velocity Unit Converter** is an essential physics and transport to
 
 ### Key Speed Unit Converters in this Category
 Explore detailed guides and instant conversion calculators for all speed metrics:
-- [Kilometer per Hour (km/h) Converter](https://www.inayam.co/unit-converter/speed_velocity/kilometer_per_hour) – Convert km/h to mph and m/s.
-- [Mile per Hour (mph) Converter](https://www.inayam.co/unit-converter/speed_velocity/mile_per_hour) – Convert mph to km/h and m/s.
-- [Meter per Second (m/s) Converter](https://www.inayam.co/unit-converter/speed_velocity/meter_per_second) – Convert m/s to km/h and mph.
+- [Kilometer per Hour (km/h) Converter](https://www.inayam.co/unit-converter/speed_velocity/kilometer_per_hour-to-mile_per_hour) – Convert km/h to mph and m/s.
+- [Mile per Hour (mph) Converter](https://www.inayam.co/unit-converter/speed_velocity/mile_per_hour-to-kilometer_per_hour) – Convert mph to km/h and m/s.
+- [Meter per Second (m/s) Converter](https://www.inayam.co/unit-converter/speed_velocity/meter_per_second-to-kilometer_per_hour) – Convert m/s to km/h and mph.
 
 ---
 
