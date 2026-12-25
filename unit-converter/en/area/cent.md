@@ -1,52 +1,64 @@
-## Cent (c) - Area Measurement Tool
+## Cent: land area unit in South India
 
-### Definition
-The cent is a unit of area commonly used in land measurement, particularly in South Asia. One cent is equivalent to 40.47 square meters or approximately 0.004047 hectares. This unit is especially useful for real estate professionals, land surveyors, and agriculturalists who need to measure plots of land accurately.
+A **cent** is a unit of land area equal to **one hundredth of an acre**. One cent is exactly **435.6 square feet**, or about **40.4686 square meters**. It is common for house plots in Kerala, Tamil Nadu, Karnataka and Andhra Pradesh.
 
-### Standardization
-The cent is not part of the International System of Units (SI) but is widely recognized in various regions. It is essential to understand that while the cent is commonly used in certain countries, other regions may prefer different units such as acres or hectares for land measurement.
+### Cent conversion table
 
-### History and Evolution
-The term "cent" is derived from the Latin word "centum," meaning one hundred. Historically, the cent was used to represent one-hundredth of an acre, which has evolved into its current usage in land measurement. Over the years, the cent has become a standard unit in several countries, particularly in India, Sri Lanka, and Bangladesh.
+| Cents | Square feet (sq ft) | Square meters (m²) | Square yards (sq yd) | Acres (ac) |
+| ---: | ---: | ---: | ---: | ---: |
+| 1 | 435.6 | 40.4686 | 48.4 | 0.01 |
+| 3 | 1,306.8 | 121.406 | 145.2 | 0.03 |
+| 5 | 2,178 | 202.343 | 242 | 0.05 |
+| 10 | 4,356 | 404.686 | 484 | 0.1 |
+| 25 | 10,890 | 1,011.71 | 1,210 | 0.25 |
+| 50 | 21,780 | 2,023.43 | 2,420 | 0.5 |
+| 100 | 43,560 | 4,046.86 | 4,840 | 1 |
 
-### Example Calculation
-To convert cent to square meters, you can use the following formula:
-1 cent = 40.47 square meters
+### How to convert cents
 
-For instance, if you have a plot of land measuring 5 cents, the area in square meters would be:
-5 cents × 40.47 m²/cent = 202.35 m²
+- **Cents to square feet:** multiply by 435.6
+- **Cents to square meters:** multiply by 40.4686
+- **Cents to acres:** divide by 100
+- **Square feet to cents:** divide by 435.6
 
-### Use of the Units
-The cent is primarily used in real estate and agriculture to measure land parcels. It provides a practical way for buyers, sellers, and landowners to communicate and understand land sizes effectively. 
+**Example:** a plot of 5 cents in square feet and square meters:
 
-### Usage Guide
-To use the cent area measurement tool on our website, follow these simple steps:
-1. Navigate to the [Cent Area Converter](https://www.inayam.co/unit-converter/area).
-2. Enter the area measurement you wish to convert in the designated input field.
-3. Select the unit you are converting from and the unit you are converting to.
-4. Click on the "Convert" button to see the result instantly.
+$$
+5 \text{ cents} \times 435.6 \text{ sq ft/cent} = 2{,}178 \text{ sq ft}
+$$
 
-### Best Practices for Optimal Usage
-- **Double-check Input Values:** Ensure that the values you enter are accurate to avoid conversion errors.
-- **Understand Context:** Familiarize yourself with the context in which you are using the cent, as it may vary by region.
-- **Use for Comparisons:** Utilize the cent to compare different land parcels effectively, especially when dealing with real estate transactions.
-- **Stay Updated:** Keep abreast of any changes in measurement standards or practices in your region.
+$$
+5 \text{ cents} \times 40.4686 \text{ m}^2/\text{cent} \approx 202.34 \text{ m}^2
+$$
 
-### Frequently Asked Questions (FAQs)
+### Cent and other Indian land units
 
-1. **How many square meters are in one cent?**
-   - One cent is equivalent to 40.47 square meters.
+- **1 ground** = 5.50964 cents (2,400 sq ft)
+- **1 gunta** = 2.5 cents (1,089 sq ft)
+- **1 hectare** = 247.105 cents
 
-2. **Can I convert cents to acres using this tool?**
-   - Yes, you can easily convert cents to acres by selecting the appropriate units in the converter.
+### Where the name comes from
 
-3. **What is the historical significance of the cent?**
-   - The cent has its origins in the Latin word for one hundred and was historically used to represent one-hundredth of an acre.
+*Centum* is Latin for one hundred, and a cent is one part in a hundred of an acre. The same size is called a **decimal** in West Bengal and Bangladesh.
 
-4. **Is the cent a widely recognized unit of measurement?**
-   - While the cent is commonly used in South Asia, it may not be recognized in other regions where different units like hectares or acres are preferred.
+### Frequently asked questions
 
-5. **How can I ensure accurate conversions when using the tool?**
-   - Always double-check your input values and familiarize yourself with the units you are converting to and from for the best results.
+#### How many square feet are in 3 cents?
+3 cents are 1,306.8 square feet, or about 121.406 m².
 
-By utilizing our cent area measurement tool, you can streamline your land measurement processes, enhance your understanding of area conversions, and make informed decisions in real estate and agriculture. Visit our [Cent Area Converter](https://www.inayam.co/unit-converter/area) today to experience seamless conversions and improve your land measurement accuracy!
+#### How many cents make one acre?
+Exactly 100 cents.
+
+#### How many square millimeters are in one cent?
+One cent is about 40,468,564 mm². Land is not measured in mm², but some drawings use it.
+
+#### Is a cent an official metric unit?
+No. In sale deeds the area is often also written in square meters or hectares, so compare both numbers.
+
+### Related area converters
+
+- [Cent to square foot](https://www.inayam.co/unit-converter/area/cent-to-square_foot)
+- [Cent to square meter](https://www.inayam.co/unit-converter/area/cent-to-square_meter)
+- [Cent to ground](https://www.inayam.co/unit-converter/area/cent-to-ground)
+- [Cent to acre](https://www.inayam.co/unit-converter/area/cent-to-acre)
+- [Square millimeter to cent](https://www.inayam.co/unit-converter/area/square_millimeter-to-cent)

@@ -1,50 +1,58 @@
-## Understanding Square Centimeters (cm²)
+## Square centimeter (cm²): size, conversions and examples
 
-### Definition
-A square centimeter (cm²) is a metric unit of area measurement that represents the area of a square with sides measuring one centimeter each. It is commonly used in various fields such as science, engineering, and everyday life to quantify small areas. 
+A **square centimeter** (symbol **cm²**) is the area of a square with sides of one centimeter. There are exactly **10,000 square centimeters in one square meter**, and one square inch is exactly 6.4516 cm². It is about the size of a fingernail.
 
-### Standardization
-The square centimeter is part of the International System of Units (SI), which standardizes measurements across the globe. This ensures that when you measure an area in square centimeters, it is universally understood, facilitating communication and data sharing in scientific and technical contexts.
+### Square centimeter conversion table
 
-### History and Evolution
-The metric system, including the square centimeter, was developed in France during the late 18th century. It aimed to create a decimal-based system that would simplify calculations and standardize measurements. Over the years, the square centimeter has become a fundamental unit in various applications, from measuring paper sizes to determining the area of small objects.
+| Square centimeters (cm²) | Square millimeters (mm²) | Square inches (sq in) | Square feet (sq ft) | Square meters (m²) |
+| ---: | ---: | ---: | ---: | ---: |
+| 1 | 100 | 0.155 | 0.00107639 | 0.0001 |
+| 10 | 1,000 | 1.55 | 0.0107639 | 0.001 |
+| 50 | 5,000 | 7.75002 | 0.0538196 | 0.005 |
+| 100 | 10,000 | 15.5 | 0.107639 | 0.01 |
+| 500 | 50,000 | 77.5002 | 0.538196 | 0.05 |
+| 1,000 | 100,000 | 155 | 1.07639 | 0.1 |
+| 10,000 | 1,000,000 | 1,550 | 10.7639 | 1 |
 
-### Example Calculation
-To calculate the area of a rectangle in square centimeters, you can use the formula:
-\[ \text{Area (cm²)} = \text{Length (cm)} \times \text{Width (cm)} \]
+### How to convert square centimeters
 
-For example, if a rectangle measures 5 cm in length and 3 cm in width, the area would be:
-\[ 5 \, \text{cm} \times 3 \, \text{cm} = 15 \, \text{cm²} \]
+- **cm² to m²:** divide by 10,000
+- **cm² to mm²:** multiply by 100
+- **cm² to square inches:** divide by 6.4516
+- **cm² to square feet:** divide by 929.0304
 
-### Use of the Units
-Square centimeters are particularly useful in fields that require precise measurements of small areas, such as architecture, interior design, and biology. They are also commonly used in educational settings to teach students about area calculations.
+**Example:** a photo of 15 cm × 10 cm in square inches:
 
-### Usage Guide
-To effectively use the square centimeter area converter tool available at [Inayam](https://www.inayam.co/unit-converter/area), follow these steps:
-1. **Input your measurements**: Enter the length and width of the area you wish to calculate in centimeters.
-2. **Select the conversion option**: If you need to convert to another unit of area, choose the desired unit from the dropdown menu.
-3. **Click on ‘Calculate’**: The tool will provide you with the area in square centimeters and any other selected units.
+$$
+15 \text{ cm} \times 10 \text{ cm} = 150 \text{ cm}^2
+$$
 
-### Best Practices for Optimal Usage
-- **Double-check your measurements**: Ensure that the dimensions you input are accurate to avoid calculation errors.
-- **Familiarize yourself with unit conversions**: Understanding how square centimeters relate to other area units (like square meters or square inches) can help you make better use of the tool.
-- **Utilize the tool for practical applications**: Whether you’re measuring a room, a piece of land, or an object, applying the square centimeter measurement in real-life scenarios can enhance your understanding of area.
+$$
+150 \text{ cm}^2 \div 6.4516 \approx 23.25 \text{ sq in}
+$$
 
-### Frequently Asked Questions (FAQs)
+### Areas you know in cm²
 
-1. **What is a square centimeter?**
-   A square centimeter (cm²) is a unit of area measurement representing a square with sides of one centimeter.
+- **Bank card:** about 46 cm²
+- **A4 sheet of paper:** about 624 cm² (21 cm × 29.7 cm)
+- **Circle with a radius of 2 cm:** π × 2 × 2 = about 12.57 cm²
 
-2. **How do I convert square centimeters to square meters?**
-   To convert square centimeters to square meters, divide the area in cm² by 10,000, as there are 10,000 square centimeters in a square meter.
+Square centimeters are used for small surfaces: paper, labels, skin area in medicine and pressure on small parts.
 
-3. **Can I use square centimeters for larger areas?**
-   While square centimeters are ideal for small areas, for larger areas, it is more practical to use square meters or hectares.
+### Frequently asked questions
 
-4. **How do I calculate the area of a circle in square centimeters?**
-   Use the formula: Area (cm²) = π × (radius in cm)². For example, if the radius is 2 cm, the area would be approximately 12.57 cm².
+#### Why is 1 m² equal to 10,000 cm² and not 100?
+One meter is 100 cm on each side. The area is 100 cm × 100 cm = 10,000 cm².
 
-5. **What are some common applications of square centimeters?**
-   Square centimeters are commonly used in fields such as architecture, biology, and education for measuring small areas, such as paper sizes or the surface area of small objects.
+#### How many square centimeters are in a square foot?
+Exactly 929.0304 cm².
 
-By utilizing the square centimeter tool effectively, you can enhance your understanding of area measurements and improve your calculations for various applications. For more information and to access the tool, visit [Inayam](https://www.inayam.co/unit-converter/area).
+#### Can I convert centimeters to square centimeters?
+Not directly. Centimeters measure length. Multiply two sides in centimeters to get cm².
+
+### Related area converters
+
+- [Square centimeter to square meter](https://www.inayam.co/unit-converter/area/square_centimeter-to-square_meter)
+- [Square centimeter to square inch](https://www.inayam.co/unit-converter/area/square_centimeter-to-square_inch)
+- [Square centimeter to square foot](https://www.inayam.co/unit-converter/area/square_centimeter-to-square_foot)
+- [Square centimeter to square millimeter](https://www.inayam.co/unit-converter/area/square_centimeter-to-square_millimeter)

@@ -1,69 +1,61 @@
-## Area Conversion Tool
+## Area units explained: metric, US and Indian units
 
-### Definition
-The Area Conversion Tool is designed to facilitate the conversion of various units of area measurement. Whether you need to convert square meters to acres or square kilometers to square feet, this tool provides a seamless experience for all your area conversion needs. The base unit for this tool is the square meter (🟦), which serves as the standard measurement for area in the metric system.
+**Area** is the size of a flat surface. The standard unit is the **square meter (m²)**: a square with sides of one meter. Other units exist because a phone screen, a house and a country need very different numbers.
 
-### Standardization
-Standardization in area measurement is crucial for consistency and accuracy. The Area Conversion Tool adheres to internationally recognized units, including square meters, square kilometers, hectares, acres, and more. This ensures that users can trust the conversions provided, whether for personal projects, academic purposes, or professional applications.
+### Area units compared
 
-### History and Evolution
-The concept of measuring area dates back to ancient civilizations, where land was measured for agricultural purposes. Over time, various units have evolved, influenced by regional practices and advancements in measurement techniques. The metric system, introduced in the late 18th century, standardized area measurements, making conversions easier and more reliable. Today, the Area Conversion Tool reflects this evolution, providing users with a modern solution for their area measurement needs.
+| Unit | Equal to | Typical use |
+| --- | --- | --- |
+| Square millimeter (mm²) | 0.000001 m² | Wire sizes |
+| Square centimeter (cm²) | 0.0001 m² | Small objects, paper |
+| Square inch (sq in) | 6.4516 cm² | Screens, prints, packaging |
+| Square foot (sq ft) | 0.092903 m² | Homes and rooms |
+| Square yard (sq yd) | 9 sq ft | Plots in North India, carpet |
+| Cent | 435.6 sq ft | House plots in South India |
+| Are (a) | 100 m² | Gardens and small plots |
+| Ground | 2,400 sq ft | House plots in Tamil Nadu |
+| Acre (ac) | 43,560 sq ft | Land and farms |
+| Hectare (ha) | 10,000 m² | Farms and forests |
+| Square kilometer (km²) | 1,000,000 m² | Cities and countries |
+| Square mile (sq mi) | 640 acres | Cities and counties in the US and UK |
 
-### Example Calculation
-To illustrate how the Area Conversion Tool works, consider the following example: 
-If you have a plot of land measuring 1000 square meters and want to convert it to acres, simply input "1000" in the square meter field and select "acres" as your desired unit. The tool will instantly provide the equivalent area in acres, which is approximately 0.2471 acres.
+### How to find an area
 
-### Use of the Units
-Understanding the various units of area is essential for accurate conversions. Here are some common units and their applications:
-- **Square Meter (m²)**: The standard unit for area in the metric system, commonly used in construction and real estate.
-- **Hectare (ha)**: Primarily used in agriculture, one hectare equals 10,000 square meters.
-- **Acre**: Widely used in the United States and the UK, one acre equals approximately 4046.86 square meters.
-- **Square Foot (ft²)**: Commonly used in real estate, especially in the US, for measuring floor space.
+- **Rectangle:** length × width
+- **Triangle:** base × height ÷ 2
+- **Circle:** π × radius × radius
 
-### Usage Guide
-Using the Area Conversion Tool is straightforward:
-1. Navigate to the [Area Conversion Tool](https://www.inayam.co/unit-converter/area).
-2. Select the unit you wish to convert from (e.g., square meters).
-3. Enter the value you want to convert.
-4. Choose the unit you want to convert to (e.g., acres).
-5. Click on the "Convert" button to see the result instantly.
+Measure all sides in the same unit first.
 
-### Best Practices for Optimal Usage
-- **Double-Check Units**: Always ensure you are selecting the correct units for conversion to avoid errors.
-- **Use Decimal Values**: For more precise calculations, input decimal values where applicable.
-- **Refer to Unit Definitions**: Familiarize yourself with different area units to enhance your understanding of the conversions.
-- **Utilize for Planning**: Use the tool for planning land use, gardening, construction, and real estate assessments.
+**Example:** a room of 5 m × 4 m in square meters and square feet:
 
-### Frequently Asked Questions (FAQ)
+$$
+5 \text{ m} \times 4 \text{ m} = 20 \text{ m}^2
+$$
 
-1. **What is the base unit for area measurement?**
-   - The base unit for area measurement in this tool is the square meter (m²).
+$$
+20 \text{ m}^2 \times 10.7639 \text{ sq ft/m}^2 \approx 215.28 \text{ sq ft}
+$$
 
-2. **How do I convert square meters to acres?**
-   - Input the value in square meters, select acres as the target unit, and click "Convert."
+### A common mistake with area units
 
-3. **Can I convert between metric and imperial units?**
-   - Yes, the Area Conversion Tool supports conversions between metric (e.g., square meters) and imperial units (e.g., acres, square feet).
+Area units grow with the square of the length. One meter is 100 centimeters, but one square meter is 100 × 100 = 10,000 square centimeters. In the same way, one square yard is 9 square feet, not 3.
 
-4. **What is a hectare?**
-   - A hectare is a metric unit of area equal to 10,000 square meters, commonly used in agriculture.
+### Frequently asked questions
 
-5. **Is the Area Conversion Tool free to use?**
-   - Yes, the Area Conversion Tool is completely free and accessible to all users.
+#### What is the difference between an acre and a hectare?
+A hectare is metric and equals 10,000 m². An acre equals about 4,046.86 m², so one hectare is about 2.47105 acres.
 
-6. **What if I enter an invalid value?**
-   - The tool will prompt you to enter a valid numerical value for conversion.
+#### How do I convert square feet to square meters?
+Multiply the square feet by 0.09290304. For example, 1,000 sq ft is about 92.903 m².
 
-7. **Can I convert large areas, like square miles?**
-   - Yes, the tool supports conversions for various units, including square miles.
+#### Can I convert square meters to meters?
+No. A meter measures length and a square meter measures a surface. You need the other side of the surface to get a length.
 
-8. **Is there a limit to the number of conversions I can perform?**
-   - No, you can perform as many conversions as you need without any limitations.
+### Popular area converters
 
-9. **How accurate are the conversions?**
-   - The conversions are highly accurate, adhering to standard measurement practices.
-
-10. **Can I use this tool for educational purposes?**
-    - Absolutely! The Area Conversion Tool is an excellent resource for students and educators alike.
-
-By utilizing the Area Conversion Tool, users can easily navigate the complexities of area measurement, ensuring accuracy and efficiency in their projects. Whether for personal or professional use, this tool is an invaluable resource for anyone dealing with area conversions.
+- [Square meter to square foot](https://www.inayam.co/unit-converter/area/square_meter-to-square_foot)
+- [Acre to hectare](https://www.inayam.co/unit-converter/area/acre-to-hectare)
+- [Square foot to square meter](https://www.inayam.co/unit-converter/area/square_foot-to-square_meter)
+- [Hectare to acre](https://www.inayam.co/unit-converter/area/hectare-to-acre)
+- [Cent to square foot](https://www.inayam.co/unit-converter/area/cent-to-square_foot)

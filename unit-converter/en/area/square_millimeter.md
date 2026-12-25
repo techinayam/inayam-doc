@@ -1,56 +1,55 @@
-## Tool Description: Square Millimeter (mm²) Converter
+## Square millimeter (mm²): size, conversions and examples
 
-The Square Millimeter (mm²) is a unit of area measurement commonly used in various fields, including engineering, architecture, and manufacturing. This tool allows users to convert square millimeters to other area units, providing a seamless experience for those needing precise area calculations.
+A **square millimeter** (symbol **mm²**) is the area of a square with sides of one millimeter. There are exactly **100 mm² in one cm²** and **1,000,000 mm² in one m²**. It is best known as the size of electrical wires.
 
-### Definition
-A square millimeter (mm²) is defined as the area of a square with sides measuring one millimeter in length. It is a metric unit of area that is widely utilized in scientific and technical applications.
+### Square millimeter conversion table
 
-### Standardization
-The square millimeter is part of the International System of Units (SI). It is standardized and recognized globally, ensuring consistency in measurements across different regions and industries.
+| Square millimeters (mm²) | Square centimeters (cm²) | Square inches (sq in) | Square meters (m²) | Cents |
+| ---: | ---: | ---: | ---: | ---: |
+| 1 | 0.01 | 0.00155 | 10⁻⁶ | 2.4711 × 10⁻⁸ |
+| 10 | 0.1 | 0.0155 | 10⁻⁵ | 2.4711 × 10⁻⁷ |
+| 100 | 1 | 0.155 | 0.0001 | 2.4711 × 10⁻⁶ |
+| 1,000 | 10 | 1.55 | 0.001 | 2.4711 × 10⁻⁵ |
+| 10,000 | 100 | 15.5 | 0.01 | 0.000247105 |
+| 1,000,000 | 10,000 | 1,550 | 1 | 0.0247105 |
 
-### History and Evolution
-The concept of area measurement has evolved over centuries, with the metric system being established in the late 18th century. The square millimeter emerged as a practical unit for small-scale measurements, especially in fields that require high precision, such as electronics and material science.
+### How to convert square millimeters
 
-### Example Calculation
-To illustrate the use of the square millimeter, consider a square with a side length of 10 mm. The area can be calculated as follows:
-\[ 
-\text{Area} = \text{side} \times \text{side} = 10 \, \text{mm} \times 10 \, \text{mm} = 100 \, \text{mm}² 
-\]
+- **mm² to cm²:** divide by 100
+- **mm² to m²:** divide by 1,000,000
+- **mm² to square inches:** divide by 645.16
+- **mm² to cents (land):** divide by 40,468,564
 
-### Use of the Units
-Square millimeters are commonly used in various applications, including:
-- **Engineering**: For calculating cross-sectional areas of wires and components.
-- **Architecture**: To determine the area of small spaces or materials.
-- **Manufacturing**: In quality control processes where precise measurements are crucial.
+**Example:** a metal plate of 80 mm × 50 mm in square centimeters and square inches:
 
-### Usage Guide
-To effectively use the Square Millimeter Converter tool, follow these steps:
-1. **Input Value**: Enter the area measurement in square millimeters (mm²) that you wish to convert.
-2. **Select Target Unit**: Choose the desired unit for conversion from the dropdown menu (e.g., square meters, square centimeters).
-3. **Convert**: Click the "Convert" button to see the equivalent area in the selected unit.
-4. **Review Results**: The converted value will be displayed instantly for your reference.
+$$
+80 \text{ mm} \times 50 \text{ mm} = 4{,}000 \text{ mm}^2 = 40 \text{ cm}^2
+$$
 
-### Best Practices for Optimal Usage
-- **Double-Check Inputs**: Ensure that the value entered is accurate to avoid conversion errors.
-- **Understand Units**: Familiarize yourself with different area units to make informed conversions.
-- **Use for Precision**: Utilize the tool for applications requiring high precision, such as engineering and design projects.
-- **Bookmark the Tool**: Save the link for quick access in future projects or calculations.
+$$
+4{,}000 \text{ mm}^2 \div 645.16 \approx 6.2 \text{ sq in}
+$$
 
-### Frequently Asked Questions (FAQs)
+### Wire size in mm²
 
-1. **What is the conversion of 100 square millimeters to square centimeters?**
-   - To convert 100 mm² to cm², divide by 100. Thus, 100 mm² equals 1 cm².
+Cables are sold by the cross section of the copper, for example 1.5 mm², 2.5 mm² or 4 mm². To find it from the wire diameter, use π × (diameter ÷ 2)². A solid wire with a diameter of 1.78 mm has about 2.5 mm².
 
-2. **How many square millimeters are in a square meter?**
-   - There are 1,000,000 square millimeters in a square meter (1 m² = 1,000,000 mm²).
+A thicker wire can carry more current. Ask an electrician which size your circuit needs.
 
-3. **Can I convert square millimeters to square inches using this tool?**
-   - Yes, the Square Millimeter Converter allows conversions to various area units, including square inches.
+### Frequently asked questions
 
-4. **What is the significance of using square millimeters in engineering?**
-   - Square millimeters provide precise measurements for small components, ensuring accuracy in design and manufacturing.
+#### Is a 2.5 mm² wire 2.5 mm thick?
+No. The number is the area of the copper, not the diameter. A solid 2.5 mm² wire is about 1.78 mm thick.
 
-5. **Is there a way to convert multiple values at once?**
-   - Currently, the tool allows for one conversion at a time. For multiple conversions, you may need to repeat the process for each value.
+#### How many square millimeters are in one cent of land?
+One cent is about 40,468,564 mm², because a cent is 435.6 square feet.
 
-For more information and to access the Square Millimeter Converter, visit [Inayam's Area Converter Tool](https://www.inayam.co/unit-converter/area). This tool is designed to enhance your area measurement experience, ensuring accuracy and efficiency in your calculations.
+#### Why is 1 cm² equal to 100 mm² and not 10?
+Each side is 10 mm long, and 10 × 10 = 100.
+
+### Related area converters
+
+- [Square millimeter to square centimeter](https://www.inayam.co/unit-converter/area/square_millimeter-to-square_centimeter)
+- [Square millimeter to square inch](https://www.inayam.co/unit-converter/area/square_millimeter-to-square_inch)
+- [Square millimeter to square meter](https://www.inayam.co/unit-converter/area/square_millimeter-to-square_meter)
+- [Square millimeter to cent](https://www.inayam.co/unit-converter/area/square_millimeter-to-cent)
