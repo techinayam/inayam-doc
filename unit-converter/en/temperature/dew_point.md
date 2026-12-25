@@ -12,9 +12,9 @@ The concept of dew point has been utilized for centuries, with early meteorologi
 ### Example Calculation
 To calculate the dew point, you can use the following formula:
 
-\[ 
-Dew Point (°C) = T - \left(\frac{100 - RH}{5}\right) 
-\]
+$$
+Dew Point (°C) = T - \left(\frac{100 - RH}{5}\right)
+$$
 
 Where:
 - T = Current temperature in °C
@@ -22,9 +22,9 @@ Where:
 
 For instance, if the temperature is 25°C and the relative humidity is 60%, the dew point would be:
 
-\[ 
-Dew Point = 25 - \left(\frac{100 - 60}{5}\right) = 25 - 8 = 17°C 
-\]
+$$
+Dew Point = 25 - \left(\frac{100 - 60}{5}\right) = 25 - 8 = 17°C
+$$
 
 ### Use of the Units
 Understanding dew point is vital for various applications, including weather forecasting, agriculture, and HVAC system design. It helps in assessing comfort levels, predicting condensation, and ensuring optimal conditions for various processes.

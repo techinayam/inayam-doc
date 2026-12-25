@@ -9,7 +9,7 @@ Under US customary standards, **1 US Cup** equals **8 US fluid ounces**, **16 US
 
 ### Quick Cup Volume Conversion Reference Table
 
-Search engines frequently feature culinary volume reference tables in search snippets:
+Use this table for quick conversions:
 
 | Cups | Milliliters (mL) | US Fluid Ounces (fl oz) | US Tablespoons (tbsp) | US Teaspoons (tsp) | Liters (L) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -40,10 +40,10 @@ $$\text{Volume (mL)} = 2.5 \text{ cups} \times 236.588 \text{ mL/cup} \approx 59
 
 ### Related Volume Unit Converters
 Convert culinary and liquid volume metrics:
-- [Milliliter (mL) Converter](https://www.inayam.co/unit-converter/volume/milliliter) – Convert milliliters to cups.
-- [Fluid Ounce (fl oz) Converter](https://www.inayam.co/unit-converter/volume/fluid_ounce) – Convert fluid ounces to cups.
-- [Tablespoon (tbsp) Converter](https://www.inayam.co/unit-converter/volume/tablespoon) – Convert tablespoons to cups.
-- [Teaspoon (tsp) Converter](https://www.inayam.co/unit-converter/volume/teaspoon) – Convert teaspoons to cups.
+- [Milliliter (mL) Converter](https://www.inayam.co/unit-converter/volume/milliliter-to-cup) – Convert milliliters to cups.
+- [Fluid Ounce (fl oz) Converter](https://www.inayam.co/unit-converter/volume/fluid_ounce-to-cup) – Convert fluid ounces to cups.
+- [Tablespoon (tbsp) Converter](https://www.inayam.co/unit-converter/volume/tablespoon-to-cup) – Convert tablespoons to cups.
+- [Teaspoon (tsp) Converter](https://www.inayam.co/unit-converter/volume/teaspoon-to-cup) – Convert teaspoons to cups.
 
 ---
 

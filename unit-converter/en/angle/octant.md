@@ -12,11 +12,15 @@ The concept of dividing a circle into sections dates back to ancient civilizatio
 ### Example Calculation
 To convert degrees to octants, you can use the following formula:
 
-\[ \text{Octants} = \frac{\text{Degrees}}{45} \]
+$$
+\text{Octants} = \frac{\text{Degrees}}{45}
+$$
 
 For example, if you have an angle of 90 degrees, the conversion to octants would be:
 
-\[ \text{Octants} = \frac{90}{45} = 2 \text{ octants} \]
+$$
+\text{Octants} = \frac{90}{45} = 2 \text{ octants}
+$$
 
 ### Use of the Units
 The octant is commonly used in fields such as:

@@ -11,7 +11,9 @@ The concept of molarity dates back to the early 20th century when chemists sough
 
 ### Example Calculation
 To illustrate how to use the mole per kilogram unit, consider a solution containing 0.5 moles of sodium chloride (NaCl) dissolved in 1 kilogram of water. The concentration of the solution can be expressed as:
-\[ \text{Concentration} = \frac{\text{Moles of solute}}{\text{Mass of solvent (kg)}} = \frac{0.5 \, \text{mol}}{1 \, \text{kg}} = 0.5 \, \text{mol/kg} \]
+$$
+\text{Concentration} = \frac{\text{Moles of solute}}{\text{Mass of solvent (kg)}} = \frac{0.5 \, \text{mol}}{1 \, \text{kg}} = 0.5 \, \text{mol/kg}
+$$
 
 ### Use of the Units
 Mole per kilogram is widely used in chemistry for preparing solutions, conducting titrations, and performing stoichiometric calculations. It is also essential in pharmacology for determining drug concentrations in biological systems and in environmental science for assessing pollutant concentrations in water and soil.

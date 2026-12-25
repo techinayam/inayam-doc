@@ -12,11 +12,15 @@ The concept of viscosity dates back to the early 18th century, with significant 
 ### Example Calculation
 To illustrate the use of square centimeter per second, consider a fluid with a dynamic viscosity of 0.89 mPa·s (millipascal-seconds) and a density of 1 g/cm³. The kinematic viscosity can be calculated using the formula:
 
-\[ \text{Kinematic Viscosity} (cm²/s) = \frac{\text{Dynamic Viscosity} (mPa·s)}{\text{Density} (g/cm³)} \]
+$$
+\text{Kinematic Viscosity} (cm²/s) = \frac{\text{Dynamic Viscosity} (mPa·s)}{\text{Density} (g/cm³)}
+$$
 
 Substituting the values:
 
-\[ \text{Kinematic Viscosity} = \frac{0.89}{1} = 0.89 \, cm²/s \]
+$$
+\text{Kinematic Viscosity} = \frac{0.89}{1} = 0.89 \, cm²/s
+$$
 
 ### Use of the Units
 Square centimeter per second is commonly used in various applications, including:

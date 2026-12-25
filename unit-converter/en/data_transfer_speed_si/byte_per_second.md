@@ -12,9 +12,13 @@ The concept of measuring data transfer rates has evolved alongside advancements 
 ### Example Calculation
 To illustrate the usage of the byte per second unit, consider a scenario where a file size is 500 megabytes (MB) and it takes 100 seconds to download. The calculation for the data transfer speed in Bps would be:
 
-\[ \text{Speed (Bps)} = \frac{\text{File Size (Bytes)}}{\text{Time (Seconds)}} \]
+$$
+\text{Speed (Bps)} = \frac{\text{File Size (Bytes)}}{\text{Time (Seconds)}}
+$$
 
-\[ \text{Speed (Bps)} = \frac{500 \times 1024 \times 1024 \text{ Bytes}}{100 \text{ Seconds}} = 5,242,880 \text{ Bps} \]
+$$
+\text{Speed (Bps)} = \frac{500 \times 1024 \times 1024 \text{ Bytes}}{100 \text{ Seconds}} = 5{,}242{,}880 \text{ Bps}
+$$
 
 ### Use of the Units
 The Bps unit is essential for various applications, including:
@@ -39,19 +43,13 @@ To use the Byte Per Second tool effectively, follow these steps:
 
 ### Frequently Asked Questions (FAQ)
 
-1. **What is 100 miles to km?**
-   The conversion of 100 miles to kilometers is approximately 160.934 kilometers.
+1. **Why do internet providers use bits and not bytes?**
+   - Network speed is traditionally counted in bits per second, while file size is counted in bytes. Divide the bits by 8 to get bytes.
 
-2. **How do I convert bar to pascal?**
-   To convert bar to pascal, multiply the value in bar by 100,000, as 1 bar equals 100,000 pascal.
+2. **How do I convert byte per second to bit per second?**
+   - Multiply by 8. For example, 5 B/s = 40 bps.
 
-3. **What is the formula for calculating date differences?**
-   The date difference can be calculated by subtracting one date from another, giving the total number of days between them.
-
-4. **How do I convert tonne to kg?**
-   To convert tonne to kilograms, multiply the value in tonnes by 1,000, since 1 tonne equals 1,000 kg.
-
-5. **What is the difference between milliampere and ampere?**
-   A milliampere (mA) is one-thousandth of an ampere (A). To convert mA to A, divide the milliampere value by 1,000.
+3. **How do I convert byte per second to kilobyte per second?**
+   - Divide by 1,000. For example, 5 B/s = 0.005 KB/s.
 
 By utilizing the Byte Per Second tool and following the guidelines provided, users can gain a better understanding of data transfer speeds and make informed decisions regarding their digital activities.

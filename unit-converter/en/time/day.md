@@ -9,7 +9,7 @@ Technically known as a **mean solar day**, it represents the average time period
 
 ### Quick Day Time Conversion Reference Table
 
-Search engines frequently feature time reference tables in search snippets:
+Use this table for quick conversions:
 
 | Days (d) | Hours (h) | Minutes (min) | Seconds (s) | Weeks (wk) | Years (yr) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -50,9 +50,9 @@ If a project construction deadline is **45 days**, convert the duration to hours
 
 ### Related Time Unit Converters
 Convert temporal metrics across standard SI units:
-- [Hour (h) Converter](https://www.inayam.co/unit-converter/time/hour) – Convert hours to days.
-- [Minute (min) Converter](https://www.inayam.co/unit-converter/time/minute) – Convert minutes to days.
-- [Second (s) Converter](https://www.inayam.co/unit-converter/time/second) – Convert seconds to days.
+- [Hour (h) Converter](https://www.inayam.co/unit-converter/time/hour-to-day) – Convert hours to days.
+- [Minute (min) Converter](https://www.inayam.co/unit-converter/time/minute-to-day) – Convert minutes to days.
+- [Second (s) Converter](https://www.inayam.co/unit-converter/time/second-to-day) – Convert seconds to days.
 
 ---
 

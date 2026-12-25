@@ -12,9 +12,13 @@ The concept of viscosity dates back to the early 18th century when scientists be
 ### Example Calculation
 To illustrate the use of mL/m²·s, consider a scenario where a fluid flows through a pipe. If the flow rate is measured at 200 mL over an area of 50 m² in one second, the kinematic viscosity can be calculated as follows:
 
-\[ \text{Kinematic Viscosity} = \frac{\text{Flow Rate (mL)}}{\text{Area (m²)} \times \text{Time (s)}} \]
+$$
+\text{Kinematic Viscosity} = \frac{\text{Flow Rate (mL)}}{\text{Area (m²)} \times \text{Time (s)}}
+$$
 
-\[ \text{Kinematic Viscosity} = \frac{200 \, \text{mL}}{50 \, \text{m²} \times 1 \, \text{s}} = 4 \, \text{mL/m²·s} \]
+$$
+\text{Kinematic Viscosity} = \frac{200 \, \text{mL}}{50 \, \text{m²} \times 1 \, \text{s}} = 4 \, \text{mL/m²·s}
+$$
 
 ### Use of the Units
 The mL/m²·s unit is primarily used in fluid dynamics to assess the behavior of liquids under various conditions. It is essential in industries such as oil and gas, chemical manufacturing, and environmental monitoring, where understanding fluid flow is critical.

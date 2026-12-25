@@ -11,11 +11,13 @@ The concept of the electrostatic unit dates back to the early studies of electri
 
 ### Example Calculation
 To illustrate the use of the electrostatic unit, consider two point charges, each with a charge of 1 esu, placed 1 cm apart. According to Coulomb's law, the force (F) between the charges can be calculated as:
-\[ F = \frac{k \cdot |q_1 \cdot q_2|}{r^2} \]
+$$
+F = \frac{k \cdot |q_1 \cdot q_2|}{r^2}
+$$
 Where:
-- \( k \) is the electrostatic constant,
-- \( q_1 \) and \( q_2 \) are the charges (1 esu each),
-- \( r \) is the distance between the charges (1 cm).
+- $k$ is the electrostatic constant,
+- $q_1$ and $q_2$ are the charges (1 esu each),
+- $r$ is the distance between the charges (1 cm).
 
 ### Use of the Units
 The electrostatic unit is particularly useful in theoretical calculations involving electric fields, forces, and potentials. It serves as a bridge between classical mechanics and electromagnetic theory, allowing scientists to explore the interactions between charged particles.

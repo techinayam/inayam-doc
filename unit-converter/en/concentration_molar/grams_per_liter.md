@@ -12,8 +12,12 @@ The concept of measuring concentration dates back to the early days of chemistry
 ### Example Calculation
 To illustrate how to convert a concentration from moles per liter (mol/L) to grams per liter (g/L), consider a solution of sodium chloride (NaCl) with a molarity of 1 mol/L. The molar mass of NaCl is approximately 58.44 g/mol. The calculation would be as follows:
 
-\[ \text{Concentration (g/L)} = \text{Molarity (mol/L)} \times \text{Molar Mass (g/mol)} \]
-\[ \text{Concentration (g/L)} = 1 \, \text{mol/L} \times 58.44 \, \text{g/mol} = 58.44 \, \text{g/L} \]
+$$
+\text{Concentration (g/L)} = \text{Molarity (mol/L)} \times \text{Molar Mass (g/mol)}
+$$
+$$
+\text{Concentration (g/L)} = 1 \, \text{mol/L} \times 58.44 \, \text{g/mol} = 58.44 \, \text{g/L}
+$$
 
 ### Use of the Units
 Grams per liter is commonly used in various applications, including:

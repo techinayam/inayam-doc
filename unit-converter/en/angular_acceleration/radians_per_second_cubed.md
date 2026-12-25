@@ -11,9 +11,13 @@ The concept of angular acceleration has evolved significantly since the early st
 
 ### Example Calculation
 To calculate angular acceleration, you can use the formula:
-\[ \text{Angular Acceleration} (\alpha) = \frac{\Delta \omega}{\Delta t} \]
-where \( \Delta \omega \) is the change in angular velocity (in rad/s) and \( \Delta t \) is the change in time (in seconds). For instance, if an object’s angular velocity increases from 2 rad/s to 6 rad/s in 2 seconds, the angular acceleration would be:
-\[ \alpha = \frac{6 \, \text{rad/s} - 2 \, \text{rad/s}}{2 \, \text{s}} = 2 \, \text{rad/s}^3 \]
+$$
+\text{Angular Acceleration} (\alpha) = \frac{\Delta \omega}{\Delta t}
+$$
+where $\Delta \omega$ is the change in angular velocity (in rad/s) and $\Delta t$ is the change in time (in seconds). For instance, if an object’s angular velocity increases from 2 rad/s to 6 rad/s in 2 seconds, the angular acceleration would be:
+$$
+\alpha = \frac{6 \, \text{rad/s} - 2 \, \text{rad/s}}{2 \, \text{s}} = 2 \, \text{rad/s}^3
+$$
 
 ### Use of the Units
 Radians per second cubed is widely used in fields such as mechanical engineering, aerospace, and robotics. It helps engineers and scientists analyze the performance of rotating systems, such as engines, turbines, and robotic arms, ensuring they operate efficiently and safely.

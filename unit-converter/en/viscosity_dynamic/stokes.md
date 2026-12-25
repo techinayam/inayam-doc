@@ -12,11 +12,15 @@ The term "Stokes" is named after the Irish mathematician and physicist George Ga
 ### Example Calculation
 To convert dynamic viscosity from centipoise (cP) to Stokes, you can use the following formula:
 
-\[ \text{St} = \frac{\text{cP}}{\text{Density (g/cm}^3\text{)}} \]
+$$
+\text{St} = \frac{\text{cP}}{\text{Density (g/cm}^3\text{)}}
+$$
 
 For example, if a fluid has a dynamic viscosity of 10 cP and a density of 0.8 g/cm³:
 
-\[ \text{St} = \frac{10 \text{ cP}}{0.8 \text{ g/cm}^3} = 12.5 \text{ St} \]
+$$
+\text{St} = \frac{10 \text{ cP}}{0.8 \text{ g/cm}^3} = 12.5 \text{ St}
+$$
 
 ### Use of the Units
 Stokes is widely used in industries such as petroleum, food processing, and pharmaceuticals, where understanding fluid viscosity is crucial for processes like mixing, pumping, and quality control. By converting viscosity measurements into Stokes, engineers and scientists can make informed decisions regarding fluid behavior in various applications.

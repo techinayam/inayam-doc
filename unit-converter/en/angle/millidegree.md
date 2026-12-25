@@ -11,9 +11,9 @@ The concept of measuring angles dates back to ancient civilizations, where degre
 
 ### Example Calculation
 To convert degrees to millidegrees, simply multiply the degree value by 1,000. For example, if you have an angle of 2 degrees, the calculation would be:
-\[ 
-2 \text{ degrees} \times 1,000 = 2,000 \text{ millidegrees} 
-\]
+$$
+2 \text{ degrees} \times 1{,}000 = 2{,}000 \text{ millidegrees}
+$$
 
 ### Use of the Units
 Millidegrees are particularly useful in applications requiring high precision, such as:

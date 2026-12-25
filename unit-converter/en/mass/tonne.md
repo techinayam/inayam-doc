@@ -43,10 +43,7 @@ To use the tonne unit converter tool effectively, follow these steps:
 3. **Is a tonne the same as a metric ton?**
    - Yes, a tonne and a metric ton are equivalent, both representing 1,000 kilograms.
 
-4. **How can I convert 100 miles to km using this tool?**
-   - While the tonne converter focuses on mass, you can find a separate tool for converting 100 miles to kilometers for distance measurements.
-
-5. **What is the historical significance of the tonne?**
+4. **What is the historical significance of the tonne?**
    - The tonne was established as part of the metric system in the late 18th century, promoting standardization in measurements globally.
 
 For more information and to access the tonne unit converter tool, visit [Inayam's Tonne Converter](https://www.inayam.co/unit-converter/mass). By utilizing this tool, you can ensure accurate conversions and enhance your understanding of mass measurements in various applications.

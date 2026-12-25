@@ -12,11 +12,15 @@ The concept of volume percent has its roots in the early studies of solutions an
 ### Example Calculation
 To calculate volume percent, use the following formula:
 
-\[ \text{Volume Percent} = \left( \frac{\text{Volume of Solute}}{\text{Total Volume of Solution}} \right) \times 100 \]
+$$
+\text{Volume Percent} = \left( \frac{\text{Volume of Solute}}{\text{Total Volume of Solution}} \right) \times 100
+$$
 
 For example, if you have 20 mL of ethanol in a 100 mL solution, the volume percent of ethanol would be:
 
-\[ \text{Volume Percent} = \left( \frac{20 \, \text{mL}}{100 \, \text{mL}} \right) \times 100 = 20\% \]
+$$
+\text{Volume Percent} = \left( \frac{20 \, \text{mL}}{100 \, \text{mL}} \right) \times 100 = 20\%
+$$
 
 ### Use of the Units
 Volume percent is commonly used in various fields, including chemistry, pharmaceuticals, and food science. It helps in determining the concentration of active ingredients in products, ensuring safety and efficacy.

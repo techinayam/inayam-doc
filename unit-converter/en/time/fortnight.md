@@ -11,9 +11,9 @@ The concept of measuring time in fortnights dates back to ancient societies that
 
 ### Example Calculation
 To convert weeks into fortnights, simply divide the number of weeks by 2. For instance, if you have 6 weeks, the calculation would be:
-\[ 
-6 \text{ weeks} \div 2 = 3 \text{ fortnights} 
-\]
+$$
+6 \text{ weeks} \div 2 = 3 \text{ fortnights}
+$$
 
 ### Use of the Units
 Fortnights are particularly useful in contexts where bi-weekly schedules are common, such as payroll cycles, rental agreements, and project timelines. They provide a clear and concise way to communicate timeframes.

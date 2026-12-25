@@ -12,11 +12,15 @@ The concept of electric fields and their measurement has evolved significantly s
 ### Example Calculation
 To illustrate how to use the ampere per meter, consider a scenario where an electric field strength of 10 A/m is applied across a conductor. If the conductor has a length of 2 meters, the total current flowing through it can be calculated using the formula:
 
-\[ \text{Current (I)} = \text{Electric Field (E)} \times \text{Length (L)} \]
+$$
+\text{Current (I)} = \text{Electric Field (E)} \times \text{Length (L)}
+$$
 
 Thus, 
 
-\[ I = 10 \, \text{A/m} \times 2 \, \text{m} = 20 \, \text{A} \]
+$$
+I = 10 \, \text{A/m} \times 2 \, \text{m} = 20 \, \text{A}
+$$
 
 This calculation demonstrates the relationship between electric field strength, length, and current.
 

@@ -12,9 +12,13 @@ The concept of measuring concentration dates back to the early days of chemistry
 ### Example Calculation
 To illustrate how to use the grams per milliliter unit, consider a solution containing 10 grams of salt dissolved in 100 milliliters of water. The concentration can be calculated as follows:
 
-\[ \text{Concentration (g/mL)} = \frac{\text{Mass of solute (g)}}{\text{Volume of solution (mL)}} \]
+$$
+\text{Concentration (g/mL)} = \frac{\text{Mass of solute (g)}}{\text{Volume of solution (mL)}}
+$$
 
-\[ \text{Concentration} = \frac{10 \text{ g}}{100 \text{ mL}} = 0.1 \text{ g/mL} \]
+$$
+\text{Concentration} = \frac{10 \text{ g}}{100 \text{ mL}} = 0.1 \text{ g/mL}
+$$
 
 ### Use of the Units
 Grams per milliliter is commonly used in various applications, including:

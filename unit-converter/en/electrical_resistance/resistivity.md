@@ -11,14 +11,18 @@ The concept of resistivity has evolved significantly since its inception in the 
 
 ### Example Calculation
 To calculate resistivity, use the formula:
-\[ ρ = R \times \frac{A}{L} \]
+$$
+ρ = R \times \frac{A}{L}
+$$
 Where:
-- \( R \) = Resistance in ohms (Ω)
-- \( A \) = Cross-sectional area in square meters (m²)
-- \( L \) = Length of the conductor in meters (m)
+- $R$ = Resistance in ohms (Ω)
+- $A$ = Cross-sectional area in square meters (m²)
+- $L$ = Length of the conductor in meters (m)
 
 For example, if a copper wire has a resistance of 5 Ω, a cross-sectional area of 0.001 m², and a length of 10 m, the resistivity would be:
-\[ ρ = 5 \times \frac{0.001}{10} = 0.0005 \, Ω·m \]
+$$
+ρ = 5 \times \frac{0.001}{10} = 0.0005 \, Ω·m
+$$
 
 ### Use of the Units
 Resistivity is used extensively in electrical engineering, electronics, and materials science. It helps engineers select appropriate materials for wiring, circuit design, and other applications where electrical conductivity is crucial. Understanding resistivity also aids in the analysis of thermal and electrical properties of materials.
@@ -43,7 +47,7 @@ To interact with the resistivity tool on our website, follow these simple steps:
 Resistivity is a measure of how strongly a material opposes the flow of electric current, expressed in ohm-meters (Ω·m).
 
 **2. How do I calculate resistivity?**  
-You can calculate resistivity using the formula \( ρ = R \times \frac{A}{L} \), where R is resistance, A is the cross-sectional area, and L is the length of the conductor.
+You can calculate resistivity using the formula $ρ = R \times \frac{A}{L}$, where R is resistance, A is the cross-sectional area, and L is the length of the conductor.
 
 **3. Why is resistivity important in electrical engineering?**  
 Resistivity helps engineers select suitable materials for electrical applications, ensuring efficient conductivity and performance in circuits and devices.

@@ -12,8 +12,12 @@ The concept of measuring electric charge has evolved significantly since the dis
 ### Example Calculation
 To illustrate how to use the megaampere per hour, consider a scenario where a power plant generates a current of 5 MA/h over a period of 2 hours. The total electric charge produced can be calculated as follows:
 
-\[ \text{Total Charge (C)} = \text{Current (MA/h)} \times \text{Time (h)} \]
-\[ \text{Total Charge} = 5 \, \text{MA/h} \times 2 \, \text{h} = 10 \, \text{MA} \]
+$$
+\text{Total Charge (C)} = \text{Current (MA/h)} \times \text{Time (h)}
+$$
+$$
+\text{Total Charge} = 5 \, \text{MA/h} \times 2 \, \text{h} = 10 \, \text{MA}
+$$
 
 ### Use of the Units
 The megaampere per hour is commonly used in high-voltage power systems, electric vehicle charging stations, and industrial applications where large currents are necessary. Understanding this unit helps engineers and technicians design and maintain efficient electrical systems.

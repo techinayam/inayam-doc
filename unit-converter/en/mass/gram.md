@@ -9,7 +9,7 @@ Originally defined in 1795 as the absolute weight of a volume of pure water equa
 
 ### Quick Gram Mass Conversion Reference Table
 
-Search engines frequently feature mass conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Grams (g) | Milligrams (mg) | Kilograms (kg) | Ounces (oz) | Pounds (lbs) | Troy Ounces (oz t) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -46,9 +46,9 @@ $$\text{Mass in Ounces} = 150 \text{ g} / 28.3495 \text{ g/oz} \approx 5.29 \tex
 
 ### Related Mass Unit Converters
 Convert mass metrics across international standards:
-- [Kilogram (kg) Converter](https://www.inayam.co/unit-converter/mass/kilogram) – Convert kilograms to grams.
-- [Ounce (oz) Converter](https://www.inayam.co/unit-converter/mass/ounce) – Convert ounces to grams.
-- [Pound (lb) Converter](https://www.inayam.co/unit-converter/mass/pound) – Convert pounds to grams.
+- [Kilogram (kg) Converter](https://www.inayam.co/unit-converter/mass/kilogram-to-gram) – Convert kilograms to grams.
+- [Ounce (oz) Converter](https://www.inayam.co/unit-converter/mass/ounce-to-gram) – Convert ounces to grams.
+- [Pound (lb) Converter](https://www.inayam.co/unit-converter/mass/pound-to-gram) – Convert pounds to grams.
 
 ---
 

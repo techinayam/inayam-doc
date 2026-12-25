@@ -12,7 +12,9 @@ The concept of inductance has evolved significantly since its discovery in the 1
 ### Example Calculation
 To illustrate the use of H/m, consider an inductor with an inductance of 2 H and a length of 1 meter. The inductance per meter would be calculated as follows:
 
-\[ \text{Inductance per meter} = \frac{\text{Inductance (H)}}{\text{Length (m)}} = \frac{2 H}{1 m} = 2 H/m \]
+$$
+\text{Inductance per meter} = \frac{\text{Inductance (H)}}{\text{Length (m)}} = \frac{2 H}{1 m} = 2 H/m
+$$
 
 ### Use of the Units
 Henry per meter is commonly used in electrical engineering to specify the inductance of coils and inductors. It helps engineers design circuits that require specific inductive properties, ensuring optimal performance in applications such as filtering, energy storage, and signal processing.

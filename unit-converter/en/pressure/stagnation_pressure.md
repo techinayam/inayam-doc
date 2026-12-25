@@ -12,19 +12,27 @@ The concept of stagnation pressure has evolved significantly since its inception
 ### Example Calculation
 To calculate stagnation pressure, one can use the Bernoulli equation, which relates the pressure, velocity, and elevation of a fluid. For instance, if a fluid has a velocity of 20 m/s and the static pressure is 100,000 Pa, the stagnation pressure can be calculated as follows:
 
-\[ P_0 = P + \frac{1}{2} \rho v^2 \]
+$$
+P_0 = P + \frac{1}{2} \rho v^2
+$$
 
 Where:
-- \( P_0 \) = Stagnation pressure
-- \( P \) = Static pressure (100,000 Pa)
-- \( \rho \) = Density of the fluid (assumed to be 1.225 kg/m³ for air at sea level)
-- \( v \) = Velocity of the fluid (20 m/s)
+- $P_0$ = Stagnation pressure
+- $P$ = Static pressure (100,000 Pa)
+- $\rho$ = Density of the fluid (assumed to be 1.225 kg/m³ for air at sea level)
+- $v$ = Velocity of the fluid (20 m/s)
 
 Plugging in the values:
 
-\[ P_0 = 100,000 + \frac{1}{2} \times 1.225 \times (20)^2 \]
-\[ P_0 = 100,000 + 490 \]
-\[ P_0 = 100,490 Pa \]
+$$
+P_0 = 100{,}000 + \frac{1}{2} \times 1.225 \times (20)^2
+$$
+$$
+P_0 = 100{,}000 + 490
+$$
+$$
+P_0 = 100{,}490 Pa
+$$
 
 ### Use of the Units
 Stagnation pressure is widely used in various fields, including aerospace engineering, meteorology, and HVAC systems. Understanding stagnation pressure helps engineers design more efficient systems by optimizing airflow and reducing drag in vehicles.

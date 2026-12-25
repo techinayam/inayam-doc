@@ -12,9 +12,13 @@ The concept of measuring concentration dates back to early chemistry when scient
 ### Example Calculation
 To illustrate how to use the kg/L unit, consider a scenario where you have a solution containing 5 kilograms of salt dissolved in 2 liters of water. The concentration can be calculated as follows:
 
-\[ \text{Concentration (kg/L)} = \frac{\text{Mass of solute (kg)}}{\text{Volume of solution (L)}} \]
+$$
+\text{Concentration (kg/L)} = \frac{\text{Mass of solute (kg)}}{\text{Volume of solution (L)}}
+$$
 
-\[ \text{Concentration} = \frac{5 \text{ kg}}{2 \text{ L}} = 2.5 \text{ kg/L} \]
+$$
+\text{Concentration} = \frac{5 \text{ kg}}{2 \text{ L}} = 2.5 \text{ kg/L}
+$$
 
 ### Use of the Units
 Kilogram per liter is widely used in various applications, including:

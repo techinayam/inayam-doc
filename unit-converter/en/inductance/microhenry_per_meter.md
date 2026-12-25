@@ -12,8 +12,12 @@ The concept of inductance was first introduced by Joseph Henry in the 19th centu
 ### Example Calculation
 To illustrate the use of microhenry per meter, consider a wire with an inductance of 10 µH/m. If you have a 2-meter length of this wire, the total inductance can be calculated as follows:
 
-\[ \text{Total Inductance} = \text{Inductance per meter} \times \text{Length} \]
-\[ \text{Total Inductance} = 10 \, \mu H/m \times 2 \, m = 20 \, \mu H \]
+$$
+\text{Total Inductance} = \text{Inductance per meter} \times \text{Length}
+$$
+$$
+\text{Total Inductance} = 10 \, \mu H/m \times 2 \, m = 20 \, \mu H
+$$
 
 ### Use of the Units
 Microhenry per meter is commonly used in various applications, including:

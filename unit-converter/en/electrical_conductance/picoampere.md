@@ -11,9 +11,9 @@ The concept of measuring electric current dates back to the early 19th century w
 
 ### Example Calculation
 To illustrate the use of picoamperes, consider a scenario where a circuit draws a current of 5 pA. This can be expressed in amperes as:
-\[ 
-5 \, \text{pA} = 5 \times 10^{-12} \, \text{A} 
-\]
+$$
+5 \, \text{pA} = 5 \times 10^{-12} \, \text{A}
+$$
 This conversion highlights how picoamperes are utilized in practical applications, allowing engineers to work with extremely low current levels.
 
 ### Use of the Units

@@ -15,9 +15,9 @@ The concept of measuring electrical potential and current has evolved significan
 
 ### Example Calculation
 To illustrate the use of millivolt per ampere, consider a scenario where a circuit has a voltage of 5 mV and a current of 2 A. The calculation would be as follows:
-\[ 
-\text{mV/A} = \frac{\text{Voltage (mV)}}{\text{Current (A)}} = \frac{5 \text{ mV}}{2 \text{ A}} = 2.5 \text{ mV/A} 
-\]
+$$
+\text{mV/A} = \frac{\text{Voltage (mV)}}{\text{Current (A)}} = \frac{5 \text{ mV}}{2 \text{ A}} = 2.5 \text{ mV/A}
+$$
 This calculation helps engineers and technicians assess the performance of the circuit.
 
 ### Use of the Units

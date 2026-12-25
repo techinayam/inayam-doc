@@ -12,9 +12,9 @@ The concept of measuring flow rates dates back to ancient civilizations that rel
 ### Example Calculation
 To illustrate how to convert cubic feet per second to other volumetric flow rates, consider a scenario where water flows at a rate of 10 ft³/s. To convert this to liters per second (L/s), use the following formula:
 
-\[ 
-10 \, \text{ft}³/\text{s} \times 28.3168 \, \text{L/ft}³ = 283.168 \, \text{L/s} 
-\]
+$$
+10 \, \text{ft}³/\text{s} \times 28.3168 \, \text{L/ft}³ = 283.168 \, \text{L/s}
+$$
 
 ### Use of the Units
 Cubic foot per second is commonly used in applications such as:

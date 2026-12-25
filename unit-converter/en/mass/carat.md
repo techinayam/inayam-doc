@@ -12,15 +12,15 @@ The term "carat" originates from the carob seeds that were historically used as 
 ### Example Calculation
 To illustrate the conversion of carats to grams, consider a gemstone weighing 3 carats. To convert this weight into grams, you would use the following calculation:
 
-\[ 
-\text{Weight in grams} = \text{Weight in carats} \times 0.2 
-\]
+$$
+\text{Weight in grams} = \text{Weight in carats} \times 0.2
+$$
 
 So, for a 3-carat gemstone:
 
-\[ 
-3 \, \text{ct} \times 0.2 \, \text{g/ct} = 0.6 \, \text{g} 
-\]
+$$
+3 \, \text{ct} \times 0.2 \, \text{g/ct} = 0.6 \, \text{g}
+$$
 
 ### Use of the Units
 Carats are predominantly used in the jewelry industry to measure the weight of diamonds and other precious stones. Understanding carat weight is essential for consumers when purchasing gemstones, as it directly impacts value and desirability.
@@ -42,19 +42,13 @@ To use the Carat Conversion Tool effectively, follow these steps:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is the conversion of 100 miles to kilometers?**
-   - 100 miles is approximately 160.93 kilometers.
+1. **Is a carat the same as a karat?**
+   - No. Carat (ct) is a weight for gemstones, exactly 0.2 grams. Karat (K) tells how pure gold is, for example 18K or 24K.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the bar value by 100,000 (1 bar = 100,000 pascal).
+2. **How do I convert carat to gram?**
+   - Divide by 5. For example, 5 ct = 1 g.
 
-3. **What is the length converter used for?**
-   - A length converter is used to convert measurements from one unit of length to another, such as meters to feet or kilometers to miles.
-
-4. **How do I calculate the date difference?**
-   - Use a date difference calculator to input two dates and determine the number of days, months, or years between them.
-
-5. **What is the conversion of 1 tonne to kilograms?**
-   - 1 tonne is equal to 1,000 kilograms.
+3. **How do I convert carat to milligram?**
+   - Multiply by 200. For example, 5 ct = 1,000 mg.
 
 By utilizing our Carat Conversion Tool, you can ensure that you are making informed decisions when purchasing gemstones, enhancing your understanding of their value and characteristics. For more conversions and tools, explore our comprehensive suite at [Inayam](https://www.inayam.co/unit-converter/mass).

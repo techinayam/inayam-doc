@@ -18,11 +18,15 @@ The concept of electric charge dates back to the late 18th century with the pion
 
 To illustrate the use of the Coulomb per Second, consider a circuit where a current of 2 A flows. The amount of charge passing through a point in the circuit in one second can be calculated as follows:
 
-\[ \text{Charge (C)} = \text{Current (A)} \times \text{Time (s)} \]
+$$
+\text{Charge (C)} = \text{Current (A)} \times \text{Time (s)}
+$$
 
 For 2 A over 1 second:
 
-\[ \text{Charge} = 2 \, \text{A} \times 1 \, \text{s} = 2 \, \text{C} \]
+$$
+\text{Charge} = 2 \, \text{A} \times 1 \, \text{s} = 2 \, \text{C}
+$$
 
 ### Use of the Units
 

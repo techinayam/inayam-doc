@@ -11,9 +11,13 @@ The concept of electric current has evolved significantly since the early days o
 
 ### Example Calculation
 To convert abamperes to amperes, you can use the following formula:
-\[ \text{Amperes} = \text{abamperes} \times 10 \]
+$$
+\text{Amperes} = \text{abamperes} \times 10
+$$
 For example, if you have a current of 5 abamperes:
-\[ 5 \text{ abA} \times 10 = 50 \text{ A} \]
+$$
+5 \text{ abA} \times 10 = 50 \text{ A}
+$$
 
 ### Use of the Units
 The abampere is primarily used in theoretical physics and certain engineering applications. While most modern electrical systems use amperes, understanding the abampere can be beneficial for historical context and specific scientific calculations.

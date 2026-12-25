@@ -12,9 +12,9 @@ The concept of angular acceleration has evolved over centuries, with early studi
 ### Example Calculation
 To illustrate the use of degrees per hour squared, consider a wheel that increases its rotational speed from 0°/h to 100°/h in 2 hours. The angular acceleration can be calculated as follows:
 
-\[
+$$
 \text{Angular Acceleration} = \frac{\Delta \text{Angular Velocity}}{\Delta \text{Time}} = \frac{100°/h - 0°/h}{2 \text{ hours}} = 50°/h²
-\]
+$$
 
 ### Use of the Units
 Degrees per hour squared is commonly used in applications involving machinery, vehicles, and any system where rotational motion is a factor. It helps engineers and scientists analyze the performance and safety of rotating components.
@@ -39,9 +39,9 @@ To use the **Degrees Per Hour Squared** tool effectively, follow these steps:
 
 2. **How do I convert degrees per hour squared to radians per second squared?**
    To convert °/h² to rad/s², use the conversion factor: 1° = π/180 radians and 1 hour = 3600 seconds. The formula is:
-   \[
+   $$
    \text{rad/s²} = \text{°/h²} \times \frac{\pi}{180} \times \frac{1}{3600}
-   \]
+   $$
 
 3. **In what applications is degrees per hour squared used?**
    This unit is commonly used in engineering, robotics, and physics, particularly in analyzing the performance of rotating machinery and vehicles.

@@ -11,12 +11,12 @@ The concept of power as the rate of energy transfer has evolved significantly si
 
 ### Example Calculation
 To illustrate the concept of joules per second, consider a light bulb that consumes 60 watts of power. This means it uses 60 joules of energy every second. If you were to run this bulb for 10 hours, the total energy consumed would be:
-\[ 
-\text{Energy (in joules)} = \text{Power (in watts)} \times \text{Time (in seconds)} 
-\]
-\[ 
-\text{Energy} = 60 \, \text{W} \times (10 \times 3600 \, \text{s}) = 2,160,000 \, \text{J} 
-\]
+$$
+\text{Energy (in joules)} = \text{Power (in watts)} \times \text{Time (in seconds)}
+$$
+$$
+\text{Energy} = 60 \, \text{W} \times (10 \times 3600 \, \text{s}) = 2{,}160{,}000 \, \text{J}
+$$
 
 ### Use of the Units
 Joules per second is widely used in various fields, including electrical engineering, thermodynamics, and renewable energy. It helps in calculating energy consumption, efficiency of machines, and understanding the performance of electrical devices.

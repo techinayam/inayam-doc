@@ -4,7 +4,7 @@
 The picomole per minute (pmol/min) is a unit of measurement used to express the flow rate of substances at the molecular level. Specifically, it quantifies the number of picomoles of a substance that pass through a given point in one minute. This unit is particularly useful in fields such as biochemistry, pharmacology, and environmental science, where precise measurements of molecular flow are critical.
 
 ### Standardization
-The picomole is a metric unit of measurement that is standardized within the International System of Units (SI). One picomole is equivalent to \(10^{-12}\) moles, making it a highly precise unit for measuring small quantities of substances. The standardization of this unit allows for consistent and reliable measurements across various scientific disciplines.
+The picomole is a metric unit of measurement that is standardized within the International System of Units (SI). One picomole is equivalent to $10^{-12}$ moles, making it a highly precise unit for measuring small quantities of substances. The standardization of this unit allows for consistent and reliable measurements across various scientific disciplines.
 
 ### History and Evolution
 The concept of measuring substances at the molecular level has evolved significantly over the years. The introduction of the mole as a fundamental unit in chemistry paved the way for the development of smaller units like the picomole. As scientific research progressed, the need for more precise measurements led to the adoption of the picomole per minute as a standard unit for flow rate in various applications.
@@ -12,9 +12,9 @@ The concept of measuring substances at the molecular level has evolved significa
 ### Example Calculation
 To illustrate how to use the picomole per minute unit, consider a scenario where a chemical reaction produces 500 picomoles of a substance in 5 minutes. To calculate the flow rate in pmol/min, you would divide the total picomoles by the time in minutes:
 
-\[
+$$
 \text{Flow Rate} = \frac{500 \text{ pmol}}{5 \text{ min}} = 100 \text{ pmol/min}
-\]
+$$
 
 ### Use of the Units
 The picomole per minute is commonly used in laboratory settings, particularly in assays and experiments that require precise measurements of reactants or products. It is essential for researchers who need to monitor the flow of substances in real-time, ensuring accurate data collection and analysis.

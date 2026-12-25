@@ -12,11 +12,15 @@ The concept of acceleration has been studied since the time of Galileo and Newto
 ### Example Calculation
 To illustrate the use of foot per second squared, consider a car accelerating from rest to a speed of 60 ft/s in 3 seconds. The acceleration can be calculated using the formula:
 
-\[ \text{Acceleration} = \frac{\text{Change in Velocity}}{\text{Time}} \]
+$$
+\text{Acceleration} = \frac{\text{Change in Velocity}}{\text{Time}}
+$$
 
 In this case:
 
-\[ \text{Acceleration} = \frac{60 \text{ ft/s} - 0 \text{ ft/s}}{3 \text{ s}} = 20 \text{ ft/s}² \]
+$$
+\text{Acceleration} = \frac{60 \text{ ft/s} - 0 \text{ ft/s}}{3 \text{ s}} = 20 \text{ ft/s}²
+$$
 
 ### Use of the Units
 Foot per second squared is widely used in various applications, including:

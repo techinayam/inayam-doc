@@ -12,9 +12,9 @@ The concept of energy has evolved over centuries. Early definitions were tied to
 ### Example Calculation
 To illustrate the functionality of the Energy Conversion Tool, consider the following example: If you have 500 kilojoules (kJ) of energy and wish to convert it to calories, you can use the conversion factor where 1 kJ equals approximately 239.006 calories. Thus, the calculation would be:
 
-\[ 
-500 \, \text{kJ} \times 239.006 \, \text{cal/kJ} = 119,503 \, \text{calories} 
-\]
+$$
+500 \, \text{kJ} \times 239.006 \, \text{cal/kJ} = 119{,}503 \, \text{calories}
+$$
 
 ### Use of the Units
 Understanding the various units of energy is crucial for different applications. For instance:

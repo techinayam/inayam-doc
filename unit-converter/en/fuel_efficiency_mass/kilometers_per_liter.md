@@ -12,9 +12,13 @@ The concept of measuring fuel efficiency dates back to the early 20th century wh
 ### Example Calculation
 To illustrate how to calculate kilometers per liter, consider a vehicle that travels 300 kilometers on 20 liters of fuel. The fuel efficiency can be calculated as follows:
 
-\[ \text{Fuel Efficiency (km/L)} = \frac{\text{Distance Traveled (km)}}{\text{Fuel Consumed (L)}} \]
+$$
+\text{Fuel Efficiency (km/L)} = \frac{\text{Distance Traveled (km)}}{\text{Fuel Consumed (L)}}
+$$
 
-\[ \text{Fuel Efficiency (km/L)} = \frac{300 \text{ km}}{20 \text{ L}} = 15 \text{ km/L} \]
+$$
+\text{Fuel Efficiency (km/L)} = \frac{300 \text{ km}}{20 \text{ L}} = 15 \text{ km/L}
+$$
 
 ### Use of the Units
 Kilometers per liter is commonly used by car manufacturers, consumers, and regulatory bodies to gauge and compare the fuel efficiency of vehicles. It plays a significant role in environmental discussions, as higher km/L values typically correlate with lower carbon emissions and reduced fuel costs.

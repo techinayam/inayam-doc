@@ -18,7 +18,9 @@ The concept of measuring fuel efficiency has evolved significantly over the year
 
 To illustrate how to use the miles per cubic meter converter, consider a vehicle that can travel 500 miles on 2 cubic meters of fuel. The calculation would be as follows:
 
-\[ \text{Fuel Efficiency} = \frac{\text{Distance}}{\text{Volume}} = \frac{500 \text{ miles}}{2 \text{ m³}} = 250 \text{ mi/m³} \]
+$$
+\text{Fuel Efficiency} = \frac{\text{Distance}}{\text{Volume}} = \frac{500 \text{ miles}}{2 \text{ m³}} = 250 \text{ mi/m³}
+$$
 
 ### Use of the Units
 

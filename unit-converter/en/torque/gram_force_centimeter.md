@@ -12,11 +12,15 @@ The concept of torque has been utilized since ancient times, but the formalizati
 ### Example Calculation
 To illustrate how to calculate torque in gram force centimeters, consider a scenario where a force of 5 grams is applied at a distance of 10 centimeters from the pivot point. The torque can be calculated using the formula:
 
-\[ \text{Torque (gf·cm)} = \text{Force (g)} \times \text{Distance (cm)} \]
+$$
+\text{Torque (gf·cm)} = \text{Force (g)} \times \text{Distance (cm)}
+$$
 
 In this case:
 
-\[ \text{Torque} = 5 \, \text{g} \times 10 \, \text{cm} = 50 \, \text{gf·cm} \]
+$$
+\text{Torque} = 5 \, \text{g} \times 10 \, \text{cm} = 50 \, \text{gf·cm}
+$$
 
 ### Use of the Units
 The gram force centimeter is widely used in fields such as mechanical engineering, physics, and robotics. It is particularly valuable in applications involving small-scale mechanisms, where precise torque measurements are critical for performance and safety.

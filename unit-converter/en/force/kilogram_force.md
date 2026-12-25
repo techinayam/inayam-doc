@@ -5,15 +5,19 @@ The kilogram force (kgf) is a unit of force that is defined as the force exerted
 
 ### Standardization
 The kilogram force is standardized under the International System of Units (SI) as it relates to the kilogram, which is the base unit of mass. The force can be calculated using the formula: 
-\[ F = m \times g \]
-where \( F \) is the force in newtons, \( m \) is the mass in kilograms, and \( g \) is the acceleration due to gravity (approximately 9.81 m/s²).
+$$
+F = m \times g
+$$
+where $F$ is the force in newtons, $m$ is the mass in kilograms, and $g$ is the acceleration due to gravity (approximately 9.81 m/s²).
 
 ### History and Evolution
 The concept of force has evolved significantly since the early days of physics. The kilogram force was introduced in the 19th century as a practical way to express force in terms of mass. Over time, the SI unit of force, the newton, became the standard; however, the kilogram force remains popular in various applications, especially in engineering and mechanical contexts.
 
 ### Example Calculation
 To illustrate the use of the kilogram force, consider a mass of 10 kg. The force exerted by this mass under standard gravity can be calculated as follows:
-\[ F = 10 \, \text{kg} \times 9.81 \, \text{m/s²} = 98.1 \, \text{N} \]
+$$
+F = 10 \, \text{kg} \times 9.81 \, \text{m/s²} = 98.1 \, \text{N}
+$$
 This means that a mass of 10 kg exerts a force of 98.1 newtons, or approximately 10 kgf.
 
 ### Use of the Units

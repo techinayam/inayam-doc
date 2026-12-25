@@ -18,9 +18,9 @@ To illustrate how to use the degree per hour squared, consider a scenario where 
 4. **Time Interval (Δt)**: 2 hours
 
 Using the formula for angular acceleration (α):
-\[ 
-α = \frac{Δω}{Δt} = \frac{90°/h}{2h} = 45°/h² 
-\]
+$$
+α = \frac{Δω}{Δt} = \frac{90°/h}{2h} = 45°/h²
+$$
 
 ### Use of the Units
 Degree per hour squared is commonly used in various applications, including:

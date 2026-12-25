@@ -11,9 +11,9 @@ The concept of electric current was first introduced in the 19th century, with A
 
 ### Example Calculation
 To convert megaamperes to amperes, simply multiply the value in megaamperes by one million. For example, if you have 2 MA, the calculation would be:
-\[ 
-2 \, \text{MA} \times 1,000,000 = 2,000,000 \, \text{A} 
-\]
+$$
+2 \, \text{MA} \times 1{,}000{,}000 = 2{,}000{,}000 \, \text{A}
+$$
 
 ### Use of the Units
 Megaamperes are commonly used in high-voltage power systems, electrical substations, and large industrial applications. Understanding how to convert between megaamperes and other units, such as milliampere or ampere, is vital for professionals in the electrical field to ensure accurate measurements and safe operations.

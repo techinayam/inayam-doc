@@ -12,8 +12,12 @@ Historically, the use of pounds and gallons dates back to the early systems of m
 ### Example Calculation
 To illustrate how to use the pound per gallon (Imperial) unit, consider the following example: If a liquid has a density of 8 lb/gal, this means that one gallon of this liquid weighs 8 pounds. If you have 5 gallons of this liquid, the total weight would be calculated as follows:
 
-\[ \text{Total Weight} = \text{Density} \times \text{Volume} \]
-\[ \text{Total Weight} = 8 \, \text{lb/gal} \times 5 \, \text{gal} = 40 \, \text{lbs} \]
+$$
+\text{Total Weight} = \text{Density} \times \text{Volume}
+$$
+$$
+\text{Total Weight} = 8 \, \text{lb/gal} \times 5 \, \text{gal} = 40 \, \text{lbs}
+$$
 
 ### Use of the Units
 The pound per gallon (Imperial) is widely used in various sectors, including:

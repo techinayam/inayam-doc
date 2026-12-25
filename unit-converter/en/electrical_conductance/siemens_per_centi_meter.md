@@ -11,12 +11,12 @@ The concept of electrical conductance has evolved significantly since the early 
 
 ### Example Calculation
 To illustrate the use of S/cm, consider a solution with a conductance of 5 S/cm. If you have a cylindrical conductor with a length of 10 cm, the total conductance can be calculated using the formula:
-\[ 
-\text{Total Conductance} = \text{Conductance per unit length} \times \text{Length} 
-\]
-\[ 
-\text{Total Conductance} = 5 \, \text{S/cm} \times 10 \, \text{cm} = 50 \, \text{S} 
-\]
+$$
+\text{Total Conductance} = \text{Conductance per unit length} \times \text{Length}
+$$
+$$
+\text{Total Conductance} = 5 \, \text{S/cm} \times 10 \, \text{cm} = 50 \, \text{S}
+$$
 
 ### Use of the Units
 Siemens per centimeter is commonly used in various applications, including:

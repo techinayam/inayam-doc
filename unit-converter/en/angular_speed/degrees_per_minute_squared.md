@@ -19,12 +19,12 @@ To illustrate the use of Degrees per Minute Squared, consider an object that inc
 3. **Time (t)**: 5 min
 
 Using the formula for angular acceleration (α):
-\[ 
-α = \frac{ω - ω₀}{t} 
-\]
-\[ 
-α = \frac{60°/min - 0°/min}{5 min} = 12°/min² 
-\]
+$$
+α = \frac{ω - ω₀}{t}
+$$
+$$
+α = \frac{60°/min - 0°/min}{5 min} = 12°/min²
+$$
 
 ### Use of the Units
 Degrees per Minute Squared is widely used in various applications, including:

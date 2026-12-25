@@ -12,9 +12,9 @@ The concept of angular acceleration has been studied for centuries, with roots t
 ### Example Calculation
 To illustrate the use of degree per second squared, consider an object that increases its rotational speed from 0°/s to 90°/s in 3 seconds. The angular acceleration can be calculated as follows:
 
-\[
+$$
 \text{Angular Acceleration} = \frac{\text{Final Velocity} - \text{Initial Velocity}}{\text{Time}} = \frac{90°/s - 0°/s}{3s} = 30°/s²
-\]
+$$
 
 ### Use of the Units
 Degree per second squared is particularly useful in applications involving rotational motion, such as in the design of motors, gyroscopes, and various mechanical systems. It helps engineers and scientists quantify how quickly an object is accelerating in a rotational context.

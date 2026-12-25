@@ -11,12 +11,12 @@ The concept of electrical resistance dates back to the early 19th century when G
 
 ### Example Calculation
 To illustrate the use of ohm per meter, consider a copper wire with a resistance of 0.0175 Ω/m. If you have a 100-meter length of this wire, the total resistance can be calculated as follows:
-\[ 
-\text{Total Resistance} = \text{Resistance per meter} \times \text{Length} 
-\]
-\[ 
-\text{Total Resistance} = 0.0175 \, \Omega/m \times 100 \, m = 1.75 \, \Omega 
-\]
+$$
+\text{Total Resistance} = \text{Resistance per meter} \times \text{Length}
+$$
+$$
+\text{Total Resistance} = 0.0175 \, \Omega/m \times 100 \, m = 1.75 \, \Omega
+$$
 
 ### Use of the Units
 Ohm per meter is commonly used in various fields, including electrical engineering, telecommunications, and material science. It helps professionals assess the performance of electrical components, design circuits, and select appropriate materials for specific applications.

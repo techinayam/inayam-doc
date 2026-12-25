@@ -12,11 +12,15 @@ The concept of measuring fuel efficiency dates back to the early 20th century wh
 ### Example Calculation
 To calculate grams per mile, you can use the following formula:
 
-\[ \text{Fuel Consumption (g/mi)} = \frac{\text{Total Fuel Used (grams)}}{\text{Total Distance Traveled (miles)}} \]
+$$
+\text{Fuel Consumption (g/mi)} = \frac{\text{Total Fuel Used (grams)}}{\text{Total Distance Traveled (miles)}}
+$$
 
 For instance, if a vehicle consumes 500 grams of fuel over a distance of 10 miles, the calculation would be:
 
-\[ \text{Fuel Consumption} = \frac{500 \text{ g}}{10 \text{ mi}} = 50 \text{ g/mi} \]
+$$
+\text{Fuel Consumption} = \frac{500 \text{ g}}{10 \text{ mi}} = 50 \text{ g/mi}
+$$
 
 ### Use of the Units
 Understanding grams per mile is essential for consumers looking to reduce their fuel costs and environmental impact. It allows for easy comparisons between different vehicles, helping buyers make informed choices based on fuel efficiency.

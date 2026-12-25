@@ -35,19 +35,13 @@ To effectively use the microgram per liter conversion tool, follow these steps:
 
 ### Frequently Asked Questions (FAQs)
 
-**1. What is 100 miles to km?**  
-100 miles is equivalent to approximately 160.93 kilometers.
+**1. How do I convert µg/L to mol/L?**  
+Divide by 1,000,000 to get g/L, then divide by the molar mass in g/mol. You need the molar mass, because every substance is different.
 
-**2. How do I convert bar to pascal?**  
-To convert bar to pascal, multiply the value in bar by 100,000. For example, 1 bar equals 100,000 pascal.
+**2. How do I convert microgram per liter to milligram per liter?**  
+Divide by 1,000. For example, 5 µg/L = 0.005 mg/L.
 
-**3. What is the difference between tonne and kg?**  
-One tonne is equal to 1,000 kilograms. Therefore, to convert tonnes to kilograms, multiply by 1,000.
-
-**4. How can I calculate the date difference?**  
-You can calculate the date difference by subtracting one date from another, which will give you the number of days between the two dates.
-
-**5. What is the conversion from milliampere to ampere?**  
-To convert milliampere to ampere, divide the value in milliampere by 1,000. For example, 1,000 milliampere equals 1 ampere.
+**3. How do I convert microgram per liter to gram per liter?**  
+Divide by 1,000,000. For example, 5 µg/L = 5 × 10⁻⁶ g/L.
 
 For more information on the microgram per liter and to access the conversion tool, visit [Inayam's Concentration Molar Converter](https://www.inayam.co/unit-converter/concentration_molar).

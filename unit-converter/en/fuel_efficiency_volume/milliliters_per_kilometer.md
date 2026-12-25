@@ -12,7 +12,9 @@ The concept of measuring fuel efficiency has evolved significantly over the year
 ### Example Calculation
 To illustrate how to calculate fuel efficiency in mL/km, consider a vehicle that consumes 5 liters of fuel to travel 100 kilometers. To convert liters to milliliters, multiply by 1,000 (5 liters = 5,000 mL). The calculation would be as follows:
 
-\[ \text{Fuel Efficiency} = \frac{\text{Total Fuel Consumed (mL)}}{\text{Distance Traveled (km)}} = \frac{5000 \text{ mL}}{100 \text{ km}} = 50 \text{ mL/km} \]
+$$
+\text{Fuel Efficiency} = \frac{\text{Total Fuel Consumed (mL)}}{\text{Distance Traveled (km)}} = \frac{5000 \text{ mL}}{100 \text{ km}} = 50 \text{ mL/km}
+$$
 
 ### Use of the Units
 Understanding fuel efficiency in mL/km is crucial for both consumers and manufacturers. For consumers, it aids in making informed decisions when purchasing vehicles, while manufacturers can utilize this metric to improve vehicle designs and promote fuel-efficient models. Additionally, this metric can help in assessing the environmental impact of vehicles by highlighting fuel consumption patterns.

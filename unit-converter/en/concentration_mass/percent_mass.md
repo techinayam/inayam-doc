@@ -18,9 +18,9 @@ The use of mass percentages dates back to early chemistry, where scientists need
 
 For example, if you have a solution containing 20 grams of salt dissolved in 80 grams of water, the percent mass of salt in the solution can be calculated as follows:
 
-\[
+$$
 \text{Percent Mass} = \left( \frac{\text{Mass of Solute}}{\text{Total Mass of Solution}} \right) \times 100 = \left( \frac{20 \text{ g}}{100 \text{ g}} \right) \times 100 = 20\%
-\]
+$$
 
 ### Use of the Units
 

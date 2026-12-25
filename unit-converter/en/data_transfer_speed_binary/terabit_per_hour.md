@@ -12,7 +12,9 @@ The concept of measuring data transfer speeds has evolved significantly since th
 ### Example Calculation
 To illustrate the use of terabits per hour, consider a scenario where a network can transfer data at a speed of 2 Tb/h. If you need to transfer a file that is 10 terabits in size, the calculation to determine the time required for the transfer would be:
 
-\[ \text{Time (hours)} = \frac{\text{File Size (Tb)}}{\text{Transfer Speed (Tb/h)}} = \frac{10 \text{ Tb}}{2 \text{ Tb/h}} = 5 \text{ hours} \]
+$$
+\text{Time (hours)} = \frac{\text{File Size (Tb)}}{\text{Transfer Speed (Tb/h)}} = \frac{10 \text{ Tb}}{2 \text{ Tb/h}} = 5 \text{ hours}
+$$
 
 ### Use of the Units
 The terabit per hour is commonly used in various fields, including telecommunications, cloud computing, and data center management. It helps network engineers and IT professionals assess the performance of data transfer systems, optimize bandwidth usage, and plan for future capacity needs.

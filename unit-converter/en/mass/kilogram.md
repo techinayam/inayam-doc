@@ -50,10 +50,10 @@ If a shipping container has a net weight of **75 kilograms**, convert the weight
 
 ### Related Mass Unit Converters
 Convert weight and mass metrics across international standards:
-- [Gram (g) to Kilogram Converter](https://www.inayam.co/unit-converter/mass/gram) – Convert grams to kilograms and milligrams.
-- [Pound (lbs) to Kilogram Converter](https://www.inayam.co/unit-converter/mass/pound) – Convert imperial pounds to kilograms.
-- [Ounce (oz) to Gram Converter](https://www.inayam.co/unit-converter/mass/ounce) – Convert ounces to grams and kilograms.
-- [Metric Tonne (t) Converter](https://www.inayam.co/unit-converter/mass/tonne) – Convert tonnes to kilograms and US short tons.
+- [Gram (g) to Kilogram Converter](https://www.inayam.co/unit-converter/mass/gram-to-kilogram) – Convert grams to kilograms and milligrams.
+- [Pound (lbs) to Kilogram Converter](https://www.inayam.co/unit-converter/mass/pound-to-kilogram) – Convert imperial pounds to kilograms.
+- [Ounce (oz) to Gram Converter](https://www.inayam.co/unit-converter/mass/ounce-to-gram) – Convert ounces to grams and kilograms.
+- [Metric Tonne (t) Converter](https://www.inayam.co/unit-converter/mass/tonne-to-kilogram) – Convert tonnes to kilograms and US short tons.
 
 ---
 

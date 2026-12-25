@@ -11,10 +11,14 @@ The concept of capacitance dates back to the early 18th century, with the invent
 
 ### Example Calculation
 To convert capacitance from farads to yoctofarads, you can use the following formula:
-\[ \text{Capacitance in yF} = \text{Capacitance in F} \times 10^{24} \]
+$$
+\text{Capacitance in yF} = \text{Capacitance in F} \times 10^{24}
+$$
 
 For example, if you have a capacitance of 0.000000000001 F (1 picofarad), the conversion to yoctofarads would be:
-\[ 1 \text{ pF} = 1 \times 10^{-12} \text{ F} \times 10^{24} = 1 \times 10^{12} \text{ yF} \]
+$$
+1 \text{ pF} = 1 \times 10^{-12} \text{ F} \times 10^{24} = 1 \times 10^{12} \text{ yF}
+$$
 
 ### Use of the Units
 The yoctofarad is predominantly used in specialized fields such as quantum computing, nanotechnology, and advanced circuit design, where precise measurements of capacitance are critical. Understanding and utilizing this unit can significantly enhance the performance and efficiency of electronic devices.

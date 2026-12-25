@@ -11,9 +11,9 @@ The concept of measuring radiation exposure dates back to the early 20th century
 
 ### Example Calculation
 To illustrate the use of the millirem, consider a scenario where a person is exposed to a radiation source that delivers a dose of 0.1 rem. To convert this to millirems, simply multiply by 1,000:
-\[ 
-0.1 \text{ rem} \times 1,000 = 100 \text{ mrem} 
-\]
+$$
+0.1 \text{ rem} \times 1{,}000 = 100 \text{ mrem}
+$$
 This means the individual received an exposure of 100 millirems.
 
 ### Use of the Units

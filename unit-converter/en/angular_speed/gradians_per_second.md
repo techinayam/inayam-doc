@@ -11,13 +11,13 @@ The concept of gradians originated in the 18th century as mathematicians sought 
 
 ### Example Calculation
 To convert an angular speed of 90 degrees per second to gradians per second, you can use the following formula:
-\[ 
-\text{Angular Speed (grad/s)} = \text{Angular Speed (degrees/s)} \times \frac{10}{9} 
-\]
+$$
+\text{Angular Speed (grad/s)} = \text{Angular Speed (degrees/s)} \times \frac{10}{9}
+$$
 So, for 90 degrees per second:
-\[ 
-90 \, \text{degrees/s} \times \frac{10}{9} = 100 \, \text{grad/s} 
-\]
+$$
+90 \, \text{degrees/s} \times \frac{10}{9} = 100 \, \text{grad/s}
+$$
 
 ### Use of the Units
 Gradians per second is commonly used in fields like navigation, robotics, and physics, where understanding the rate of rotation is essential. It allows for easier calculations when dealing with angles, especially in systems that utilize a 400-point circle.
@@ -41,7 +41,7 @@ To use the Gradians per Second tool effectively, follow these steps:
    Gradians per second (grad/s) is a unit of angular speed that measures how quickly an angle is changing, using gradians as the unit of measurement.
 
 2. **How do I convert degrees per second to gradians per second?**
-   To convert degrees per second to gradians per second, multiply the degrees by \( \frac{10}{9} \).
+   To convert degrees per second to gradians per second, multiply the degrees by $\frac{10}{9}$.
 
 3. **What are the applications of gradians per second?**
    Gradians per second is commonly used in fields such as engineering, navigation, and robotics, where precise angular measurements are necessary.

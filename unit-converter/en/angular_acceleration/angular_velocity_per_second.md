@@ -12,7 +12,9 @@ The concept of angular velocity dates back to the early studies of motion by phy
 ### Example Calculation
 To illustrate the use of the angular velocity per second, consider a wheel that accelerates from rest to an angular velocity of 10 rad/s in 5 seconds. The angular acceleration can be calculated as follows:
 
-\[ \text{Angular Acceleration} = \frac{\Delta \text{Angular Velocity}}{\Delta \text{Time}} = \frac{10 \text{ rad/s} - 0 \text{ rad/s}}{5 \text{ s}} = 2 \text{ rad/s²} \]
+$$
+\text{Angular Acceleration} = \frac{\Delta \text{Angular Velocity}}{\Delta \text{Time}} = \frac{10 \text{ rad/s} - 0 \text{ rad/s}}{5 \text{ s}} = 2 \text{ rad/s²}
+$$
 
 ### Use of the Units
 Angular velocity per second is widely used in various applications, including:
@@ -38,7 +40,7 @@ To effectively use the Angular Velocity Per Second tool, follow these steps:
    Angular velocity per second (rad/s/s) measures how quickly an object's angular velocity changes over time.
 
 2. **How do I convert angular velocity to linear velocity?**
-   To convert angular velocity to linear velocity, use the formula \( v = r \cdot \omega \), where \( v \) is linear velocity, \( r \) is the radius, and \( \omega \) is angular velocity in rad/s.
+   To convert angular velocity to linear velocity, use the formula $v = r \cdot \omega$, where $v$ is linear velocity, $r$ is the radius, and $\omega$ is angular velocity in rad/s.
 
 3. **What is the difference between angular velocity and angular acceleration?**
    Angular velocity measures the speed of rotation, while angular acceleration measures the rate of change of angular velocity.

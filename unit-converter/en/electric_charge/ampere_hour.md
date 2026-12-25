@@ -12,9 +12,13 @@ The concept of measuring electric charge dates back to the early 19th century wi
 ### Example Calculation
 To illustrate how to calculate ampere-hours, consider a battery that discharges at a current of 2 amperes for 5 hours. The total charge in ampere-hours can be calculated as follows:
 
-\[ \text{Ampere-Hours (Ah)} = \text{Current (A)} \times \text{Time (h)} \]
+$$
+\text{Ampere-Hours (Ah)} = \text{Current (A)} \times \text{Time (h)}
+$$
 
-\[ \text{Ah} = 2 \, \text{A} \times 5 \, \text{h} = 10 \, \text{Ah} \]
+$$
+\text{Ah} = 2 \, \text{A} \times 5 \, \text{h} = 10 \, \text{Ah}
+$$
 
 This means the battery has a capacity of 10 ampere-hours.
 

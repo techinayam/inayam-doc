@@ -11,7 +11,9 @@ The term "megabyte" was first introduced in the 1970s as computers began to hand
 
 ### Example Calculation
 To illustrate the conversion of megabytes to bytes, consider a file size of 5 MB. To convert this to bytes, you would multiply by 1,048,576 (the number of bytes in a megabyte):
-\[ 5 \text{ MB} \times 1,048,576 \text{ bytes/MB} = 5,242,880 \text{ bytes} \]
+$$
+5 \text{ MB} \times 1{,}048{,}576 \text{ bytes/MB} = 5{,}242{,}880 \text{ bytes}
+$$
 
 ### Use of the Units
 Megabytes are commonly used in various contexts, including:

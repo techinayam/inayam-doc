@@ -12,9 +12,13 @@ The concept of brightness has evolved significantly over time. Early measurement
 ### Example Calculation
 To illustrate how to convert brightness levels, consider a scenario where you have a light source emitting 1000 lumens over an area of 10 square meters. The illuminance can be calculated as follows:
 
-\[ \text{Illuminance (lux)} = \frac{\text{Luminous Flux (lumens)}}{\text{Area (m²)}} \]
+$$
+\text{Illuminance (lux)} = \frac{\text{Luminous Flux (lumens)}}{\text{Area (m²)}}
+$$
 
-\[ \text{Illuminance} = \frac{1000 \text{ lumens}}{10 \text{ m²}} = 100 \text{ lux} \]
+$$
+\text{Illuminance} = \frac{1000 \text{ lumens}}{10 \text{ m²}} = 100 \text{ lux}
+$$
 
 ### Use of the Units
 Brightness measurements are vital in various applications, including:

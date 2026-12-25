@@ -12,7 +12,9 @@ The concept of measuring angles dates back to ancient civilizations, with the Ba
 ### Example Calculation
 To illustrate the use of degrees per hour, consider a scenario where a wheel rotates 180 degrees in 2 hours. The angular speed can be calculated as follows:
 
-\[ \text{Angular Speed} = \frac{\text{Total Degrees}}{\text{Total Time in Hours}} = \frac{180°}{2 \text{ hours}} = 90°/h \]
+$$
+\text{Angular Speed} = \frac{\text{Total Degrees}}{\text{Total Time in Hours}} = \frac{180°}{2 \text{ hours}} = 90°/h
+$$
 
 ### Use of the Units
 Degrees per hour is commonly used in various applications, including:
@@ -38,7 +40,9 @@ The degree per hour is used to measure angular speed, indicating how many degree
 
 ### 2. How do I convert degrees per hour to radians per second?
 To convert °/h to radians per second, use the formula: 
-\[ \text{Radians/second} = \frac{\text{Degrees/hour} \times \pi}{180 \times 3600} \]
+$$
+\text{Radians/second} = \frac{\text{Degrees/hour} \times \pi}{180 \times 3600}
+$$
 
 ### 3. Can I use this tool for navigation purposes?
 Yes, the degree per hour tool is useful for navigation, as it helps calculate the angular speed of moving vessels or aircraft.

@@ -18,7 +18,9 @@ The concept of equivalents dates back to the early days of chemistry when scient
 
 To illustrate the use of eq/L, consider a solution containing 0.1 moles of sulfuric acid (H₂SO₄) in one liter of solution. Since sulfuric acid can donate two protons (H⁺), its equivalent concentration would be:
 
-\[ \text{Equivalents} = \text{Moles} \times \text{Valence} = 0.1 \, \text{mol} \times 2 = 0.2 \, \text{eq/L} \]
+$$
+\text{Equivalents} = \text{Moles} \times \text{Valence} = 0.1 \, \text{mol} \times 2 = 0.2 \, \text{eq/L}
+$$
 
 ### Use of the Units
 

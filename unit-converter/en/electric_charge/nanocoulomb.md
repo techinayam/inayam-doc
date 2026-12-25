@@ -11,9 +11,9 @@ The concept of electric charge dates back to the 18th century, with significant 
 
 ### Example Calculation
 To convert coulombs to nanocoulombs, simply multiply the value in coulombs by 1,000,000,000 (or 10^9). For instance, if you have a charge of 0.002 coulombs, the conversion to nanocoulombs would be:
-\[ 
-0.002 \, \text{C} \times 1,000,000,000 \, \text{nC/C} = 2,000,000 \, \text{nC} 
-\]
+$$
+0.002 \, \text{C} \times 1{,}000{,}000{,}000 \, \text{nC/C} = 2{,}000{,}000 \, \text{nC}
+$$
 
 ### Use of the Units
 Nanocoulombs are particularly useful in fields such as electronics, where small charges are common. They are often used in calculations involving capacitors, batteries, and other electronic components, making the nanocoulomb an essential unit for engineers and scientists alike.

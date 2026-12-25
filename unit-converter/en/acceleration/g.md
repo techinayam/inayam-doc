@@ -12,15 +12,21 @@ The concept of acceleration has been studied since the time of Galileo in the 16
 ### Example Calculation
 To illustrate the use of "g," consider a scenario where a car accelerates from rest to a speed of 20 m/s in 5 seconds. The acceleration can be calculated as follows:
 
-\[ \text{Acceleration (a)} = \frac{\text{Final Velocity (v)} - \text{Initial Velocity (u)}}{\text{Time (t)}} \]
+$$
+\text{Acceleration (a)} = \frac{\text{Final Velocity (v)} - \text{Initial Velocity (u)}}{\text{Time (t)}}
+$$
 
 Substituting the values:
 
-\[ a = \frac{20 \, \text{m/s} - 0 \, \text{m/s}}{5 \, \text{s}} = 4 \, \text{m/s}² \]
+$$
+a = \frac{20 \, \text{m/s} - 0 \, \text{m/s}}{5 \, \text{s}} = 4 \, \text{m/s}²
+$$
 
 To express this acceleration in terms of "g":
 
-\[ \text{Acceleration in g} = \frac{4 \, \text{m/s}²}{9.81 \, \text{m/s}²} \approx 0.41 \, g \]
+$$
+\text{Acceleration in g} = \frac{4 \, \text{m/s}²}{9.81 \, \text{m/s}²} \approx 0.41 \, g
+$$
 
 ### Use of the Units
 The unit "g" is essential for various applications, including:

@@ -12,15 +12,19 @@ The concept of inductance was first introduced by Michael Faraday in the 19th ce
 ### Example Calculation
 To illustrate the use of the millihenry, consider a circuit with an inductor rated at 10 mH. If the current flowing through the inductor changes at a rate of 2 A/s, the induced voltage can be calculated using the formula:
 
-\[ V = L \cdot \frac{di}{dt} \]
+$$
+V = L \cdot \frac{di}{dt}
+$$
 
 Where:
-- \( V \) is the induced voltage (in volts),
-- \( L \) is the inductance (in henries),
-- \( \frac{di}{dt} \) is the rate of change of current (in amperes per second).
+- $V$ is the induced voltage (in volts),
+- $L$ is the inductance (in henries),
+- $\frac{di}{dt}$ is the rate of change of current (in amperes per second).
 
 For our example:
-\[ V = 10 \times 10^{-3} \cdot 2 = 0.02 \, \text{V} \]
+$$
+V = 10 \times 10^{-3} \cdot 2 = 0.02 \, \text{V}
+$$
 
 ### Use of the Units
 Millihenries are commonly used in various applications, including:

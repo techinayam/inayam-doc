@@ -11,9 +11,13 @@ The therm has its roots in the early 19th century when the need for a standardiz
 
 ### Example Calculation
 To convert therms to kilowatt-hours (kWh), you can use the following formula:
-\[ \text{Energy (kWh)} = \text{Energy (thm)} \times 29.3 \]
+$$
+\text{Energy (kWh)} = \text{Energy (thm)} \times 29.3
+$$
 For instance, if you have 5 therms:
-\[ 5 \, \text{thm} \times 29.3 \, \text{kWh/thm} = 146.5 \, \text{kWh} \]
+$$
+5 \, \text{thm} \times 29.3 \, \text{kWh/thm} = 146.5 \, \text{kWh}
+$$
 
 ### Use of the Units
 The therm is widely used in residential and commercial heating systems, especially in regions that rely heavily on natural gas. It is also utilized in energy audits, utility billing, and energy efficiency assessments.

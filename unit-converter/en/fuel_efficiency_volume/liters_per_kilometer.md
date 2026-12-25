@@ -18,11 +18,15 @@ The concept of measuring fuel efficiency dates back to the early 20th century wh
 
 To illustrate how to use the L/km converter, consider a vehicle that consumes 8 liters of fuel to travel 100 kilometers. To find the fuel efficiency in L/km, you would perform the following calculation:
 
-\[ \text{Fuel Efficiency (L/km)} = \frac{\text{Fuel Consumed (liters)}}{\text{Distance (km)}} \]
+$$
+\text{Fuel Efficiency (L/km)} = \frac{\text{Fuel Consumed (liters)}}{\text{Distance (km)}}
+$$
 
 In this case:
 
-\[ \text{Fuel Efficiency (L/km)} = \frac{8 \text{ liters}}{100 \text{ km}} = 0.08 \text{ L/km} \]
+$$
+\text{Fuel Efficiency (L/km)} = \frac{8 \text{ liters}}{100 \text{ km}} = 0.08 \text{ L/km}
+$$
 
 ### Use of the Units
 

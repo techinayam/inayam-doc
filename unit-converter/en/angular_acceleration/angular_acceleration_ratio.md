@@ -12,7 +12,9 @@ The concept of angular acceleration has evolved significantly since the early st
 ### Example Calculation
 To illustrate how to use the angular acceleration ratio tool, consider a scenario where a wheel increases its angular velocity from 10 rad/s to 20 rad/s in 5 seconds. The angular acceleration can be calculated as follows:
 
-\[ \text{Angular Acceleration} = \frac{\Delta \omega}{\Delta t} = \frac{20 \, \text{rad/s} - 10 \, \text{rad/s}}{5 \, \text{s}} = 2 \, \text{rad/s²} \]
+$$
+\text{Angular Acceleration} = \frac{\Delta \omega}{\Delta t} = \frac{20 \, \text{rad/s} - 10 \, \text{rad/s}}{5 \, \text{s}} = 2 \, \text{rad/s²}
+$$
 
 Using our tool, you can easily convert this value into other units or calculate further scenarios.
 

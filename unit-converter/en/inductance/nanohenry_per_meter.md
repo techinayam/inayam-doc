@@ -18,11 +18,15 @@ The concept of inductance was first introduced by Joseph Henry in the 19th centu
 
 To convert inductance from nanohenries to meters, you can use the following formula:
 
-\[ \text{Inductance (nH)} = \text{Inductance (H)} \times 10^9 \]
+$$
+\text{Inductance (nH)} = \text{Inductance (H)} \times 10^9
+$$
 
 For example, if you have an inductance of 5 nH, this can be expressed as:
 
-\[ 5 \, \text{nH} = 5 \times 10^{-9} \, \text{H} \]
+$$
+5 \, \text{nH} = 5 \times 10^{-9} \, \text{H}
+$$
 
 ### Use of the Units
 

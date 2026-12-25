@@ -9,7 +9,7 @@ Horsepower is used universally across the automotive industry, marine propulsion
 
 ### Quick Horsepower Power Conversion Reference Table
 
-Search engines frequently feature power reference tables in search snippets:
+Use this table for quick conversions:
 
 | Horsepower (Mechanical hp) | Watts (W) | Kilowatts (kW) | Metric Horsepower (PS) | BTU per Hour (BTU/h) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -46,9 +46,9 @@ $$\text{Power (kW)} = 250 \text{ hp} \times 0.7457 \text{ kW/hp} = 186.425 \text
 
 ### Related Power Unit Converters
 Convert power metrics across electrical and mechanical standards:
-- [Watt (W) Converter](https://www.inayam.co/unit-converter/power/watt) – Convert watts to horsepower.
-- [Kilowatt (kW) Converter](https://www.inayam.co/unit-converter/power/kilowatt) – Convert kilowatts to horsepower.
-- [Megawatt (MW) Converter](https://www.inayam.co/unit-converter/power/megawatt) – Convert megawatts to horsepower.
+- [Watt (W) Converter](https://www.inayam.co/unit-converter/power/watt-to-horsepower) – Convert watts to horsepower.
+- [Kilowatt (kW) Converter](https://www.inayam.co/unit-converter/power/kilowatt-to-horsepower) – Convert kilowatts to horsepower.
+- [Megawatt (MW) Converter](https://www.inayam.co/unit-converter/power/megawatt-to-horsepower) – Convert megawatts to horsepower.
 
 ---
 

@@ -12,9 +12,9 @@ The concept of measuring electric current dates back to the early 19th century w
 ### Example Calculation
 To illustrate the use of milliampere per second, consider a scenario where a circuit experiences a change in current from 10 mA to 30 mA over a period of 5 seconds. The rate of change in current can be calculated as follows:
 
-\[
+$$
 \text{Rate of Change} = \frac{\text{Final Current} - \text{Initial Current}}{\text{Time}} = \frac{30 \, \text{mA} - 10 \, \text{mA}}{5 \, \text{s}} = \frac{20 \, \text{mA}}{5 \, \text{s}} = 4 \, \text{mA/s}
-\]
+$$
 
 ### Use of the Units
 The milliampere per second unit is commonly used in various fields, including electronics, telecommunications, and electrical engineering. It helps in understanding the behavior of circuits and devices, especially when dealing with transient states or rapid changes in current.

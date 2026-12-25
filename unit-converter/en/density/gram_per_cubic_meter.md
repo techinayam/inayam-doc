@@ -11,10 +11,14 @@ The concept of density has been studied since ancient times, but the formalizati
 
 ### Example Calculation
 To calculate the density of an object, you can use the formula:
-\[ \text{Density (g/m³)} = \frac{\text{Mass (g)}}{\text{Volume (m³)}} \]
+$$
+\text{Density (g/m³)} = \frac{\text{Mass (g)}}{\text{Volume (m³)}}
+$$
 
 For instance, if you have a substance with a mass of 500 grams and a volume of 0.5 cubic meters, the density would be:
-\[ \text{Density} = \frac{500 \text{ g}}{0.5 \text{ m³}} = 1000 \text{ g/m³} \]
+$$
+\text{Density} = \frac{500 \text{ g}}{0.5 \text{ m³}} = 1000 \text{ g/m³}
+$$
 
 ### Use of the Units
 Gram per cubic meter is commonly used in fields such as chemistry, physics, and engineering. It is particularly useful for comparing the densities of gases, liquids, and solids, aiding in material selection and quality control processes.

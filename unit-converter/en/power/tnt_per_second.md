@@ -14,7 +14,9 @@ The use of TNT as a benchmark for measuring explosive energy dates back to the e
 ### Example Calculation
 To illustrate the use of the TNT per second unit, consider a scenario where an explosion releases 10 metric tons of TNT in 5 seconds. The power output can be calculated as follows:
 
-\[ \text{Power (tTNT/s)} = \frac{\text{Energy (in tTNT)}}{\text{Time (in seconds)}} = \frac{10 \, \text{tTNT}}{5 \, \text{s}} = 2 \, \text{tTNT/s} \]
+$$
+\text{Power (tTNT/s)} = \frac{\text{Energy (in tTNT)}}{\text{Time (in seconds)}} = \frac{10 \, \text{tTNT}}{5 \, \text{s}} = 2 \, \text{tTNT/s}
+$$
 
 ### Use of the Units
 The TNT per second unit is commonly used in various applications, including:

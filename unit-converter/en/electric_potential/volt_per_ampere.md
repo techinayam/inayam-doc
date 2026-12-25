@@ -12,9 +12,9 @@ The concept of electrical resistance dates back to the early 19th century, with 
 ### Example Calculation
 To illustrate the relationship between volts, amperes, and ohms, consider a circuit with a voltage of 10 volts and a current of 2 amperes. Using Ohm's Law:
 
-\[ 
-R = \frac{V}{I} = \frac{10 \text{ V}}{2 \text{ A}} = 5 \text{ Ω} 
-\]
+$$
+R = \frac{V}{I} = \frac{10 \text{ V}}{2 \text{ A}} = 5 \text{ Ω}
+$$
 
 This calculation shows that the resistance in this circuit is 5 ohms.
 
@@ -41,7 +41,7 @@ For more detailed calculations and conversions, visit our [Volt per Ampere Tool]
    - Volt per ampere is a unit of measurement that represents electrical resistance, derived from Ohm's Law.
 
 2. **How do I convert volts to amperes?**
-   - To convert volts to amperes, you can rearrange Ohm's Law: \( I = \frac{V}{R} \), where I is current, V is voltage, and R is resistance.
+   - To convert volts to amperes, you can rearrange Ohm's Law: $I = \frac{V}{R}$, where I is current, V is voltage, and R is resistance.
 
 3. **What is the relationship between volts, amperes, and ohms?**
    - The relationship is defined by Ohm's Law: Voltage (V) = Current (I) × Resistance (R).

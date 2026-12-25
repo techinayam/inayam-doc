@@ -18,7 +18,9 @@ The concept of measuring fuel efficiency has evolved significantly over the year
 
 To illustrate how to use the kilometers per kilogram converter, consider a vehicle that travels 300 kilometers while consuming 15 kilograms of fuel. The calculation would be:
 
-\[ \text{Fuel Efficiency} = \frac{\text{Distance}}{\text{Fuel Consumed}} = \frac{300 \text{ km}}{15 \text{ kg}} = 20 \text{ km/kg} \]
+$$
+\text{Fuel Efficiency} = \frac{\text{Distance}}{\text{Fuel Consumed}} = \frac{300 \text{ km}}{15 \text{ kg}} = 20 \text{ km/kg}
+$$
 
 This means the vehicle travels 20 kilometers for every kilogram of fuel consumed.
 

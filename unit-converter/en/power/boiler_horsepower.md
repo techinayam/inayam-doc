@@ -12,11 +12,15 @@ The concept of horsepower dates back to the late 18th century when James Watt in
 ### Example Calculation
 To convert boiler horsepower to kilowatts, you can use the following formula:
 
-\[ \text{Power (kW)} = \text{Boiler Horsepower (hp(S))} \times 9.81 \]
+$$
+\text{Power (kW)} = \text{Boiler Horsepower (hp(S))} \times 9.81
+$$
 
 For example, if you have a boiler rated at 10 hp(S):
 
-\[ \text{Power (kW)} = 10 \times 9.81 = 98.1 \text{ kW} \]
+$$
+\text{Power (kW)} = 10 \times 9.81 = 98.1 \text{ kW}
+$$
 
 ### Use of the Units
 Boiler horsepower is primarily used in the design and operation of steam boilers. It helps engineers determine the appropriate size and capacity of a boiler for specific applications. Industries such as food processing, chemical manufacturing, and power generation rely on accurate boiler horsepower measurements to ensure efficient operation and compliance with safety regulations.

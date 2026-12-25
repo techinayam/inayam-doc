@@ -12,16 +12,20 @@ The concept of inductance was first introduced by Michael Faraday in the 19th ce
 ### Example Calculation
 To illustrate the use of the nanohenry, consider an inductor with an inductance of 10 nH. If the current flowing through the inductor is 5 A, the energy stored in the magnetic field can be calculated using the formula:
 
-\[ E = \frac{1}{2} L I^2 \]
+$$
+E = \frac{1}{2} L I^2
+$$
 
 Where:
-- \( E \) is the energy in joules,
-- \( L \) is the inductance in henries,
-- \( I \) is the current in amperes.
+- $E$ is the energy in joules,
+- $L$ is the inductance in henries,
+- $I$ is the current in amperes.
 
 Substituting the values:
 
-\[ E = \frac{1}{2} \times 10 \times 10^{-9} \times (5)^2 = 1.25 \times 10^{-8} \text{ joules} \]
+$$
+E = \frac{1}{2} \times 10 \times 10^{-9} \times (5)^2 = 1.25 \times 10^{-8} \text{ joules}
+$$
 
 ### Use of the Units
 The nanohenry is particularly useful in high-frequency applications such as RF (radio frequency) circuits, where inductors with very low inductance values are required. It is also used in the design of filters, oscillators, and other electronic components.

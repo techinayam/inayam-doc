@@ -12,9 +12,11 @@ The concept of measuring radiation exposure dates back to the early 20th century
 ### Example Calculation
 To illustrate how to convert rads to grays, consider a scenario where a patient receives a dose of 300 rads during radiation therapy. To convert this to grays, you would use the following formula:
 
-\[ \text{Dose in Gy} = \frac{\text{Dose in rads}}{100} \]
+$$
+\text{Dose in Gy} = \frac{\text{Dose in rads}}{100}
+$$
 
-So, \( 300 \text{ rads} = \frac{300}{100} = 3 \text{ Gy} \).
+So, $300 \text{ rads} = \frac{300}{100} = 3 \text{ Gy}$.
 
 ### Use of the Units
 The rad is primarily used in medical settings, particularly in radiation therapy, where precise dosages are critical for effective treatment while minimizing harm to surrounding healthy tissues. It is also used in research and safety assessments in nuclear facilities and laboratories.

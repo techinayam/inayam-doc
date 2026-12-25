@@ -11,9 +11,13 @@ The concept of acceleration has been studied since the time of Galileo and Newto
 
 ### Example Calculation
 To illustrate how to use the light year per second squared unit, consider an object accelerating at a rate of 1 ly/s². If it starts from rest, after one year, it will have traveled approximately 0.5 light years. This is calculated using the formula for distance under constant acceleration:  
-\[ \text{Distance} = \frac{1}{2} \times \text{acceleration} \times \text{time}^2 \]  
+$$
+\text{Distance} = \frac{1}{2} \times \text{acceleration} \times \text{time}^2
+$$
 Substituting the values:  
-\[ \text{Distance} = \frac{1}{2} \times 1 \, \text{ly/s²} \times (1 \, \text{year})^2 = 0.5 \, \text{ly} \]
+$$
+\text{Distance} = \frac{1}{2} \times 1 \, \text{ly/s²} \times (1 \, \text{year})^2 = 0.5 \, \text{ly}
+$$
 
 ### Use of the Units
 The light year per second squared is primarily used in astrophysics, particularly in calculations involving the motion of stars, galaxies, and other celestial objects. It helps scientists understand how quickly these objects can accelerate and the implications for their trajectories and interactions.

@@ -18,9 +18,9 @@ The concept of measuring fuel efficiency dates back to the early days of the aut
 
 To illustrate how to use the pints per mile converter, consider a vehicle that consumes 8 pints of fuel over a distance of 100 miles. To calculate the fuel efficiency in pints per mile, divide the total pints by the distance:
 
-\[ 
-\text{Fuel Efficiency} = \frac{8 \text{ pints}}{100 \text{ miles}} = 0.08 \text{ pt/mi} 
-\]
+$$
+\text{Fuel Efficiency} = \frac{8 \text{ pints}}{100 \text{ miles}} = 0.08 \text{ pt/mi}
+$$
 
 ### Use of the Units
 

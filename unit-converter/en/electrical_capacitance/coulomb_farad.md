@@ -18,11 +18,15 @@ The concept of capacitance and the units associated with it have evolved over ti
 
 To convert coulombs to farads, you can use the formula:
 
-\[ \text{Capacitance (F)} = \frac{\text{Charge (C)}}{\text{Voltage (V)}} \]
+$$
+\text{Capacitance (F)} = \frac{\text{Charge (C)}}{\text{Voltage (V)}}
+$$
 
 For instance, if you have a charge of 10 coulombs and a voltage of 5 volts, the capacitance would be:
 
-\[ \text{Capacitance} = \frac{10 \, \text{C}}{5 \, \text{V}} = 2 \, \text{F} \]
+$$
+\text{Capacitance} = \frac{10 \, \text{C}}{5 \, \text{V}} = 2 \, \text{F}
+$$
 
 ### Use of the Units
 

@@ -11,9 +11,9 @@ The concept of measuring speed dates back to ancient civilizations, but the stan
 
 ### Example Calculation
 To convert a speed of 1000 millimeters per second to meters per second, you can use the following formula:
-\[ 
-\text{Speed (m/s)} = \text{Speed (mm/s)} \times 0.001 
-\]
+$$
+\text{Speed (m/s)} = \text{Speed (mm/s)} \times 0.001
+$$
 Thus, 1000 mm/s equals 1 m/s.
 
 ### Use of the Units

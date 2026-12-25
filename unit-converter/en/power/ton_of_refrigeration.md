@@ -12,11 +12,15 @@ The concept of refrigeration dates back to ancient civilizations, but the term "
 ### Example Calculation
 To illustrate the use of the ton of refrigeration, consider a scenario where you need to determine the cooling capacity required for a room. If the room requires cooling at a rate of 12,000 BTUs (British Thermal Units) per hour, you can convert this to tons of refrigeration using the following formula:
 
-\[ \text{Cooling Capacity (TR)} = \frac{\text{BTUs per hour}}{12,000} \]
+$$
+\text{Cooling Capacity (TR)} = \frac{\text{BTUs per hour}}{12{,}000}
+$$
 
 For 12,000 BTUs per hour:
 
-\[ \text{Cooling Capacity (TR)} = \frac{12,000}{12,000} = 1 \text{ TR} \]
+$$
+\text{Cooling Capacity (TR)} = \frac{12{,}000}{12{,}000} = 1 \text{ TR}
+$$
 
 ### Use of the Units
 The ton of refrigeration is primarily used in the HVAC and refrigeration industries to specify the cooling capacity of air conditioning units, chillers, and refrigeration systems. Understanding this unit helps engineers and technicians design systems that meet specific cooling requirements while optimizing energy efficiency.

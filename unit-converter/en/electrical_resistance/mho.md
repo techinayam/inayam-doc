@@ -12,15 +12,15 @@ The concept of electrical conductance has evolved significantly since the early 
 ### Example Calculation
 To illustrate the use of mho, consider a circuit where the resistance is 5 ohms. The conductance (in mho) can be calculated using the formula:
 
-\[ 
-\text{Conductance (℧)} = \frac{1}{\text{Resistance (Ω)}} 
-\]
+$$
+\text{Conductance (℧)} = \frac{1}{\text{Resistance (Ω)}}
+$$
 
 Thus, for a resistance of 5 ohms:
 
-\[ 
-\text{Conductance} = \frac{1}{5} = 0.2 \, \text{℧} 
-\]
+$$
+\text{Conductance} = \frac{1}{5} = 0.2 \, \text{℧}
+$$
 
 ### Use of the Units
 Mho is primarily used in electrical engineering, telecommunications, and physics to measure the conductance of materials and components. Understanding this unit is essential for designing circuits, analyzing electrical systems, and ensuring safety in electrical applications.

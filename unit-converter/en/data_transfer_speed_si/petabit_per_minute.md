@@ -11,9 +11,9 @@ The concept of measuring data transfer speeds has evolved significantly since th
 
 ### Example Calculation
 To illustrate how petabits per minute work, consider a scenario where a data center is capable of transferring 2 Pbps. In one minute, this facility would transfer:
-\[ 
+$$
 2 \, \text{Pbps} \times 60 \, \text{seconds} = 120 \, \text{petabits}
-\]
+$$
 This calculation highlights the immense capacity of modern data transfer technologies.
 
 ### Use of the Units

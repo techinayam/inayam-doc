@@ -12,15 +12,19 @@ The concept of electrical conductance dates back to the early studies of electri
 ### Example Calculation
 To illustrate the use of kiloohm per volt, consider a circuit where a voltage of 10 volts is applied across a resistor with a conductance of 2 kΩ/V. The current (I) flowing through the circuit can be calculated using Ohm's Law:
 
-\[ I = \frac{V}{R} \]
+$$
+I = \frac{V}{R}
+$$
 
 Where:
-- \( V \) = Voltage (10 volts)
-- \( R \) = Resistance (0.5 kΩ, since 1 kΩ/V = 1/1000 Ω/V)
+- $V$ = Voltage (10 volts)
+- $R$ = Resistance (0.5 kΩ, since 1 kΩ/V = 1/1000 Ω/V)
 
 Thus, the current would be:
 
-\[ I = \frac{10}{0.5} = 20 \, \text{A} \]
+$$
+I = \frac{10}{0.5} = 20 \, \text{A}
+$$
 
 ### Use of the Units
 Kiloohm per volt is widely used in various applications, including:

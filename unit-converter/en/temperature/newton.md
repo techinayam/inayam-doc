@@ -12,9 +12,9 @@ The concept of force has evolved significantly since the time of Sir Isaac Newto
 ### Example Calculation
 To illustrate the use of Newtons, consider a scenario where a force of 10 Newtons is applied to a mass of 2 kilograms. According to Newton's second law (F = ma), the acceleration can be calculated as follows:
 
-\[ 
-a = \frac{F}{m} = \frac{10 \, \text{N}}{2 \, \text{kg}} = 5 \, \text{m/s}^2 
-\]
+$$
+a = \frac{F}{m} = \frac{10 \, \text{N}}{2 \, \text{kg}} = 5 \, \text{m/s}^2
+$$
 
 This example demonstrates how the Newton is used to quantify force and calculate acceleration.
 

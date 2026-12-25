@@ -11,9 +11,9 @@ The concept of frequency measurement has evolved significantly since the introdu
 
 ### Example Calculation
 To convert a frequency of 500 terahertz (THz) to femtahertz (fHz), you would use the following calculation:
-\[ 
-500 \, \text{THz} = 500 \times 10^{12} \, \text{Hz} = 500 \times 10^{12} \times 10^{15} \, \text{fHz} = 500 \times 10^{3} \, \text{fHz} = 500,000 \, \text{fHz} 
-\]
+$$
+500 \, \text{THz} = 500 \times 10^{12} \, \text{Hz} = 500 \times 10^{12} \times 10^{15} \, \text{fHz} = 500 \times 10^{3} \, \text{fHz} = 500{,}000 \, \text{fHz}
+$$
 
 ### Use of the Units
 Femtahertz is commonly used in fields such as:

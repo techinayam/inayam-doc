@@ -36,19 +36,13 @@ To utilize the Torr unit converter tool on our website, follow these simple step
 
 ### Frequently Asked Questions (FAQ)
 
-1. **What is 100 miles to km?**
-   - 100 miles is approximately 160.934 kilometers.
+1. **Is one torr the same as one mmHg?**
+   - Almost. They differ by less than one part in a million, so in practice you can treat them as equal.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the bar value by 100,000 (1 bar = 100,000 Pa).
+2. **How do I convert torr to pascal?**
+   - Multiply by 133.322. For example, 5 Torr = 666.612 Pa.
 
-3. **What is the difference between tonne and kg?**
-   - 1 tonne is equal to 1,000 kilograms.
-
-4. **How can I calculate the date difference?**
-   - Use our date difference calculator to input two dates and find the duration between them.
-
-5. **What is the conversion from milliampere to ampere?**
-   - To convert milliampere to ampere, divide the milliampere value by 1,000 (1 mA = 0.001 A).
+3. **How do I convert torr to atmosphere?**
+   - Divide by 760. For example, 5 Torr = 0.00657895 atm.
 
 By utilizing the Torr unit converter tool, you can easily navigate the complexities of pressure measurements and enhance your understanding of various scientific calculations. This tool is designed to provide you with accurate and efficient conversions, ensuring you have the resources needed for your projects.

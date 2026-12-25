@@ -18,7 +18,9 @@ The concept of capacitance emerged in the 18th century with the invention of the
 
 To illustrate the use of the Electrical Capacitance tool, consider a capacitor with a capacitance of 10 microfarads (µF). To convert this value to farads, you would use the conversion factor:
 
-\[ 10 \, \mu F = 10 \times 10^{-6} \, F = 0.00001 \, F \]
+$$
+10 \, \mu F = 10 \times 10^{-6} \, F = 0.00001 \, F
+$$
 
 Using our tool, simply input "10 microfarads" and select the desired output unit to see the conversion.
 

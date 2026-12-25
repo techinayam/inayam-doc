@@ -11,9 +11,9 @@ The concept of measuring mass in micrograms emerged with the development of the 
 
 ### Example Calculation
 To convert grams to micrograms, simply multiply the number of grams by 1,000,000. For instance, if you have 0.5 grams of a substance, the conversion to micrograms would be:
-\[ 
-0.5 \, \text{g} \times 1,000,000 = 500,000 \, \mu g 
-\]
+$$
+0.5 \, \text{g} \times 1{,}000{,}000 = 500{,}000 \, \mu g
+$$
 
 ### Use of the Units
 Micrograms are particularly useful in various applications, including:

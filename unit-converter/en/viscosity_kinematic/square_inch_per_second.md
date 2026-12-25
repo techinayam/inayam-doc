@@ -12,9 +12,9 @@ The concept of viscosity dates back to the 17th century when scientists began to
 ### Example Calculation
 To illustrate the use of square inch per second, consider a fluid with a kinematic viscosity of 5 in²/s. If you want to convert this to square meters per second, you can use the conversion factor where 1 in² = 0.00064516 m². Thus, the conversion would be:
 
-\[ 
-5 \, \text{in²/s} \times 0.00064516 \, \text{m²/in²} = 0.0000032258 \, \text{m²/s} 
-\]
+$$
+5 \, \text{in²/s} \times 0.00064516 \, \text{m²/in²} = 0.0000032258 \, \text{m²/s}
+$$
 
 ### Use of the Units
 Square inch per second is commonly used in industries such as automotive, aerospace, and chemical engineering. It helps engineers and scientists evaluate the performance of lubricants, fuels, and other fluids, ensuring optimal operation in machinery and processes.

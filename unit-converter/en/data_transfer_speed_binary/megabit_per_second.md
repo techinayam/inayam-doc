@@ -12,9 +12,13 @@ The concept of measuring data transfer rates has evolved significantly since the
 ### Example Calculation
 To illustrate the use of the megabit per second, consider a scenario where you are downloading a file that is 100 megabits in size. If your internet speed is 10 Mb/s, the time it would take to download the file can be calculated as follows:
 
-\[ \text{Time (seconds)} = \frac{\text{File Size (Mb)}}{\text{Speed (Mb/s)}} \]
+$$
+\text{Time (seconds)} = \frac{\text{File Size (Mb)}}{\text{Speed (Mb/s)}}
+$$
 
-\[ \text{Time} = \frac{100 \text{ Mb}}{10 \text{ Mb/s}} = 10 \text{ seconds} \]
+$$
+\text{Time} = \frac{100 \text{ Mb}}{10 \text{ Mb/s}} = 10 \text{ seconds}
+$$
 
 ### Use of the Units
 The megabit per second is widely used in various applications, including:

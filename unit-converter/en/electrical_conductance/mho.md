@@ -12,15 +12,19 @@ The concept of electrical conductance has evolved significantly since the early 
 ### Example Calculation
 To illustrate how to use the mho, consider a circuit with a resistance of 5 ohms. The conductance (G) can be calculated using the formula:
 
-\[ G = \frac{1}{R} \]
+$$
+G = \frac{1}{R}
+$$
 
 Where:
-- \( G \) = conductance in mhos
-- \( R \) = resistance in ohms
+- $G$ = conductance in mhos
+- $R$ = resistance in ohms
 
 For our example:
 
-\[ G = \frac{1}{5} = 0.2 \, \text{mho} \]
+$$
+G = \frac{1}{5} = 0.2 \, \text{mho}
+$$
 
 This means that the circuit has a conductance of 0.2 mhos, indicating how well it can conduct electrical current.
 

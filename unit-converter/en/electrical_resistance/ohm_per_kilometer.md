@@ -14,9 +14,9 @@ To illustrate the use of ohm per kilometer, consider a copper wire with a resist
 
 1. Convert 500 meters to kilometers: 500 m = 0.5 km
 2. Multiply the resistance per kilometer by the length: 
-   \[
+   $$
    \text{Total Resistance} = 0.02 \, \Omega/\text{km} \times 0.5 \, \text{km} = 0.01 \, \Omega
-   \]
+   $$
 
 ### Use of the Units
 Ohm per kilometer is widely used in various fields, including telecommunications, electrical engineering, and power distribution. It helps engineers and technicians assess the performance of cables and wires, ensuring that electrical systems operate efficiently and safely.

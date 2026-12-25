@@ -12,7 +12,9 @@ The concept of capacitance dates back to the 18th century, with the invention of
 ### Example Calculation
 To illustrate the use of W/F, consider a capacitor with a capacitance of 2 Farads that stores energy at a power level of 10 Watts. The calculation would be as follows:
 
-\[ \text{Energy Stored} = \frac{\text{Power}}{\text{Capacitance}} = \frac{10 \text{ W}}{2 \text{ F}} = 5 \text{ W/F} \]
+$$
+\text{Energy Stored} = \frac{\text{Power}}{\text{Capacitance}} = \frac{10 \text{ W}}{2 \text{ F}} = 5 \text{ W/F}
+$$
 
 This means that for every Farad of capacitance, the capacitor can store 5 Watts of energy.
 

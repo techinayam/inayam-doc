@@ -6,7 +6,9 @@ The weight percent, denoted as %wt, is a unit of concentration that expresses th
 ### Standardization
 Weight percent is standardized across various industries and scientific disciplines. It is essential for ensuring consistency in formulations, especially in pharmaceuticals and chemical manufacturing. The formula for calculating weight percent is straightforward:
 
-\[ \text{Weight Percent (%wt)} = \left( \frac{\text{Mass of Solute}}{\text{Total Mass of Solution}} \right) \times 100 \]
+$$
+\text{Weight Percent (\%wt)} = \left( \frac{\text{Mass of Solute}}{\text{Total Mass of Solution}} \right) \times 100
+$$
 
 ### History and Evolution
 The concept of weight percent has evolved over time, originating from the need for standardized measurements in scientific research. As analytical techniques advanced, the importance of accurate concentration measurements became paramount, leading to the widespread adoption of weight percent in laboratory settings.
@@ -14,7 +16,9 @@ The concept of weight percent has evolved over time, originating from the need f
 ### Example Calculation
 To illustrate how to calculate weight percent, consider a solution containing 5 grams of salt dissolved in 95 grams of water. The total mass of the solution is 100 grams. The weight percent of salt in the solution would be calculated as follows:
 
-\[ \text{Weight Percent of Salt} = \left( \frac{5 \text{ g}}{100 \text{ g}} \right) \times 100 = 5\% \]
+$$
+\text{Weight Percent of Salt} = \left( \frac{5 \text{ g}}{100 \text{ g}} \right) \times 100 = 5\%
+$$
 
 ### Use of the Units
 Weight percent is widely used in various applications, including:

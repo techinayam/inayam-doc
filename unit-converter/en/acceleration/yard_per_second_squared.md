@@ -12,11 +12,15 @@ The concept of acceleration has been studied since the time of Galileo and Newto
 ### Example Calculation
 To illustrate the use of yard per second squared, consider a car accelerating from rest to a speed of 30 yards per second in 5 seconds. The acceleration can be calculated using the formula:
 
-\[ \text{Acceleration} = \frac{\text{Final Velocity} - \text{Initial Velocity}}{\text{Time}} \]
+$$
+\text{Acceleration} = \frac{\text{Final Velocity} - \text{Initial Velocity}}{\text{Time}}
+$$
 
 Substituting the values:
 
-\[ \text{Acceleration} = \frac{30 \, \text{yd/s} - 0 \, \text{yd/s}}{5 \, \text{s}} = 6 \, \text{yd/s}² \]
+$$
+\text{Acceleration} = \frac{30 \, \text{yd/s} - 0 \, \text{yd/s}}{5 \, \text{s}} = 6 \, \text{yd/s}²
+$$
 
 ### Use of the Units
 Yard per second squared is commonly used in various applications, including:

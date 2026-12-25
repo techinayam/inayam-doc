@@ -11,9 +11,9 @@ The term "poise" is named after the French scientist Jean Louis Marie Poiseuille
 
 ### Example Calculation
 To illustrate how to use the poise unit, consider a fluid with a viscosity of 5 P. To convert this to pascal-seconds, you would multiply by 0.1:
-\[ 
-5 \, \text{P} \times 0.1 = 0.5 \, \text{Pa·s} 
-\]
+$$
+5 \, \text{P} \times 0.1 = 0.5 \, \text{Pa·s}
+$$
 This conversion is essential for engineers and scientists who require precise measurements in their calculations.
 
 ### Use of the Units

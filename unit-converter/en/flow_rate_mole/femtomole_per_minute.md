@@ -12,7 +12,9 @@ The concept of measuring substances at the molecular level dates back to the ear
 ### Example Calculation
 To illustrate the use of fmol/min, consider a scenario where a biochemical reaction produces 5 femtomoles of a substance in 2 minutes. To find the flow rate in fmol/min, you would divide the total amount by the time:
 
-\[ \text{Flow Rate} = \frac{5 \, \text{fmol}}{2 \, \text{min}} = 2.5 \, \text{fmol/min} \]
+$$
+\text{Flow Rate} = \frac{5 \, \text{fmol}}{2 \, \text{min}} = 2.5 \, \text{fmol/min}
+$$
 
 ### Use of the Units
 Femtomole per minute is widely used in various scientific fields, including:

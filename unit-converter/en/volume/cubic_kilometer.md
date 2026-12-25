@@ -11,9 +11,9 @@ The concept of measuring volume dates back to ancient civilizations, but the cub
 
 ### Example Calculation
 To illustrate the use of the cubic kilometer, consider a lake with a volume of 5 km³. If you wish to convert this volume into cubic meters, the calculation would be:
-\[ 
-5 \, \text{km}³ \times 1,000,000,000 \, \text{m}³/\text{km}³ = 5,000,000,000 \, \text{m}³ 
-\]
+$$
+5 \, \text{km}³ \times 1{,}000{,}000{,}000 \, \text{m}³/\text{km}³ = 5{,}000{,}000{,}000 \, \text{m}³
+$$
 
 ### Use of the Units
 Cubic kilometers are particularly useful in fields such as hydrology, where they can represent the volume of water in lakes, rivers, and reservoirs. Additionally, they are used in meteorology to quantify atmospheric volumes and in geology to describe the volume of rock formations.

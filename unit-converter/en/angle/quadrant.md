@@ -11,9 +11,9 @@ The concept of dividing circles into quadrants dates back to ancient civilizatio
 
 ### Example Calculation
 To convert an angle from degrees to quadrants, simply divide the degree measurement by 90. For example, if you have an angle of 270 degrees, the calculation would be:
-\[ 
-\text{Quadrants} = \frac{270 \text{ degrees}}{90} = 3 \text{ qtr} 
-\]
+$$
+\text{Quadrants} = \frac{270 \text{ degrees}}{90} = 3 \text{ qtr}
+$$
 This means that 270 degrees is equivalent to 3 quadrants.
 
 ### Use of the Units

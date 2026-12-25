@@ -12,11 +12,15 @@ The concept of density has been utilized since ancient times, but the specific m
 ### Example Calculation
 To calculate the density of a substance in ounces per cubic inch, you can use the formula:
 
-\[ \text{Density (oz/in³)} = \frac{\text{Mass (oz)}}{\text{Volume (in³)}} \]
+$$
+\text{Density (oz/in³)} = \frac{\text{Mass (oz)}}{\text{Volume (in³)}}
+$$
 
 For example, if a metal block weighs 10 ounces and occupies a volume of 2 cubic inches, the density would be:
 
-\[ \text{Density} = \frac{10 \text{ oz}}{2 \text{ in³}} = 5 \text{ oz/in³} \]
+$$
+\text{Density} = \frac{10 \text{ oz}}{2 \text{ in³}} = 5 \text{ oz/in³}
+$$
 
 ### Use of the Units
 Understanding density in ounces per cubic inch is vital for various applications, including:

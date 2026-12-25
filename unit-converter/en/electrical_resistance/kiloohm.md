@@ -12,9 +12,9 @@ The concept of electrical resistance dates back to the early 19th century, with 
 ### Example Calculation
 To convert resistance from ohms to kiloohms, simply divide the resistance value by 1,000. For instance, if you have a resistance of 5,000 ohms, the conversion to kiloohms would be:
 
-\[ 
-5,000 \, \text{Ω} \div 1,000 = 5 \, \text{kΩ} 
-\]
+$$
+5{,}000 \, \text{Ω} \div 1{,}000 = 5 \, \text{kΩ}
+$$
 
 ### Use of the Units
 Kiloohms are commonly used in various applications, including circuit design, electronics, and telecommunications. They help in determining the resistance of components like resistors, capacitors, and inductors, which are essential for the proper functioning of electrical circuits.

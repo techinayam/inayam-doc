@@ -12,9 +12,9 @@ The concept of measuring angular speed has evolved over centuries, with early st
 ### Example Calculation
 To illustrate the use of twists per second, consider a wheel that completes 5 full rotations in 2 seconds. The angular speed in tps can be calculated as follows:
 
-\[
+$$
 \text{tps} = \frac{\text{Number of Rotations}}{\text{Time in Seconds}} = \frac{5 \text{ rotations}}{2 \text{ seconds}} = 2.5 \text{ tps}
-\]
+$$
 
 ### Use of the Units
 Twists per second is widely used in various applications, including:

@@ -13,7 +13,9 @@ The concept of electric current has evolved significantly since the 19th century
 
 ### Example Calculation
 To illustrate the use of the volt per ohm, consider a circuit with a voltage of 12 volts and a resistance of 4 ohms. Using Ohm's Law:
-\[ I = \frac{V}{R} = \frac{12V}{4Ω} = 3A \]
+$$
+I = \frac{V}{R} = \frac{12V}{4Ω} = 3A
+$$
 Thus, the current flowing through the circuit is 3 amperes, which can also be expressed as 3 V/Ω.
 
 ### Use of the Units

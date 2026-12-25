@@ -12,16 +12,20 @@ The concept of capacitance emerged in the 18th century, with early experiments c
 ### Example Calculation
 To illustrate the use of farads in practical scenarios, consider a capacitor with a capacitance of 10 microfarads (10 µF). If this capacitor is connected to a 5-volt power supply, the charge stored can be calculated using the formula:
 
-\[ Q = C \times V \]
+$$
+Q = C \times V
+$$
 
 Where:
-- \( Q \) is the charge in coulombs,
-- \( C \) is the capacitance in farads,
-- \( V \) is the voltage in volts.
+- $Q$ is the charge in coulombs,
+- $C$ is the capacitance in farads,
+- $V$ is the voltage in volts.
 
 Substituting the values:
 
-\[ Q = 10 \times 10^{-6} F \times 5 V = 5 \times 10^{-5} C \]
+$$
+Q = 10 \times 10^{-6} F \times 5 V = 5 \times 10^{-5} C
+$$
 
 This calculation demonstrates how capacitance directly influences the amount of electric charge a capacitor can store.
 

@@ -20,7 +20,9 @@ To illustrate how to use the gram per cubic meter converter, consider the follow
 
 If you have a substance with a mass of 500 grams and it occupies a volume of 2 cubic meters, the concentration in g/m³ can be calculated as follows:
 
-\[ \text{Concentration (g/m³)} = \frac{\text{Mass (g)}}{\text{Volume (m³)}} = \frac{500 \text{ g}}{2 \text{ m³}} = 250 \text{ g/m³} \]
+$$
+\text{Concentration (g/m³)} = \frac{\text{Mass (g)}}{\text{Volume (m³)}} = \frac{500 \text{ g}}{2 \text{ m³}} = 250 \text{ g/m³}
+$$
 
 ### Use of the Units
 

@@ -18,9 +18,13 @@ The concept of torque has been around since ancient times, but the formalization
 
 To illustrate the use of the meganewton meter, consider a scenario where a force of 2 MN is applied at a distance of 3 meters from the pivot point. The torque can be calculated as follows:
 
-\[ \text{Torque (MN·m)} = \text{Force (MN)} \times \text{Distance (m)} \]
+$$
+\text{Torque (MN·m)} = \text{Force (MN)} \times \text{Distance (m)}
+$$
 
-\[ \text{Torque} = 2 \, \text{MN} \times 3 \, \text{m} = 6 \, \text{MN·m} \]
+$$
+\text{Torque} = 2 \, \text{MN} \times 3 \, \text{m} = 6 \, \text{MN·m}
+$$
 
 ### Use of the Units
 

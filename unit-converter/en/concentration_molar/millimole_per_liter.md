@@ -11,9 +11,9 @@ The concept of measuring concentration dates back to the early developments in c
 
 ### Example Calculation
 To convert a concentration from moles per liter (mol/L) to millimoles per liter (mmol/L), simply multiply by 1,000. For instance, if a solution has a concentration of 0.5 mol/L, the equivalent concentration in mmol/L would be:
-\[ 
-0.5 \, \text{mol/L} \times 1000 = 500 \, \text{mmol/L} 
-\]
+$$
+0.5 \, \text{mol/L} \times 1000 = 500 \, \text{mmol/L}
+$$
 
 ### Use of the Units
 Millimoles per liter are widely used in various applications, including:

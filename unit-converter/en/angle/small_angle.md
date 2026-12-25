@@ -11,9 +11,13 @@ The concept of measuring angles dates back to ancient civilizations, where angle
 
 ### Example Calculation
 To illustrate the use of the Small Angle Converter, consider converting 30 degrees to radians. The formula for conversion is:
-\[ \text{Radians} = \text{Degrees} \times \frac{\pi}{180} \]
+$$
+\text{Radians} = \text{Degrees} \times \frac{\pi}{180}
+$$
 Thus, 
-\[ 30° \times \frac{\pi}{180} = \frac{\pi}{6} \text{ radians} \]
+$$
+30° \times \frac{\pi}{180} = \frac{\pi}{6} \text{ radians}
+$$
 
 ### Use of the Units
 The Small Angle Converter is essential for various applications, including:
@@ -39,16 +43,13 @@ For optimal usage of the Small Angle Converter, consider the following tips:
 1. **What is the Small Angle Converter?**
    The Small Angle Converter is a tool that allows users to convert angles between different units, including degrees, radians, and gradians.
 
-2. **How do I convert 100 miles to kilometers using this tool?**
-   While the Small Angle Converter focuses on angle measurements, you can use a separate distance conversion tool for converting 100 miles to kilometers.
-
-3. **What is the relationship between degrees and radians?**
+2. **What is the relationship between degrees and radians?**
    Degrees and radians are two different units for measuring angles. To convert degrees to radians, multiply by π/180.
 
-4. **Can I use the Small Angle Converter for large angles?**
+3. **Can I use the Small Angle Converter for large angles?**
    The tool is optimized for small angles, but it can also handle larger angles. However, for large angle calculations, consider using trigonometric functions directly.
 
-5. **Is the Small Angle Converter free to use?**
+4. **Is the Small Angle Converter free to use?**
    Yes, the Small Angle Converter is available for free on our website. Simply visit [this link](https://www.inayam.co/unit-converter/angle) to access the tool.
 
 By utilizing the Small Angle Converter, users can enhance their understanding of angle measurements and improve their efficiency in various applications. This tool not only simplifies calculations but also ensures accuracy, making it an invaluable resource for professionals and students alike.

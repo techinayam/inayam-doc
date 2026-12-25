@@ -12,9 +12,9 @@ The concept of electric potential has evolved significantly since the early days
 ### Example Calculation
 To illustrate how to use the erg per statcoulomb, consider a scenario where an electric field exerts a force of 1 erg on a charge of 1 statcoulomb. The electric potential (V) can be calculated as follows:
 
-\[ 
-V = \frac{\text{Energy (in ergs)}}{\text{Charge (in statC)}} = \frac{1 \text{ erg}}{1 \text{ statC}} = 1 \text{ erg/statC} 
-\]
+$$
+V = \frac{\text{Energy (in ergs)}}{\text{Charge (in statC)}} = \frac{1 \text{ erg}}{1 \text{ statC}} = 1 \text{ erg/statC}
+$$
 
 ### Use of the Units
 The erg per statcoulomb is primarily used in theoretical physics and electrical engineering calculations, particularly in contexts involving electrostatic forces and energy. It is crucial for understanding the behavior of charged particles and the energy dynamics within electric fields.

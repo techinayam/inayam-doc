@@ -12,11 +12,15 @@ The concept of the REM was introduced in the mid-20th century as a way to expres
 ### Example Calculation
 To illustrate the use of the REM unit, consider a scenario where a person is exposed to a radiation dose of 50 millisieverts (mSv). To convert this to REM, you would use the following calculation:
 
-\[ \text{Dose in REM} = \text{Dose in mSv} \times 0.1 \]
+$$
+\text{Dose in REM} = \text{Dose in mSv} \times 0.1
+$$
 
 Thus, for 50 mSv:
 
-\[ 50 \, \text{mSv} \times 0.1 = 5 \, \text{REM} \]
+$$
+50 \, \text{mSv} \times 0.1 = 5 \, \text{REM}
+$$
 
 ### Use of the Units
 The REM unit is primarily used in medical and industrial settings to assess radiation exposure levels, ensuring that they remain within safe limits. It is also utilized in research and regulatory contexts to establish safety standards and guidelines for radiation use.

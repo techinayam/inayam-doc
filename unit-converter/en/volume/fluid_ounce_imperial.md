@@ -33,19 +33,13 @@ To effectively use the Fluid Ounce (Imperial) Converter Tool, follow these steps
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is 100 miles to km?**
-   - 100 miles is approximately 160.93 kilometers.
+1. **Is an imperial fluid ounce the same as a US fluid ounce?**
+   - No. The imperial fluid ounce is about 28.41 mL and the US fluid ounce about 29.57 mL. An imperial pint has 20 fluid ounces, and a US pint has 16.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the bar value by 100,000 (1 bar = 100,000 pascal).
+2. **How do I convert fluid ounce (imperial) to milliliter?**
+   - Multiply by 28.4131. For example, 5 imp fl oz = 142.065 mL.
 
-3. **What is the difference between a tonne and a kilogram?**
-   - One tonne is equal to 1,000 kilograms.
-
-4. **How do I calculate the date difference?**
-   - Use our date difference calculator tool to find the number of days between two dates.
-
-5. **What is the conversion from milliampere to ampere?**
-   - To convert milliampere to ampere, divide the milliampere value by 1,000 (1 milliampere = 0.001 ampere).
+3. **How do I convert fluid ounce (imperial) to pint (imperial)?**
+   - Divide by 20. For example, 5 imp fl oz = 0.25 imp pt.
 
 For more information and to access the Fluid Ounce (Imperial) Converter Tool, visit [Inayam's Volume Converter](https://www.inayam.co/unit-converter/volume). This tool is designed to enhance your measurement accuracy and efficiency, ensuring you achieve the best results in your culinary and scientific endeavors.

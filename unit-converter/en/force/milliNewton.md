@@ -11,9 +11,9 @@ The concept of force has evolved significantly since the time of Isaac Newton, w
 
 ### Example Calculation
 To illustrate the use of milliNewtons, consider an object that requires a force of 5 mN to move it. If you have a force of 0.005 N, you can easily convert this to milliNewtons by multiplying by 1000:
-\[ 
-0.005 \, \text{N} \times 1000 = 5 \, \text{mN} 
-\]
+$$
+0.005 \, \text{N} \times 1000 = 5 \, \text{mN}
+$$
 
 ### Use of the Units
 The milliNewton is commonly used in fields such as biomechanics, electronics, and material science. It is particularly useful for measuring forces in small-scale applications, such as the force exerted by sensors, small motors, or biological systems.

@@ -12,7 +12,9 @@ The concept of measuring radioactivity dates back to the early 20th century with
 ### Example Calculation
 To convert counts per minute (CPM) to counts per second (CPS), simply divide the CPM value by 60. For instance, if a detector registers 300 CPM, the CPS would be calculated as follows:
 
-\[ \text{CPS} = \frac{300 \text{ CPM}}{60} = 5 \text{ CPS} \]
+$$
+\text{CPS} = \frac{300 \text{ CPM}}{60} = 5 \text{ CPS}
+$$
 
 ### Use of the Units
 CPS is widely used in various applications, including:

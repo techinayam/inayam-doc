@@ -11,9 +11,9 @@ The term "kibibyte" was introduced in 2000 by the IEC as part of a broader effor
 
 ### Example Calculation
 To convert kibibytes to bytes, simply multiply the number of kibibytes by 1,024. For example, if you have 5 KiB:
-\[ 
-5 \text{ KiB} \times 1,024 \text{ bytes/KiB} = 5,120 \text{ bytes} 
-\]
+$$
+5 \text{ KiB} \times 1{,}024 \text{ bytes/KiB} = 5{,}120 \text{ bytes}
+$$
 
 ### Use of the Units
 Kibibytes are commonly used in computing contexts, particularly in file size measurements, memory capacities, and data transfer rates. Understanding kibibytes is essential for software developers, IT professionals, and anyone involved in data management or digital content creation.

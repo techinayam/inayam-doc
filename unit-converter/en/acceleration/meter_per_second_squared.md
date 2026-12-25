@@ -12,11 +12,15 @@ The concept of acceleration has been studied since the time of Galileo, who laid
 ### Example Calculation
 To illustrate how acceleration works, consider a car that increases its speed from 0 to 60 meters per second in 5 seconds. The acceleration can be calculated using the formula:
 
-\[ \text{Acceleration} = \frac{\text{Change in Velocity}}{\text{Time}} \]
+$$
+\text{Acceleration} = \frac{\text{Change in Velocity}}{\text{Time}}
+$$
 
 Here, the change in velocity is 60 m/s, and the time is 5 seconds:
 
-\[ \text{Acceleration} = \frac{60 \, \text{m/s} - 0 \, \text{m/s}}{5 \, \text{s}} = 12 \, \text{m/s}² \]
+$$
+\text{Acceleration} = \frac{60 \, \text{m/s} - 0 \, \text{m/s}}{5 \, \text{s}} = 12 \, \text{m/s}²
+$$
 
 ### Use of the Units
 The meter per second squared is crucial in various fields, including physics, engineering, and even everyday applications like calculating the acceleration of vehicles or the effects of gravity on falling objects. Understanding this unit helps in analyzing motion and predicting the behavior of objects under different forces.

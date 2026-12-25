@@ -17,7 +17,9 @@ To illustrate how to use the knot per second squared for calculations, consider 
 3. Time (t) = 5 seconds
 
 Using the formula for acceleration (a):
-\[ a = \frac{(v - u)}{t} = \frac{(20 - 10)}{5} = 2 \, kn/s² \]
+$$
+a = \frac{(v - u)}{t} = \frac{(20 - 10)}{5} = 2 \, kn/s²
+$$
 
 ### Use of the Units
 The knot per second squared is primarily used in maritime and aviation contexts. It helps in determining how quickly a vessel or aircraft can reach a certain speed, which is essential for safety, efficiency, and performance analysis.

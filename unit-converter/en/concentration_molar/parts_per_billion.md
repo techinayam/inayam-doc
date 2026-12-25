@@ -12,9 +12,9 @@ The concept of measuring concentrations in parts per billion emerged in the mid-
 ### Example Calculation
 To illustrate how to convert concentrations to ppb, consider a solution containing 0.0001 grams of a substance in 1 liter of water. Since 1 liter of water weighs approximately 1 billion grams, the concentration can be calculated as follows:
 
-\[
-\text{Concentration (ppb)} = \left( \frac{0.0001 \text{ g}}{1,000,000,000 \text{ g}} \right) \times 1,000,000,000 = 0.1 \text{ ppb}
-\]
+$$
+\text{Concentration (ppb)} = \left( \frac{0.0001 \text{ g}}{1{,}000{,}000{,}000 \text{ g}} \right) \times 1{,}000{,}000{,}000 = 0.1 \text{ ppb}
+$$
 
 ### Use of the Units
 The ppb unit is widely used in various applications, including:

@@ -12,8 +12,12 @@ The inch-pound force has its roots in the early development of mechanical engine
 ### Example Calculation
 To illustrate the use of the inch-pound force, consider a scenario where a force of 10 pounds is applied at the end of a 2-inch lever arm. The torque can be calculated as follows:
 
-\[ \text{Torque (in·lbf)} = \text{Force (lbf)} \times \text{Distance (in)} \]
-\[ \text{Torque} = 10 \, \text{lbf} \times 2 \, \text{in} = 20 \, \text{in·lbf} \]
+$$
+\text{Torque (in·lbf)} = \text{Force (lbf)} \times \text{Distance (in)}
+$$
+$$
+\text{Torque} = 10 \, \text{lbf} \times 2 \, \text{in} = 20 \, \text{in·lbf}
+$$
 
 ### Use of the Units
 The inch-pound force is widely used in various fields, including mechanical engineering, automotive design, and construction. It is essential for calculating the torque required to tighten bolts, operate machinery, and ensure structural integrity in building projects.

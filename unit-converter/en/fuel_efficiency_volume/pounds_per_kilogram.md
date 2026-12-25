@@ -12,9 +12,9 @@ The use of pounds dates back to ancient civilizations, where various cultures de
 ### Example Calculation
 To illustrate how the pounds per kilogram converter works, consider the following example: If you have a weight of 150 pounds and want to convert it to kilograms, you would use the conversion factor (1 lb = 0.45359237 kg). Therefore, the calculation would be:
 
-\[ 
-150 \text{ lb} \times 0.45359237 \text{ kg/lb} = 68.18 \text{ kg} 
-\]
+$$
+150 \text{ lb} \times 0.45359237 \text{ kg/lb} = 68.18 \text{ kg}
+$$
 
 ### Use of the Units
 Understanding the relationship between pounds and kilograms is crucial for various applications, including dietary planning, fitness tracking, and international shipping. For instance, many food labels in the U.S. list nutritional information in pounds, while international standards often use kilograms.

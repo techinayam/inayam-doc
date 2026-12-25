@@ -12,15 +12,15 @@ The concept of measuring speed has evolved significantly over time. Historically
 ### Example Calculation
 To illustrate how to convert speed from kilometers per hour to meters per hour, consider a vehicle traveling at 90 km/h. To convert this to m/h, you can use the following formula:
 
-\[ 
-\text{Speed in m/h} = \text{Speed in km/h} \times 1000 \, \text{m/km} \div 3600 \, \text{s/h} 
-\]
+$$
+\text{Speed in m/h} = \text{Speed in km/h} \times 1000 \, \text{m/km} \div 3600 \, \text{s/h}
+$$
 
 So, 
 
-\[ 
-90 \, \text{km/h} = 90 \times 1000 \div 3600 \approx 25 \, \text{m/h} 
-\]
+$$
+90 \, \text{km/h} = 90 \times 1000 \div 3600 \approx 25 \, \text{m/h}
+$$
 
 ### Use of the Units
 The meter per hour is widely used in various applications, including:
@@ -45,17 +45,17 @@ To use the meter per hour converter tool effectively, follow these steps:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is the difference between meters per hour and kilometers per hour?**
+1. **What moves at meters per hour?**
+   - Slow machines, such as tunnel boring machines and some road or production equipment.
+
+2. **How do I convert meter per hour to centimeter per second?**
+   - Divide by 36. For example, 5 m/h = 0.138889 cm/s.
+
+3. **How do I convert meter per hour to kilometer per hour?**
+   - Divide by 1,000. For example, 5 m/h = 0.005 km/h.
+
+4. **What is the difference between meters per hour and kilometers per hour?**
    - Meters per hour (m/h) measures speed in meters, while kilometers per hour (km/h) measures speed in kilometers. To convert km/h to m/h, multiply by 1000 and divide by 3600.
-
-2. **How do I convert 100 miles to kilometers?**
-   - To convert 100 miles to kilometers, multiply by 1.60934. Therefore, 100 miles is approximately 160.934 kilometers.
-
-3. **What is the formula to convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000 (1 bar = 100,000 pascal).
-
-4. **How can I calculate the date difference between two dates?**
-   - Use our date difference calculator tool to easily find the number of days, months, or years between two specified dates.
 
 5. **What is the significance of using standard units like meter per hour?**
    - Standard units ensure consistency and accuracy in measurements, making it easier to communicate and compare data across different fields and applications.

@@ -9,7 +9,7 @@ Hertz is used universally to measure sound audio pitch, computer CPU clock rates
 
 ### Quick Hertz Frequency Conversion Reference Table
 
-Search engines frequently feature frequency conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Hertz (Hz) | Kilohertz (kHz) | Megahertz (MHz) | Gigahertz (GHz) | Period Time ($T = 1/f$) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -44,9 +44,9 @@ The unit was established in 1930 by the International Electrotechnical Commissio
 
 ### Related Frequency Unit Converters
 Convert frequency metrics across electronics and physics standards:
-- [Kilohertz (kHz) Converter](https://www.inayam.co/unit-converter/frequency/kilohertz) – Convert kilohertz to hertz and megahertz.
-- [Megahertz (MHz) Converter](https://www.inayam.co/unit-converter/frequency/megahertz) – Convert megahertz to hertz.
-- [Gigahertz (GHz) Converter](https://www.inayam.co/unit-converter/frequency/gigahertz) – Convert gigahertz to hertz.
+- [Kilohertz (kHz) Converter](https://www.inayam.co/unit-converter/frequency/kilohertz-to-hertz) – Convert kilohertz to hertz and megahertz.
+- [Megahertz (MHz) Converter](https://www.inayam.co/unit-converter/frequency/megahertz-to-hertz) – Convert megahertz to hertz.
+- [Gigahertz (GHz) Converter](https://www.inayam.co/unit-converter/frequency/gigahertz-to-hertz) – Convert gigahertz to hertz.
 
 ---
 

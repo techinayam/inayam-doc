@@ -9,7 +9,7 @@ Kilowatts are universally used to measure electric generator outputs, household 
 
 ### Quick Kilowatt Power Conversion Reference Table
 
-Search engines frequently feature power reference tables in search snippets:
+Use this table for quick conversions:
 
 | Kilowatts (kW) | Watts (W) | Megawatts (MW) | Mechanical Horsepower (hp) | Metric Horsepower (PS) | BTU per Hour (BTU/h) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -40,9 +40,9 @@ $$\text{Power in hp} = 150 \text{ kW} \times 1.341022 \text{ hp/kW} \approx 201.
 
 ### Related Power Unit Converters
 Convert power metrics across electrical and mechanical standards:
-- [Watt (W) Converter](https://www.inayam.co/unit-converter/power/watt) – Convert watts to kilowatts.
-- [Horsepower (hp) Converter](https://www.inayam.co/unit-converter/power/horsepower) – Convert mechanical horsepower to kilowatts.
-- [Megawatt (MW) Converter](https://www.inayam.co/unit-converter/power/megawatt) – Convert megawatts to kilowatts.
+- [Watt (W) Converter](https://www.inayam.co/unit-converter/power/watt-to-kilowatt) – Convert watts to kilowatts.
+- [Horsepower (hp) Converter](https://www.inayam.co/unit-converter/power/horsepower-to-kilowatt) – Convert mechanical horsepower to kilowatts.
+- [Megawatt (MW) Converter](https://www.inayam.co/unit-converter/power/megawatt-to-kilowatt) – Convert megawatts to kilowatts.
 
 ---
 

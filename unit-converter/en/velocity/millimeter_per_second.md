@@ -11,9 +11,9 @@ The concept of measuring velocity dates back to ancient civilizations, but the f
 
 ### Example Calculation
 To convert a speed of 500 mm/s to meters per second, you would divide by 1000 (since there are 1000 millimeters in a meter):
-\[ 
-500 \, \text{mm/s} = \frac{500}{1000} \, \text{m/s} = 0.5 \, \text{m/s} 
-\]
+$$
+500 \, \text{mm/s} = \frac{500}{1000} \, \text{m/s} = 0.5 \, \text{m/s}
+$$
 
 ### Use of the Units
 Millimeter per second is commonly used in various applications such as:

@@ -9,7 +9,7 @@ Yards are used universally across American football field marking ($100 \text{ y
 
 ### Quick Yard Conversion Reference Table
 
-Search engines frequently feature length conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Yards (yd) | Feet (ft) | Inches (in) | Meters (m) | Centimeters (cm) | Miles (mi) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -48,9 +48,9 @@ Under the 1959 International Yard and Pound Agreement, the international yard wa
 
 ### Related Length Unit Converters
 Convert distance and length metrics across imperial and SI systems:
-- [Foot (ft) Converter](https://www.inayam.co/unit-converter/length/foot) – Convert feet to yards.
-- [Meter (m) Converter](https://www.inayam.co/unit-converter/length/meter) – Convert meters to yards.
-- [Mile (mi) Converter](https://www.inayam.co/unit-converter/length/mile) – Convert miles to yards.
+- [Foot (ft) Converter](https://www.inayam.co/unit-converter/length/foot-to-yard) – Convert feet to yards.
+- [Meter (m) Converter](https://www.inayam.co/unit-converter/length/meter-to-yard) – Convert meters to yards.
+- [Mile (mi) Converter](https://www.inayam.co/unit-converter/length/mile-to-yard) – Convert miles to yards.
 
 ---
 

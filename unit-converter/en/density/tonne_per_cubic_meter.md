@@ -12,7 +12,9 @@ The concept of density has been studied since ancient times, with early civiliza
 ### Example Calculation
 To illustrate how to calculate density in t/m³, consider a scenario where you have a block of concrete that weighs 2,400 kilograms and occupies a volume of 1 cubic meter. The density can be calculated as follows:
 
-\[ \text{Density} = \frac{\text{Mass}}{\text{Volume}} = \frac{2400 \text{ kg}}{1 \text{ m}³} = 2.4 \text{ t/m}³ \]
+$$
+\text{Density} = \frac{\text{Mass}}{\text{Volume}} = \frac{2400 \text{ kg}}{1 \text{ m}³} = 2.4 \text{ t/m}³
+$$
 
 ### Use of the Units
 The tonne per cubic meter is widely used in industries such as construction, where it helps determine the weight of materials like concrete, gravel, and soil. It is also essential in shipping and logistics for calculating load capacities and ensuring compliance with transportation regulations.

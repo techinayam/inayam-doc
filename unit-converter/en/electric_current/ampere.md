@@ -9,7 +9,7 @@ Since 2019, the General Conference on Weights and Measures (CGPM) officially def
 
 ### Quick Ampere Electrical Conversion Reference Table
 
-Search engines frequently feature electrical reference tables in search snippets:
+Use this table for quick conversions:
 
 | Amperes (A) | Milliamperes (mA) | Microamperes (μA) | Kiloamperes (kA) | Watts at 120V ($P=VI$) | Watts at 230V ($P=VI$) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -44,9 +44,9 @@ The unit is named after French mathematician and physicist **André-Marie Ampèr
 
 ### Related Electrical Unit Converters
 Convert electrical metrics across physics and engineering standards:
-- [Milliampere (mA) Converter](https://www.inayam.co/unit-converter/electric_current/milliampere) – Convert milliamperes to amperes.
-- [Volt (V) Converter](https://www.inayam.co/unit-converter/electric_potential/volt) – Convert electric potential volts.
-- [Watt (W) Converter](https://www.inayam.co/unit-converter/power/watt) – Convert electric power watts.
+- [Milliampere (mA) Converter](https://www.inayam.co/unit-converter/electric_current/milliampere-to-ampere) – Convert milliamperes to amperes.
+- [Volt (V) Converter](https://www.inayam.co/unit-converter/electric_potential/volt-to-millivolt) – Convert electric potential volts.
+- [Watt (W) Converter](https://www.inayam.co/unit-converter/power/watt-to-kilowatt) – Convert electric power watts.
 
 ---
 

@@ -11,9 +11,11 @@ The concept of Planck units was introduced by Max Planck in 1899 as a means of s
 
 ### Example Calculation
 To illustrate the use of Planck power, consider the following calculation: 
-If you have a system that converts one Planck mass (approximately \(2.18 \times 10^{-8}\) kg) into energy over one Planck time (approximately \(5.39 \times 10^{-44}\) seconds), the power can be calculated using the formula:
-\[ P_P = \frac{E}{t} \]
-Where \(E\) is the energy equivalent of the mass converted, and \(t\) is the time duration. This results in a value that can be expressed in Planck power units.
+If you have a system that converts one Planck mass (approximately $2.18 \times 10^{-8}$ kg) into energy over one Planck time (approximately $5.39 \times 10^{-44}$ seconds), the power can be calculated using the formula:
+$$
+P_P = \frac{E}{t}
+$$
+Where $E$ is the energy equivalent of the mass converted, and $t$ is the time duration. This results in a value that can be expressed in Planck power units.
 
 ### Use of the Units
 Planck power is primarily used in theoretical physics, particularly in studies involving quantum mechanics, cosmology, and high-energy particle physics. It serves as a bridge between classical and quantum physics, allowing researchers to explore phenomena at the smallest scales of energy and time.

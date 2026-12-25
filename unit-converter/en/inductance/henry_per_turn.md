@@ -14,9 +14,9 @@ The concept of inductance was first introduced by Michael Faraday in the 19th ce
 ### Example Calculation
 To illustrate the use of the Henry per Turn converter, consider a coil with an inductance of 5 H and 10 turns. The inductance per turn can be calculated as follows:
 
-\[ 
-\text{Inductance per Turn (H/t)} = \frac{\text{Inductance (H)}}{\text{Number of Turns}} = \frac{5 H}{10} = 0.5 H/t 
-\]
+$$
+\text{Inductance per Turn (H/t)} = \frac{\text{Inductance (H)}}{\text{Number of Turns}} = \frac{5 H}{10} = 0.5 H/t
+$$
 
 ### Use of the Units
 Henry per Turn is primarily used in electrical engineering, particularly in the design of transformers, inductors, and other electromagnetic devices. It helps engineers determine the inductive properties of coils and optimize their designs for specific applications.

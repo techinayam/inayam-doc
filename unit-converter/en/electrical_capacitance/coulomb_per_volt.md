@@ -12,7 +12,9 @@ The concept of capacitance has evolved significantly since the early days of ele
 ### Example Calculation
 To illustrate how to use the coulomb per volt unit, consider a capacitor that stores 10 coulombs of charge when a voltage of 5 volts is applied. The capacitance can be calculated as follows:
 
-\[ \text{Capacitance (C)} = \frac{\text{Charge (Q)}}{\text{Voltage (V)}} = \frac{10 \, \text{C}}{5 \, \text{V}} = 2 \, \text{F} \]
+$$
+\text{Capacitance (C)} = \frac{\text{Charge (Q)}}{\text{Voltage (V)}} = \frac{10 \, \text{C}}{5 \, \text{V}} = 2 \, \text{F}
+$$
 
 This means that the capacitor has a capacitance of 2 Farads.
 

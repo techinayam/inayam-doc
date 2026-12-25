@@ -12,7 +12,9 @@ The concept of electrical conductance was developed in the 19th century, with Er
 ### Example Calculation
 To illustrate the use of siemens, consider a circuit where a resistor has a resistance of 5 ohms. The conductance (G) can be calculated as follows:
 
-\[ G = \frac{1}{R} = \frac{1}{5 \, \Omega} = 0.2 \, S \]
+$$
+G = \frac{1}{R} = \frac{1}{5 \, \Omega} = 0.2 \, S
+$$
 
 This means that the resistor has a conductance of 0.2 siemens, indicating that it allows a certain amount of current to pass through it.
 
@@ -38,7 +40,7 @@ To interact with the Siemens tool on our website, follow these steps:
    - The siemens is the reciprocal of the ohm. Therefore, 1 S = 1/Ω.
 
 2. **How do I convert resistance in ohms to conductance in siemens?**
-   - Use the formula \( G = \frac{1}{R} \), where G is conductance in siemens and R is resistance in ohms.
+   - Use the formula $G = \frac{1}{R}$, where G is conductance in siemens and R is resistance in ohms.
 
 3. **Can I use the siemens tool for other electrical calculations?**
    - While primarily designed for converting resistance to conductance, the tool can aid in understanding electrical properties and relationships.

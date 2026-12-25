@@ -12,9 +12,9 @@ The concept of the mole was introduced in the early 19th century as scientists b
 ### Example Calculation
 To illustrate the use of mol/m³, consider a solution containing 0.5 moles of sodium chloride (NaCl) dissolved in 2 cubic meters of water. The concentration can be calculated as follows:
 
-\[
+$$
 \text{Concentration (mol/m³)} = \frac{\text{Number of moles}}{\text{Volume (m³)}} = \frac{0.5 \text{ mol}}{2 \text{ m³}} = 0.25 \text{ mol/m³}
-\]
+$$
 
 ### Use of the Units
 Mole per cubic meter is essential in various applications, such as:

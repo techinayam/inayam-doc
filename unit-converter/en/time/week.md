@@ -9,7 +9,7 @@ The 7-day weekly calendar cycle is used globally for work schedule planning, cor
 
 ### Quick Week Time Conversion Reference Table
 
-Search engines frequently feature time reference tables in search snippets:
+Use this table for quick conversions:
 
 | Weeks (wk) | Days (d) | Hours (h) | Minutes (min) | Seconds (s) | Months (approx) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -49,9 +49,9 @@ The International Organization for Standardization (ISO 8601) defines Monday as 
 
 ### Related Time Unit Converters
 Convert temporal metrics across standard SI units:
-- [Day (d) Converter](https://www.inayam.co/unit-converter/time/day) – Convert days to weeks.
-- [Hour (h) Converter](https://www.inayam.co/unit-converter/time/hour) – Convert hours to weeks.
-- [Minute (min) Converter](https://www.inayam.co/unit-converter/time/minute) – Convert minutes to weeks.
+- [Day (d) Converter](https://www.inayam.co/unit-converter/time/day-to-week) – Convert days to weeks.
+- [Hour (h) Converter](https://www.inayam.co/unit-converter/time/hour-to-week) – Convert hours to weeks.
+- [Minute (min) Converter](https://www.inayam.co/unit-converter/time/minute-to-week) – Convert minutes to weeks.
 
 ---
 

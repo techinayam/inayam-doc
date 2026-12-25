@@ -4,17 +4,21 @@
 Revolution per minute (rev/min) is a unit of angular velocity that measures the number of complete revolutions an object makes around a fixed axis in one minute. This metric is essential in various fields, including engineering, physics, and automotive industries, where understanding rotational speed is crucial for performance and safety.
 
 ### Standardization
-The standard unit for angular velocity is radians per second, but rev/min is widely used due to its practical application in everyday scenarios. One revolution equals \(2\pi\) radians, making it easy to convert between these two units. 
+The standard unit for angular velocity is radians per second, but rev/min is widely used due to its practical application in everyday scenarios. One revolution equals $2\pi$ radians, making it easy to convert between these two units. 
 
 ### History and Evolution
 The concept of measuring rotational speed dates back to the early days of mechanics. As machinery evolved, the need for precise measurements of rotational speed became evident, leading to the adoption of rev/min as a standard unit. Over time, advancements in technology and engineering have refined the tools and methods used to measure and convert this unit accurately.
 
 ### Example Calculation
 To illustrate the use of rev/min, consider a wheel that completes 10 revolutions in one minute. The angular velocity can be expressed as:
-\[ \text{Angular Velocity} = 10 \, \text{rev/min} \]
+$$
+\text{Angular Velocity} = 10 \, \text{rev/min}
+$$
 
 If you need to convert this to radians per second:
-\[ 10 \, \text{rev/min} \times \frac{2\pi \, \text{radians}}{1 \, \text{rev}} \times \frac{1 \, \text{min}}{60 \, \text{seconds}} \approx 1.05 \, \text{rad/s} \]
+$$
+10 \, \text{rev/min} \times \frac{2\pi \, \text{radians}}{1 \, \text{rev}} \times \frac{1 \, \text{min}}{60 \, \text{seconds}} \approx 1.05 \, \text{rad/s}
+$$
 
 ### Use of the Units
 Rev/min is commonly used in various applications, including:
@@ -41,7 +45,7 @@ To use the Revolution Per Minute tool effectively:
    - Revolution per minute (rev/min) is a unit that measures how many complete revolutions an object makes around a fixed axis in one minute.
 
 2. **How do I convert rev/min to radians per second?**
-   - To convert rev/min to radians per second, multiply the value in rev/min by \(2\pi\) and divide by 60.
+   - To convert rev/min to radians per second, multiply the value in rev/min by $2\pi$ and divide by 60.
 
 3. **In what industries is rev/min commonly used?**
    - Rev/min is commonly used in automotive engineering, manufacturing, and sports science.

@@ -12,9 +12,9 @@ The concept of angular acceleration has evolved significantly since its inceptio
 ### Example Calculation
 To illustrate how to convert angular acceleration, consider an object that accelerates from an angular velocity of 0 grad/s to 100 grad/s in 10 seconds. The angular acceleration can be calculated as follows:
 
-\[ 
-\text{Angular Acceleration} = \frac{\Delta \text{Angular Velocity}}{\Delta \text{Time}} = \frac{100 \, \text{grad/s} - 0 \, \text{grad/s}}{10 \, \text{s}} = 10 \, \text{grad/s²} 
-\]
+$$
+\text{Angular Acceleration} = \frac{\Delta \text{Angular Velocity}}{\Delta \text{Time}} = \frac{100 \, \text{grad/s} - 0 \, \text{grad/s}}{10 \, \text{s}} = 10 \, \text{grad/s²}
+$$
 
 ### Use of the Units
 Gradians per second squared is primarily used in applications involving rotational dynamics, such as in the design of mechanical systems, robotics, and aerospace engineering. Understanding angular acceleration is crucial for predicting the behavior of rotating bodies and ensuring their stability and performance.

@@ -12,12 +12,12 @@ The use of grams per kilometer as a measure of vehicle emissions emerged in the 
 ### Example Calculation
 To illustrate how to calculate grams per kilometer, consider a vehicle that emits 120 grams of CO2 for every kilometer it travels. If this vehicle drives 100 kilometers, the total emissions would be:
 
-\[ 
-\text{Total Emissions} = \text{Emission Rate} \times \text{Distance} 
-\]
-\[ 
-\text{Total Emissions} = 120 \, g/km \times 100 \, km = 12,000 \, grams \, (or \, 12 \, kg) 
-\]
+$$
+\text{Total Emissions} = \text{Emission Rate} \times \text{Distance}
+$$
+$$
+\text{Total Emissions} = 120 \, g/km \times 100 \, km = 12{,}000 \, grams \, (or \, 12 \, kg)
+$$
 
 ### Use of the Units
 The grams per kilometer metric is widely used in the automotive industry, particularly in Europe, to inform consumers about a vehicle's environmental performance. It is also used by regulatory bodies to set emissions standards and by environmental organizations to promote cleaner transportation options.

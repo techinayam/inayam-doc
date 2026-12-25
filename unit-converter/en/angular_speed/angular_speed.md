@@ -12,11 +12,15 @@ The concept of angular speed dates back to ancient civilizations that studied ce
 ### Example Calculation
 To calculate angular speed, you can use the formula:
 
-\[ \text{Angular Speed} = \frac{\text{Angle in Radians}}{\text{Time in Seconds}} \]
+$$
+\text{Angular Speed} = \frac{\text{Angle in Radians}}{\text{Time in Seconds}}
+$$
 
 For instance, if an object rotates through an angle of 2π radians in 4 seconds, the angular speed would be:
 
-\[ \text{Angular Speed} = \frac{2\pi \text{ rad}}{4 \text{ s}} = \frac{\pi}{2} \text{ rad/s} \]
+$$
+\text{Angular Speed} = \frac{2\pi \text{ rad}}{4 \text{ s}} = \frac{\pi}{2} \text{ rad/s}
+$$
 
 ### Use of the Units
 Angular speed can be utilized in various applications, including:
@@ -43,7 +47,7 @@ To use the Angular Speed tool effectively:
    Angular speed is the rate at which an object rotates around a point or axis, measured in radians per second.
 
 2. **How do I convert angular speed from radians to degrees?**
-   You can use the conversion factor \(180/\pi\) to convert radians to degrees.
+   You can use the conversion factor $180/\pi$ to convert radians to degrees.
 
 3. **What are the common units for measuring angular speed?**
    Common units include radians per second (rad/s), degrees per second (°/s), and revolutions per minute (rev/min).
@@ -52,7 +56,7 @@ To use the Angular Speed tool effectively:
    Engineers use angular speed to design rotating machinery, ensuring that components operate efficiently and safely.
 
 5. **Can I calculate angular speed using linear speed?**
-   Yes, you can calculate angular speed from linear speed using the formula \( \text{Angular Speed} = \frac{\text{Linear Speed}}{\text{Radius}} \).
+   Yes, you can calculate angular speed from linear speed using the formula $\text{Angular Speed} = \frac{\text{Linear Speed}}{\text{Radius}}$.
 
 6. **What is the difference between angular speed and angular velocity?**
    Angular speed is a scalar quantity, while angular velocity is a vector quantity that includes direction.

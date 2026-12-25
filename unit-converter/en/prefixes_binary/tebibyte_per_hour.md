@@ -11,9 +11,9 @@ The concept of measuring data transfer rates has evolved significantly since the
 
 ### Example Calculation
 To illustrate the use of the tebibyte per hour, consider a scenario where a data center transfers 5 TiB of data in 2 hours. The calculation for the transfer rate would be:
-\[ 
-\text{Transfer Rate} = \frac{5 \text{ TiB}}{2 \text{ hours}} = 2.5 \text{ TiB/h} 
-\]
+$$
+\text{Transfer Rate} = \frac{5 \text{ TiB}}{2 \text{ hours}} = 2.5 \text{ TiB/h}
+$$
 This means the data center is transferring data at a rate of 2.5 tebibytes per hour.
 
 ### Use of the Units

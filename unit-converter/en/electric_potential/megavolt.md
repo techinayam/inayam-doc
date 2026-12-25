@@ -11,10 +11,14 @@ The concept of electric potential has evolved significantly since the early days
 
 ### Example Calculation
 To convert volts to megavolts, you can use the following formula:
-\[ \text{MV} = \frac{\text{V}}{1,000,000} \]
+$$
+\text{MV} = \frac{\text{V}}{1{,}000{,}000}
+$$
 
 For instance, if you have a voltage of 5,000,000 volts, the conversion to megavolts would be:
-\[ \text{MV} = \frac{5,000,000 \text{ V}}{1,000,000} = 5 \text{ MV} \]
+$$
+\text{MV} = \frac{5{,}000{,}000 \text{ V}}{1{,}000{,}000} = 5 \text{ MV}
+$$
 
 ### Use of the Units
 Megavolts are predominantly used in electrical engineering, power generation, and transmission systems. They are crucial for understanding and managing high-voltage equipment, such as transformers, circuit breakers, and transmission lines. The megavolt unit is also relevant in research and development of electrical systems, ensuring safety and efficiency in high-voltage applications.

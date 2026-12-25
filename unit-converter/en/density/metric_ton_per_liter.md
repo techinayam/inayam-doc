@@ -12,9 +12,9 @@ The concept of density has been utilized since ancient times, but the formal def
 ### Example Calculation
 To illustrate the use of the metric ton per liter, consider a substance with a density of 0.8 t/L. If you have 5 liters of this substance, the mass can be calculated as follows:
 
-\[
+$$
 \text{Mass (in metric tons)} = \text{Density (t/L)} \times \text{Volume (L)} = 0.8 \, \text{t/L} \times 5 \, \text{L} = 4 \, \text{t}
-\]
+$$
 
 ### Use of the Units
 The metric ton per liter is commonly used in various applications, including:

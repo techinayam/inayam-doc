@@ -11,13 +11,13 @@ The pound has a rich history dating back to ancient Rome, where it was used as a
 
 ### Example Calculation
 To illustrate the conversion, consider a scenario where you have a weight of 150 pounds. To convert this to kilograms, you would use the conversion factor:
-\[ 
-\text{Weight in kg} = \text{Weight in lb} \times 0.45359237 
-\]
+$$
+\text{Weight in kg} = \text{Weight in lb} \times 0.45359237
+$$
 So, 
-\[ 
-150 \text{ lb} \times 0.45359237 = 68.18 \text{ kg} 
-\]
+$$
+150 \text{ lb} \times 0.45359237 = 68.18 \text{ kg}
+$$
 
 ### Use of the Units
 Understanding pounds and kilograms is crucial in various fields. In cooking, recipes may use either unit, and knowing how to convert can ensure accuracy. In shipping and logistics, weight is a critical factor in determining costs and regulations. Additionally, in scientific research, precise measurements are paramount, making this tool invaluable.

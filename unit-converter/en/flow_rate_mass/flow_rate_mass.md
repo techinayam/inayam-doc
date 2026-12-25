@@ -12,9 +12,9 @@ The concept of flow rate has evolved significantly since its inception. Initiall
 ### Example Calculation
 To illustrate how to use the Flow Rate (Mass) tool, consider a scenario where you need to convert 1000 grams per hour to kilograms per second. Using the conversion factor (1 kg = 1000 g), you can calculate:
 
-\[ 
-\text{Flow Rate} = \frac{1000 \text{ g/h}}{3600 \text{ s/h}} = 0.2778 \text{ kg/s} 
-\]
+$$
+\text{Flow Rate} = \frac{1000 \text{ g/h}}{3600 \text{ s/h}} = 0.2778 \text{ kg/s}
+$$
 
 ### Use of the Units
 The units of flow rate are vital in various applications:

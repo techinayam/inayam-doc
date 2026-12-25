@@ -14,11 +14,15 @@ The concept of measuring light intensity dates back to the early 20th century, w
 ### Example Calculation
 To calculate the illuminance in lux, you can use the formula:
 
-\[ \text{Illuminance (lux)} = \frac{\text{Luminous Flux (lumens)}}{\text{Area (square meters)}} \]
+$$
+\text{Illuminance (lux)} = \frac{\text{Luminous Flux (lumens)}}{\text{Area (square meters)}}
+$$
 
 For instance, if a room has a total luminous flux of 800 lumens and an area of 20 square meters, the illuminance would be:
 
-\[ \text{Illuminance} = \frac{800 \text{ lumens}}{20 \text{ m²}} = 40 \text{ lux} \]
+$$
+\text{Illuminance} = \frac{800 \text{ lumens}}{20 \text{ m²}} = 40 \text{ lux}
+$$
 
 ### Use of the Units
 Understanding lux is vital for various applications, such as:

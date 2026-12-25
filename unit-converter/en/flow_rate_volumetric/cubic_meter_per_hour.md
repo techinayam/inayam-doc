@@ -11,9 +11,9 @@ The concept of measuring fluid flow dates back centuries, evolving with advancem
 
 ### Example Calculation
 To illustrate the use of cubic meters per hour, consider a water pump that delivers 500 m³ of water in 10 hours. To find the flow rate in m³/h, simply divide the total volume by the time:
-\[ 
-\text{Flow Rate} = \frac{500 \, \text{m}³}{10 \, \text{h}} = 50 \, \text{m}³/h 
-\]
+$$
+\text{Flow Rate} = \frac{500 \, \text{m}³}{10 \, \text{h}} = 50 \, \text{m}³/h
+$$
 
 ### Use of the Units
 Cubic meters per hour is commonly used in various applications, such as:

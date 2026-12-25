@@ -14,9 +14,13 @@ The concept of the kilowatt-hour emerged in the late 19th century as electricity
 
 To illustrate how to calculate kWh, consider a 100-watt light bulb used for 10 hours. The calculation would be:
 
-\[ \text{kWh} = \frac{\text{Power (in watts)}}{1000} \times \text{Time (in hours)} \]
+$$
+\text{kWh} = \frac{\text{Power (in watts)}}{1000} \times \text{Time (in hours)}
+$$
 
-\[ \text{kWh} = \frac{100 \text{ watts}}{1000} \times 10 \text{ hours} = 1 \text{ kWh} \]
+$$
+\text{kWh} = \frac{100 \text{ watts}}{1000} \times 10 \text{ hours} = 1 \text{ kWh}
+$$
 
 ### Use of the Units
 

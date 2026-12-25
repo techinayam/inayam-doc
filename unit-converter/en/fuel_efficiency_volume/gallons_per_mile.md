@@ -12,9 +12,9 @@ The concept of measuring fuel efficiency has evolved significantly over the year
 ### Example Calculation
 To illustrate how to calculate gallons per mile, consider a vehicle that consumes 10 gallons of fuel to travel 100 miles. The calculation would be as follows:
 
-\[
+$$
 \text{Gallons per Mile} = \frac{\text{Gallons Used}}{\text{Miles Traveled}} = \frac{10 \text{ gal}}{100 \text{ mi}} = 0.1 \text{ gal/mi}
-\]
+$$
 
 ### Use of the Units
 Understanding gallons per mile is crucial for drivers looking to optimize their fuel usage. By converting this metric into more familiar terms, such as miles per gallon, users can better gauge their vehicle's performance and make informed decisions about their driving habits.

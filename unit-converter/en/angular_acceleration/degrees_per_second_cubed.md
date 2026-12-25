@@ -17,7 +17,9 @@ To illustrate the use of degrees per second cubed, consider a scenario where a w
 3. **Time (t)** = 2 s
 
 Using the formula for angular acceleration (α):
-\[ α = \frac{ω - ω₀}{t} = \frac{180 °/s - 0 °/s}{2 s} = 90 °/s³ \]
+$$
+α = \frac{ω - ω₀}{t} = \frac{180 °/s - 0 °/s}{2 s} = 90 °/s³
+$$
 
 ### Use of the Units
 Degrees per second cubed is commonly used in various applications, including:

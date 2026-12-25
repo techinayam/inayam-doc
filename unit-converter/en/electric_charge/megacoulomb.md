@@ -11,9 +11,9 @@ The concept of electric charge has evolved significantly since the time of Benja
 
 ### Example Calculation
 To illustrate the use of the megacoulomb, consider a scenario where a capacitor stores a charge of 5 megacoulombs. This can be expressed as:
-\[ 
-5 \text{ MC} = 5 \times 1,000,000 \text{ C} = 5,000,000 \text{ C} 
-\]
+$$
+5 \text{ MC} = 5 \times 1{,}000{,}000 \text{ C} = 5{,}000{,}000 \text{ C}
+$$
 This calculation demonstrates how easily large quantities of charge can be represented using the megacoulomb.
 
 ### Use of the Units

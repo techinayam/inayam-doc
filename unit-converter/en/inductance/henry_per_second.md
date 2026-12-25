@@ -12,7 +12,9 @@ The concept of inductance has evolved significantly since the discovery of elect
 ### Example Calculation
 To illustrate how to use the Henry per second in calculations, consider a scenario where an inductor with a value of 2 H is subjected to a change in current of 4 A over a time period of 1 second. The rate of change of inductance can be calculated as follows:
 
-\[ \text{Rate of change} = \frac{\Delta I}{\Delta t} = \frac{4 \, \text{A}}{1 \, \text{s}} = 4 \, \text{H/s} \]
+$$
+\text{Rate of change} = \frac{\Delta I}{\Delta t} = \frac{4 \, \text{A}}{1 \, \text{s}} = 4 \, \text{H/s}
+$$
 
 ### Use of the Units
 The Henry per second is primarily used in electrical engineering and physics to analyze and design circuits involving inductors. It helps engineers understand how quickly an inductor can respond to changes in current, which is crucial for optimizing circuit performance.

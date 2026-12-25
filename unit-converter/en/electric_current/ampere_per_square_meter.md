@@ -12,16 +12,20 @@ The concept of electric current density has evolved significantly since the disc
 ### Example Calculation
 To illustrate how to calculate current density in A/m², consider a scenario where a wire carries a current of 10 amperes and has a cross-sectional area of 2 square meters. The current density (J) can be calculated using the formula:
 
-\[ J = \frac{I}{A} \]
+$$
+J = \frac{I}{A}
+$$
 
 Where:
-- \( J \) = Current density (A/m²)
-- \( I \) = Current (A)
-- \( A \) = Area (m²)
+- $J$ = Current density (A/m²)
+- $I$ = Current (A)
+- $A$ = Area (m²)
 
 Substituting the values:
 
-\[ J = \frac{10 \, \text{A}}{2 \, \text{m}²} = 5 \, \text{A/m}² \]
+$$
+J = \frac{10 \, \text{A}}{2 \, \text{m}²} = 5 \, \text{A/m}²
+$$
 
 ### Use of the Units
 The ampere per square meter is widely used in electrical engineering to design and analyze electrical circuits, assess the performance of materials, and ensure safety standards in electrical applications. It is crucial for determining how much current can safely pass through a conductor without overheating or causing damage.

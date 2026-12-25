@@ -12,9 +12,9 @@ The concept of capacitance dates back to the early 18th century, with the invent
 ### Example Calculation
 To illustrate how to convert capacitance values, consider a capacitor rated at 1000 picofarads (pF). If you want to express this value in farads, you would convert it as follows:
 
-\[ 
-1000 \, \text{pF} = 1000 \times 10^{-12} \, \text{F} = 1 \times 10^{-9} \, \text{F} = 1 \, \text{nF} 
-\]
+$$
+1000 \, \text{pF} = 1000 \times 10^{-12} \, \text{F} = 1 \times 10^{-9} \, \text{F} = 1 \, \text{nF}
+$$
 
 ### Use of the Units
 Picofarads are commonly used in the design and specification of capacitors in circuits, particularly in RF (radio frequency) applications, where small capacitance values are often required. Understanding picofarads is essential for engineers and technicians working in electronics, telecommunications, and related fields.

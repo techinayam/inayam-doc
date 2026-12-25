@@ -11,9 +11,13 @@ The concept of torque has evolved over centuries, with early applications in anc
 
 ### Example Calculation
 To calculate torque, you can use the formula:
-\[ \text{Torque} = \text{Force} \times \text{Distance} \]
+$$
+\text{Torque} = \text{Force} \times \text{Distance}
+$$
 For instance, if a force of 10 N is applied at a distance of 2 m from the pivot point, the torque would be:
-\[ \text{Torque} = 10 \, \text{N} \times 2 \, \text{m} = 20 \, \text{N·m} \]
+$$
+\text{Torque} = 10 \, \text{N} \times 2 \, \text{m} = 20 \, \text{N·m}
+$$
 
 ### Use of the Units
 Torque is utilized in various applications, including automotive engineering (e.g., engine torque), construction (e.g., tightening bolts), and physics experiments. Understanding how to convert between units such as newton-meters, foot-pounds, and kilonewton-meters is essential for professionals in these fields.

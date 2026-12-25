@@ -18,7 +18,9 @@ The concept of measuring data transfer rates has evolved significantly with the 
 
 To illustrate the use of the Pebibyte per Hour, consider a scenario where a data center needs to transfer 10 PiB of data. If the transfer rate is 5 PiB/h, the time required for the transfer can be calculated as follows:
 
-\[ \text{Time} = \frac{\text{Total Data}}{\text{Transfer Rate}} = \frac{10 \text{ PiB}}{5 \text{ PiB/h}} = 2 \text{ hours} \]
+$$
+\text{Time} = \frac{\text{Total Data}}{\text{Transfer Rate}} = \frac{10 \text{ PiB}}{5 \text{ PiB/h}} = 2 \text{ hours}
+$$
 
 ### Use of the Units
 

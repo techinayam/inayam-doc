@@ -9,7 +9,7 @@ Miles are the official unit used for highway speed limits, road signs, vehicle o
 
 ### Quick Mile Conversion Reference Table
 
-Search engines frequently feature quick conversion tables in search snippets. Reference this table for common distance conversions:
+Reference this table for common distance conversions:
 
 | Miles (mi) | Kilometers (km) | Feet (ft) | Yards (yd) | Meters (m) | Nautical Miles (nmi) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -45,9 +45,9 @@ The word **mile** derives from the Latin phrase *mille passus*, meaning "a thous
 
 ### Related Distance Unit Converters
 Convert road and geographic distance metrics:
-- [Kilometer (km) to Mile Converter](https://www.inayam.co/unit-converter/length/kilometer) – Convert kilometers to statute miles.
-- [Foot (ft) to Mile Converter](https://www.inayam.co/unit-converter/length/foot) – Convert feet to miles.
-- [Yard (yd) to Mile Converter](https://www.inayam.co/unit-converter/length/yard) – Convert yards to miles.
+- [Kilometer (km) to Mile Converter](https://www.inayam.co/unit-converter/length/kilometer-to-mile) – Convert kilometers to statute miles.
+- [Foot (ft) to Mile Converter](https://www.inayam.co/unit-converter/length/foot-to-mile) – Convert feet to miles.
+- [Yard (yd) to Mile Converter](https://www.inayam.co/unit-converter/length/yard-to-mile) – Convert yards to miles.
 
 ---
 

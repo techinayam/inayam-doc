@@ -13,9 +13,13 @@ The concept of torque has been studied since the days of classical mechanics. Th
 
 ### Example Calculation
 To calculate torque in Newton Meters, you can use the formula:
-\[ \text{Torque (N·m)} = \text{Force (N)} \times \text{Distance (m)} \]
+$$
+\text{Torque (N·m)} = \text{Force (N)} \times \text{Distance (m)}
+$$
 For example, if a force of 10 N is applied at a distance of 2 m from the pivot point, the torque would be:
-\[ 10 \, \text{N} \times 2 \, \text{m} = 20 \, \text{N·m} \]
+$$
+10 \, \text{N} \times 2 \, \text{m} = 20 \, \text{N·m}
+$$
 
 ### Use of the Units
 Newton Meters are widely used in various applications, including:

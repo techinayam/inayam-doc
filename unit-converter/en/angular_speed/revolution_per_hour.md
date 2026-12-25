@@ -37,7 +37,7 @@ To use the revolution per hour converter tool effectively, follow these steps:
    Revolution per hour is a unit of angular speed that indicates how many complete revolutions an object makes in one hour.
 
 2. **How do I convert rev/h to radians per second?**
-   To convert rev/h to radians per second, multiply the value in rev/h by \( \frac{2\pi}{3600} \).
+   To convert rev/h to radians per second, multiply the value in rev/h by $\frac{2\pi}{3600}$.
 
 3. **What industries commonly use revolution per hour?**
    Industries such as automotive, manufacturing, and aerospace frequently utilize revolution per hour to measure rotational speeds.

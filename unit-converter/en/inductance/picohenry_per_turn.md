@@ -4,7 +4,7 @@ The **Picohenry per Turn (pH/t)** is a unit of measurement used to quantify indu
 
 ## Definition
 
-A picohenry (pH) is a subunit of inductance in the International System of Units (SI), where 1 picohenry equals \(10^{-12}\) henries. The term "per turn" indicates that the inductance value is being measured relative to the number of turns in the coil. This allows engineers and technicians to assess how the inductance changes with the number of wire turns in a coil.
+A picohenry (pH) is a subunit of inductance in the International System of Units (SI), where 1 picohenry equals $10^{-12}$ henries. The term "per turn" indicates that the inductance value is being measured relative to the number of turns in the coil. This allows engineers and technicians to assess how the inductance changes with the number of wire turns in a coil.
 
 ## Standardization
 
@@ -18,9 +18,9 @@ The concept of inductance dates back to the 19th century, with significant contr
 
 To illustrate the use of picohenry per turn, consider a coil with an inductance of 100 picohenries and 10 turns of wire. The inductance per turn can be calculated as follows:
 
-\[
+$$
 \text{Inductance per turn} = \frac{\text{Total Inductance}}{\text{Number of Turns}} = \frac{100 \, \text{pH}}{10 \, \text{turns}} = 10 \, \text{pH/t}
-\]
+$$
 
 This calculation helps engineers determine how the inductance will change if they modify the number of turns in their coil.
 
@@ -52,7 +52,7 @@ For more detailed calculations and conversions, visit our [Inductance Converter 
    - A picohenry per turn (pH/t) is a unit of inductance that measures the inductance value of a coil relative to the number of turns of wire.
 
 2. **How do I convert picohenries to henries?**
-   - To convert picohenries to henries, divide the value in picohenries by \(10^{12}\). For example, 100 pH = \(100 \times 10^{-12}\) H.
+   - To convert picohenries to henries, divide the value in picohenries by $10^{12}$. For example, 100 pH = $100 \times 10^{-12}$ H.
 
 3. **Why is inductance important in electrical circuits?**
    - Inductance is crucial for controlling current flow, filtering signals, and storing energy in magnetic fields, making it essential in circuit design.

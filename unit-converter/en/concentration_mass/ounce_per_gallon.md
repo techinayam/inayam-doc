@@ -32,19 +32,13 @@ For more detailed calculations and conversions, visit our [Ounce per Gallon Conv
 
 ### Frequently Asked Questions (FAQs)
 
-**1. What is the conversion of 100 miles to km?**  
-100 miles is approximately 160.93 kilometers.
+**1. Which gallon does this unit use?**  
+This converter uses the US liquid gallon (3.785 liters). The imperial gallon is about 20% larger, so check which one your recipe or data sheet means.
 
-**2. How do I convert bar to pascal?**  
-To convert bar to pascal, multiply the value in bar by 100,000, as 1 bar equals 100,000 pascal.
+**2. How do I convert ounce per gallon to gram per liter?**  
+Multiply by 7.48915. For example, 5 oz/gal = 37.4458 g/L.
 
-**3. What is the difference between a tonne and a kilogram?**  
-1 tonne is equal to 1,000 kilograms.
-
-**4. How can I calculate the date difference between two dates?**  
-You can use a date difference calculator to find the number of days, months, or years between two specific dates.
-
-**5. What is the conversion from milliampere to ampere?**  
-To convert milliampere to ampere, divide the value in milliampere by 1,000, as 1 ampere equals 1,000 milliampere.
+**3. How do I convert ounce per gallon to pound per gallon?**  
+Divide by 16. For example, 5 oz/gal = 0.3125 lb/gal.
 
 By utilizing the Ounce per Gallon Converter Tool, you can ensure precise measurements for your projects, enhancing your productivity and accuracy. For more conversions and tools, explore our website and optimize your workflow today!

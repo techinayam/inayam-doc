@@ -12,11 +12,15 @@ The concept of measuring air quality dates back to the early 20th century when s
 ### Example Calculation
 To calculate the concentration of a substance in mg/m³, you can use the formula:
 
-\[ \text{Concentration (mg/m³)} = \frac{\text{Mass of substance (mg)}}{\text{Volume of air (m³)}} \]
+$$
+\text{Concentration (mg/m³)} = \frac{\text{Mass of substance (mg)}}{\text{Volume of air (m³)}}
+$$
 
 For instance, if you have 50 mg of a pollutant in 10 m³ of air, the concentration would be:
 
-\[ \text{Concentration} = \frac{50 \text{ mg}}{10 \text{ m³}} = 5 \text{ mg/m³} \]
+$$
+\text{Concentration} = \frac{50 \text{ mg}}{10 \text{ m³}} = 5 \text{ mg/m³}
+$$
 
 ### Use of the Units
 Milligrams per cubic meter is commonly used in various applications, including:

@@ -18,7 +18,9 @@ The concept of viscosity dates back to the early studies of fluid mechanics in t
 
 To illustrate how to use the liters per second per meter conversion, consider a scenario where you need to determine the viscosity of a fluid flowing through a pipe. If 5 liters of fluid flow through a meter of the pipe in 2 seconds, the dynamic viscosity can be calculated as follows:
 
-\[ \text{Dynamic Viscosity} = \frac{5 \, \text{L}}{2 \, \text{s} \cdot 1 \, \text{m}} = 2.5 \, \text{L/(s·m)} \]
+$$
+\text{Dynamic Viscosity} = \frac{5 \, \text{L}}{2 \, \text{s} \cdot 1 \, \text{m}} = 2.5 \, \text{L/(s·m)}
+$$
 
 ### Use of the Units
 

@@ -11,13 +11,13 @@ The concept of measuring pressure using a column of liquid dates back to the wor
 
 ### Example Calculation
 To convert a pressure reading from millimeters of water to pascals, you can use the following formula:
-\[ 
-1 \, \text{mmH₂O} = 9.80665 \, \text{Pa} 
-\]
+$$
+1 \, \text{mmH₂O} = 9.80665 \, \text{Pa}
+$$
 For example, if you have a pressure of 100 mmH₂O, the equivalent pressure in pascals would be:
-\[ 
-100 \, \text{mmH₂O} \times 9.80665 \, \text{Pa/mmH₂O} = 980.665 \, \text{Pa} 
-\]
+$$
+100 \, \text{mmH₂O} \times 9.80665 \, \text{Pa/mmH₂O} = 980.665 \, \text{Pa}
+$$
 
 ### Use of the Units
 Millimeters of water are widely used in various applications, including:

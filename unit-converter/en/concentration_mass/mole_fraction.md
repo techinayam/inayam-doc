@@ -12,9 +12,9 @@ The concept of mole fraction has evolved alongside the development of chemical t
 ### Example Calculation
 To illustrate how to calculate mole fraction, consider a mixture containing 1 mole of nitrogen gas (N₂) and 4 moles of oxygen gas (O₂). The total number of moles is 1 + 4 = 5. The mole fraction of nitrogen (Xₙ) is calculated as follows:
 
-\[ 
-Xₙ = \frac{\text{moles of N₂}}{\text{total moles}} = \frac{1}{5} = 0.2 
-\]
+$$
+Xₙ = \frac{\text{moles of N₂}}{\text{total moles}} = \frac{1}{5} = 0.2
+$$
 
 ### Use of the Units
 Mole fraction is particularly useful in various applications, including:

@@ -13,14 +13,14 @@ The concept of measuring velocity dates back to the early studies of motion in p
 To illustrate how to convert kilometers per hour (km/h) to centimeters per second (cm/s), consider a vehicle traveling at 90 km/h. The conversion can be done as follows:
 
 1. Convert km/h to m/s: 
-   \[
+   $$
    90 \text{ km/h} \times \frac{1000 \text{ m}}{1 \text{ km}} \times \frac{1 \text{ h}}{3600 \text{ s}} = 25 \text{ m/s}
-   \]
+   $$
 
 2. Convert m/s to cm/s: 
-   \[
+   $$
    25 \text{ m/s} \times \frac{100 \text{ cm}}{1 \text{ m}} = 2500 \text{ cm/s}
-   \]
+   $$
 
 Thus, 90 km/h is equivalent to 2500 cm/s.
 
@@ -42,19 +42,16 @@ To utilize the centimeter per second tool effectively, follow these steps:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is 100 miles to km?**
-   - 100 miles is approximately 160.934 kilometers.
+1. **What moves at a few centimeters per second?**
+   - Slow things such as an ant, a conveyor for small parts or a gentle water current.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000 (1 bar = 100,000 pascals).
+2. **How do I convert centimeter per second to meter per second?**
+   - Divide by 100. For example, 5 cm/s = 0.05 m/s.
 
-3. **What is the difference between cm/s and m/s?**
+3. **How do I convert centimeter per second to kilometer per hour?**
+   - Multiply by 0.036. For example, 5 cm/s = 0.18 km/h.
+
+4. **What is the difference between cm/s and m/s?**
    - Centimeter per second (cm/s) is a smaller unit than meter per second (m/s); 1 m/s equals 100 cm/s.
-
-4. **How can I calculate the date difference?**
-   - Use our date difference calculator to find the number of days, months, or years between two dates.
-
-5. **What is the conversion from tonne to kg?**
-   - 1 tonne is equal to 1,000 kilograms.
 
 By utilizing the centimeter per second tool effectively, you can enhance your understanding of velocity measurements and improve your calculations in various scientific and engineering applications.

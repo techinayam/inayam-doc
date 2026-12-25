@@ -12,7 +12,9 @@ The concept of measuring mass flow dates back to the early studies of fluid dyna
 ### Example Calculation
 To illustrate the use of the gram per second, consider a scenario where a chemical reaction produces 200 grams of a substance in 10 seconds. The mass flow rate can be calculated as follows:
 
-\[ \text{Mass Flow Rate} = \frac{\text{Total Mass}}{\text{Time}} = \frac{200 \text{ g}}{10 \text{ s}} = 20 \text{ g/s} \]
+$$
+\text{Mass Flow Rate} = \frac{\text{Total Mass}}{\text{Time}} = \frac{200 \text{ g}}{10 \text{ s}} = 20 \text{ g/s}
+$$
 
 ### Use of the Units
 The gram per second is commonly used in various applications, including:

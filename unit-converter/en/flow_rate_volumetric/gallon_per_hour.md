@@ -12,7 +12,9 @@ The concept of measuring liquid flow dates back centuries, with early civilizati
 ### Example Calculation
 To illustrate how to use the gallon per hour measurement, consider a scenario where a water pump is delivering 150 gallons of water in 2 hours. To calculate the flow rate in gallons per hour, divide the total gallons by the time in hours:
 
-\[ \text{Flow Rate (gal/h)} = \frac{\text{Total Gallons}}{\text{Time (hours)}} = \frac{150 \text{ gallons}}{2 \text{ hours}} = 75 \text{ gal/h} \]
+$$
+\text{Flow Rate (gal/h)} = \frac{\text{Total Gallons}}{\text{Time (hours)}} = \frac{150 \text{ gallons}}{2 \text{ hours}} = 75 \text{ gal/h}
+$$
 
 ### Use of the Units
 Gallon per hour is commonly used in various applications, including:

@@ -12,9 +12,9 @@ The concept of capacitance dates back to the early 19th century, with the invent
 ### Example Calculation
 To convert capacitance from farads to kilofarads, simply divide the value in farads by 1,000. For example, if you have a capacitor rated at 5,000 farads, the conversion to kilofarads would be:
 
-\[ 
-5,000 \, \text{F} \div 1,000 = 5 \, \text{kF} 
-\]
+$$
+5{,}000 \, \text{F} \div 1{,}000 = 5 \, \text{kF}
+$$
 
 ### Use of the Units
 Kilofarads are commonly used in applications such as power factor correction, energy storage systems, and large-scale electronic circuits. Understanding kilofarads is essential for engineers and technicians working with capacitors in high-capacity environments.

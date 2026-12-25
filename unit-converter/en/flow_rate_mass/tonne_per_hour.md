@@ -12,7 +12,9 @@ The concept of measuring mass flow rates has evolved significantly over the year
 ### Example Calculation
 To illustrate the use of the tonne per hour unit, consider a factory that produces 500 tonnes of steel in an 8-hour shift. The calculation for the flow rate in t/h would be:
 
-\[ \text{Flow Rate} = \frac{\text{Total Mass}}{\text{Time}} = \frac{500 \text{ tonnes}}{8 \text{ hours}} = 62.5 \text{ t/h} \]
+$$
+\text{Flow Rate} = \frac{\text{Total Mass}}{\text{Time}} = \frac{500 \text{ tonnes}}{8 \text{ hours}} = 62.5 \text{ t/h}
+$$
 
 ### Use of the Units
 The tonne per hour unit is commonly used in various applications, including:

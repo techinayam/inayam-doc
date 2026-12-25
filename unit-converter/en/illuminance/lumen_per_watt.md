@@ -12,7 +12,9 @@ The concept of measuring light output relative to energy consumption has evolved
 ### Example Calculation
 To illustrate the use of the lumen per watt metric, consider a light bulb that produces 800 lumens and consumes 10 watts of power. The efficiency can be calculated as follows:
 
-\[ \text{Efficiency (lm/W)} = \frac{\text{Lumens}}{\text{Watts}} = \frac{800 \text{ lm}}{10 \text{ W}} = 80 \text{ lm/W} \]
+$$
+\text{Efficiency (lm/W)} = \frac{\text{Lumens}}{\text{Watts}} = \frac{800 \text{ lm}}{10 \text{ W}} = 80 \text{ lm/W}
+$$
 
 This means that the bulb provides 80 lumens of light for every watt of energy consumed, indicating a relatively efficient lighting option.
 

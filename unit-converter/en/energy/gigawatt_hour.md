@@ -12,9 +12,13 @@ The concept of measuring energy in terms of watt-hours dates back to the late 19
 ### Example Calculation
 To illustrate how to convert energy measurements, consider a power plant that generates 2 gigawatts (GW) of electricity over a period of 5 hours. The total energy produced can be calculated as follows:
 
-\[ \text{Energy (GWh)} = \text{Power (GW)} \times \text{Time (h)} \]
+$$
+\text{Energy (GWh)} = \text{Power (GW)} \times \text{Time (h)}
+$$
 
-\[ \text{Energy (GWh)} = 2 \, \text{GW} \times 5 \, \text{h} = 10 \, \text{GWh} \]
+$$
+\text{Energy (GWh)} = 2 \, \text{GW} \times 5 \, \text{h} = 10 \, \text{GWh}
+$$
 
 ### Use of the Units
 Gigawatt hours are essential for understanding the scale of energy production and consumption. They are frequently used in:

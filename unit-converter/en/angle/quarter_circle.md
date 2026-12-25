@@ -11,9 +11,13 @@ The concept of the quarter circle dates back to ancient civilizations, where it 
 
 ### Example Calculation
 To convert a quarter circle into degrees, you can use the following formula:
-\[ \text{Degrees} = \text{QC} \times 90 \]
+$$
+\text{Degrees} = \text{QC} \times 90
+$$
 For instance, if you have an angle of 1 quarter circle (QC), it equals:
-\[ 1 \times 90 = 90 \text{ degrees} \]
+$$
+1 \times 90 = 90 \text{ degrees}
+$$
 
 ### Use of the Units
 The quarter circle is widely used in various applications, including:

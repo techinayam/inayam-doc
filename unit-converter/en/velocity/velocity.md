@@ -12,9 +12,9 @@ The concept of velocity dates back to ancient civilizations, where it was primar
 ### Example Calculation
 To illustrate the use of the velocity converter, consider a car traveling at a speed of 100 kilometers per hour. To convert this speed to meters per second, you would use the following formula:
 
-\[ 
-\text{Velocity (m/s)} = \text{Velocity (km/h)} \times \frac{1000 \text{ m}}{3600 \text{ s}} 
-\]
+$$
+\text{Velocity (m/s)} = \text{Velocity (km/h)} \times \frac{1000 \text{ m}}{3600 \text{ s}}
+$$
 
 Thus, 100 km/h is approximately 27.78 m/s.
 

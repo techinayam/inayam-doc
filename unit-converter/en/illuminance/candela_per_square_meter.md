@@ -12,9 +12,13 @@ The concept of luminance has evolved significantly since the early days of photo
 ### Example Calculation
 To illustrate the use of the candela per square meter, consider a light source that emits 1000 candelas uniformly across a surface area of 2 square meters. The luminance can be calculated as follows:
 
-\[ \text{Luminance (cd/m²)} = \frac{\text{Luminous Intensity (cd)}}{\text{Area (m²)}} \]
+$$
+\text{Luminance (cd/m²)} = \frac{\text{Luminous Intensity (cd)}}{\text{Area (m²)}}
+$$
 
-\[ \text{Luminance} = \frac{1000 \, \text{cd}}{2 \, \text{m²}} = 500 \, \text{cd/m²} \]
+$$
+\text{Luminance} = \frac{1000 \, \text{cd}}{2 \, \text{m²}} = 500 \, \text{cd/m²}
+$$
 
 This calculation shows that the surface has a luminance of 500 cd/m².
 

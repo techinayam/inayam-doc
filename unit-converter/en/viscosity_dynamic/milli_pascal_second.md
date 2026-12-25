@@ -12,9 +12,9 @@ The concept of viscosity has been studied for centuries, with early references d
 ### Example Calculation
 To illustrate how to convert viscosity measurements, consider a fluid with a viscosity of 5 mPa·s. If you want to convert this to Pascal seconds, you would use the following calculation:
 
-\[ 
-5 \, \text{mPa·s} = 5 \times 0.001 \, \text{Pa·s} = 0.005 \, \text{Pa·s} 
-\]
+$$
+5 \, \text{mPa·s} = 5 \times 0.001 \, \text{Pa·s} = 0.005 \, \text{Pa·s}
+$$
 
 ### Use of the Units
 The milliPascal second is widely used in various fields, including:

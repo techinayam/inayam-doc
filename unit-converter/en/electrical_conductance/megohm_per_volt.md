@@ -12,11 +12,15 @@ The concept of electrical resistance and conductance has evolved significantly s
 ### Example Calculation
 To illustrate the use of megohm per volt, consider a scenario where a material exhibits a resistance of 5 megohms when subjected to a voltage of 1 volt. The conductance can be calculated as follows:
 
-\[ \text{Conductance (MΩ/V)} = \frac{1}{\text{Resistance (MΩ)}} \]
+$$
+\text{Conductance (MΩ/V)} = \frac{1}{\text{Resistance (MΩ)}}
+$$
 
 Thus, the conductance would be:
 
-\[ \text{Conductance} = \frac{1}{5} = 0.2 \, \text{MΩ/V} \]
+$$
+\text{Conductance} = \frac{1}{5} = 0.2 \, \text{MΩ/V}
+$$
 
 ### Use of the Units
 Megohm per volt is commonly used in electrical engineering, particularly in insulation resistance testing. It helps engineers and technicians evaluate the integrity of electrical insulation in cables, motors, and other equipment, ensuring safety and reliability in electrical systems.

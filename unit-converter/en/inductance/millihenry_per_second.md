@@ -12,15 +12,19 @@ The concept of inductance was first introduced by Michael Faraday in the 19th ce
 ### Example Calculation
 To illustrate the use of millihenry per second, consider an inductor with an inductance of 10 mH. If the current through this inductor changes at a rate of 2 A/s, the induced electromotive force (EMF) can be calculated using the formula:
 
-\[ \text{EMF} = -L \frac{di}{dt} \]
+$$
+\text{EMF} = -L \frac{di}{dt}
+$$
 
 Where:
-- \( L \) is the inductance in henries (10 mH = 0.01 H)
-- \( \frac{di}{dt} \) is the rate of change of current (2 A/s)
+- $L$ is the inductance in henries (10 mH = 0.01 H)
+- $\frac{di}{dt}$ is the rate of change of current (2 A/s)
 
 Thus, the induced EMF would be:
 
-\[ \text{EMF} = -0.01 \times 2 = -0.02 \text{ V} \]
+$$
+\text{EMF} = -0.01 \times 2 = -0.02 \text{ V}
+$$
 
 ### Use of the Units
 Millihenry per second is commonly used in electrical engineering, particularly in the design and analysis of inductors in circuits. It helps engineers and technicians understand how inductors will respond to changes in current, which is essential for ensuring the stability and efficiency of electrical systems.

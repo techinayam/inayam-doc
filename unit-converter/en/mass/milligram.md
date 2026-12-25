@@ -9,7 +9,7 @@ Milligrams are the universal international standard for pharmaceutical drug acti
 
 ### Quick Milligram Mass Conversion Reference Table
 
-Search engines frequently feature mass conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Milligrams (mg) | Grams (g) | Micrograms (μg / mcg) | Kilograms (kg) | Ounces (oz) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -44,9 +44,9 @@ In environmental chemistry and water filtration testing, **1 milligram per liter
 
 ### Related Mass Unit Converters
 Convert mass metrics across international standards:
-- [Gram (g) Converter](https://www.inayam.co/unit-converter/mass/gram) – Convert milligrams to grams.
-- [Kilogram (kg) Converter](https://www.inayam.co/unit-converter/mass/kilogram) – Convert milligrams to kilograms.
-- [Ounce (oz) Converter](https://www.inayam.co/unit-converter/mass/ounce) – Convert milligrams to ounces.
+- [Gram (g) Converter](https://www.inayam.co/unit-converter/mass/gram-to-milligram) – Convert milligrams to grams.
+- [Kilogram (kg) Converter](https://www.inayam.co/unit-converter/mass/kilogram-to-milligram) – Convert milligrams to kilograms.
+- [Ounce (oz) Converter](https://www.inayam.co/unit-converter/mass/ounce-to-milligram) – Convert milligrams to ounces.
 
 ---
 

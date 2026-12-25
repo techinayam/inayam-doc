@@ -12,15 +12,19 @@ The concept of radioactivity was first discovered by Henri Becquerel in 1896, an
 ### Example Calculation
 To illustrate the use of dps, consider a sample of a radioactive isotope that has a decay constant (λ) of 0.693 per year. If you have 1 gram of this isotope, you can calculate the number of disintegrations per second using the formula:
 
-\[ dps = N \times \lambda \]
+$$
+dps = N \times \lambda
+$$
 
 Where:
 - N = number of atoms in the sample
 - λ = decay constant
 
-Assuming there are approximately \(2.56 \times 10^{24}\) atoms in 1 gram of the isotope, the calculation would yield:
+Assuming there are approximately $2.56 \times 10^{24}$ atoms in 1 gram of the isotope, the calculation would yield:
 
-\[ dps = 2.56 \times 10^{24} \times 0.693 \]
+$$
+dps = 2.56 \times 10^{24} \times 0.693
+$$
 
 This results in a specific disintegration rate, which can be crucial for safety assessments in nuclear applications.
 
@@ -49,7 +53,7 @@ To interact with the disintegrations per second tool, users can follow these sim
 Disintegrations per second (dps) measures the rate at which radioactive atoms decay. It is equivalent to one becquerel (Bq).
 
 **2. How is dps calculated?**  
-Dps is calculated using the formula \( dps = N \times \lambda \), where N is the number of atoms and λ is the decay constant.
+Dps is calculated using the formula $dps = N \times \lambda$, where N is the number of atoms and λ is the decay constant.
 
 **3. Why is understanding dps important?**  
 Understanding dps is crucial for ensuring safety in medical treatments, environmental monitoring, and research in nuclear physics.

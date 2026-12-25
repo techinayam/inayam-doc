@@ -4,16 +4,16 @@
 The micromole per hour (µmol/h) is a unit of measurement that quantifies the flow rate of substances at the molecular level. It is commonly used in fields such as chemistry, biology, and environmental science to measure the rate at which a particular substance is produced or consumed over time.
 
 ### Standardization
-The micromole is a standard unit in the International System of Units (SI), where one micromole equals \(10^{-6}\) moles. The flow rate expressed in micromoles per hour provides a precise way to quantify reactions or processes that occur over time, allowing for effective monitoring and analysis.
+The micromole is a standard unit in the International System of Units (SI), where one micromole equals $10^{-6}$ moles. The flow rate expressed in micromoles per hour provides a precise way to quantify reactions or processes that occur over time, allowing for effective monitoring and analysis.
 
 ### History and Evolution
 The concept of measuring chemical reactions in terms of moles dates back to the early 19th century when Avogadro's hypothesis established the relationship between the volume of gas and the number of molecules. The micromole, as a subdivision of the mole, has since evolved to facilitate more granular measurements in laboratory settings, particularly in biochemical and environmental studies.
 
 ### Example Calculation
-To illustrate how to convert flow rates, consider a scenario where a chemical reaction produces 0.5 moles of a substance in one hour. To express this in micromoles per hour, you would multiply by \(10^6\):
-\[ 
-0.5 \, \text{mol/h} \times 10^6 = 500,000 \, \mu mol/h 
-\]
+To illustrate how to convert flow rates, consider a scenario where a chemical reaction produces 0.5 moles of a substance in one hour. To express this in micromoles per hour, you would multiply by $10^6$:
+$$
+0.5 \, \text{mol/h} \times 10^6 = 500{,}000 \, \mu mol/h
+$$
 
 ### Use of the Units
 Micromoles per hour are essential in various applications, including:
@@ -40,7 +40,7 @@ To use the Micromole per Hour tool effectively:
    - Micromole per hour is a unit of measurement that indicates the flow rate of substances at the molecular level, commonly used in scientific fields.
 
 2. **How do I convert moles to micromoles per hour?**
-   - To convert moles to micromoles per hour, multiply the number of moles by \(10^6\).
+   - To convert moles to micromoles per hour, multiply the number of moles by $10^6$.
 
 3. **In what fields is the µmol/h measurement commonly used?**
    - It is widely used in chemistry, biology, environmental science, and any field that requires precise measurement of molecular flow rates.

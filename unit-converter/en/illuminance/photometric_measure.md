@@ -12,9 +12,9 @@ The study of photometry dates back to the 19th century when scientists began to 
 ### Example Calculation
 To illustrate the use of the Photometric Measurement Tool, consider a scenario where you need to convert 500 lux to foot-candles. Using the conversion factor (1 lux = 0.092903 foot-candles), the calculation would be:
 
-\[ 
-500 \, \text{lux} \times 0.092903 = 46.4515 \, \text{foot-candles} 
-\]
+$$
+500 \, \text{lux} \times 0.092903 = 46.4515 \, \text{foot-candles}
+$$
 
 This example highlights the tool's capability to facilitate quick and accurate conversions.
 

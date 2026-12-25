@@ -11,7 +11,9 @@ The concept of measuring electric charge has evolved significantly since the ear
 
 ### Example Calculation
 To illustrate the use of kiloampere-hours, consider a battery rated at 100 kAh. If this battery discharges at a constant current of 50 amperes, it will last for:
-\[ \text{Time} = \frac{\text{Capacity (kAh)}}{\text{Current (A)}} = \frac{100 \text{ kAh}}{50 \text{ A}} = 2 \text{ hours} \]
+$$
+\text{Time} = \frac{\text{Capacity (kAh)}}{\text{Current (A)}} = \frac{100 \text{ kAh}}{50 \text{ A}} = 2 \text{ hours}
+$$
 
 ### Use of the Units
 Kiloampere-hours are commonly used in various applications, including:

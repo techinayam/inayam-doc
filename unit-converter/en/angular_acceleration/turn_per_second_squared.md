@@ -12,9 +12,9 @@ The concept of angular acceleration has evolved significantly since its inceptio
 ### Example Calculation
 To illustrate the use of this tool, consider an object that accelerates from 0 to 2 turns per second in 2 seconds. The angular acceleration can be calculated as follows:
 
-\[ 
-\text{Angular Acceleration} = \frac{\Delta \omega}{\Delta t} = \frac{2 \, \text{turn/s} - 0 \, \text{turn/s}}{2 \, \text{s}} = 1 \, \text{turn/s}^2 
-\]
+$$
+\text{Angular Acceleration} = \frac{\Delta \omega}{\Delta t} = \frac{2 \, \text{turn/s} - 0 \, \text{turn/s}}{2 \, \text{s}} = 1 \, \text{turn/s}^2
+$$
 
 Using our Angular Acceleration Converter, users can easily convert this value into other units as needed.
 
@@ -42,7 +42,7 @@ To interact with the Angular Acceleration Converter tool:
 Angular acceleration in turn/s² measures how quickly an object’s rotational speed changes over time, expressed in turns per second squared.
 
 **2. How do I convert turn/s² to rad/s²?**  
-To convert turn/s² to rad/s², multiply the value by \(2\pi\) (since one turn equals \(2\pi\) radians). 
+To convert turn/s² to rad/s², multiply the value by $2\pi$ (since one turn equals $2\pi$ radians). 
 
 **3. Can I use this tool for engineering calculations?**  
 Yes, this tool is specifically designed for engineers and physicists to facilitate accurate angular acceleration conversions for various applications.

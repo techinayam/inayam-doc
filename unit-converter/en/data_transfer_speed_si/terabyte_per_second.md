@@ -11,7 +11,9 @@ The concept of data transfer rates has evolved significantly since the early day
 
 ### Example Calculation
 To illustrate the use of the terabyte per second, consider a scenario where a data center transfers 5 terabytes of data. If the transfer occurs over a period of 4 seconds, the calculation would be:
-\[ \text{Data Transfer Rate} = \frac{\text{Total Data}}{\text{Time}} = \frac{5 \text{ TB}}{4 \text{ s}} = 1.25 \text{ TBps} \]
+$$
+\text{Data Transfer Rate} = \frac{\text{Total Data}}{\text{Time}} = \frac{5 \text{ TB}}{4 \text{ s}} = 1.25 \text{ TBps}
+$$
 This example highlights the efficiency of data transfer in modern computing environments.
 
 ### Use of the Units

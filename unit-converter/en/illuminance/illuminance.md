@@ -12,9 +12,13 @@ The concept of illuminance has evolved significantly since its inception. Initia
 ### Example Calculation
 To illustrate how illuminance is calculated, consider a scenario where a light source emits 1000 lumens over an area of 10 square meters. The illuminance (E) can be calculated using the formula:
 
-\[ E = \frac{Luminous \, Flux}{Area} \]
+$$
+E = \frac{Luminous \, Flux}{Area}
+$$
 
-\[ E = \frac{1000 \, lumens}{10 \, m^2} = 100 \, lux \]
+$$
+E = \frac{1000 \, lumens}{10 \, m^2} = 100 \, lux
+$$
 
 This means that the area receives an illuminance of 100 lux, which can be assessed for suitability in different applications.
 

@@ -51,19 +51,13 @@ To utilize the Pound per Hour conversion tool effectively, follow these steps:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is the conversion of 100 miles to km?**
-   - 100 miles is approximately 160.934 kilometers.
+1. **Where are pounds per hour used?**
+   - In the United States for steam boilers, fuel injectors and drying machines.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000 (1 bar = 100,000 pascal).
+2. **How do I convert pound per hour to kilogram per hour?**
+   - Multiply by 0.453592. For example, 5 lb/h = 2.26796 kg/h.
 
-3. **What is the length converter tool used for?**
-   - The length converter tool allows users to convert measurements between various units of length, such as meters, feet, and inches.
-
-4. **How do I calculate the date difference?**
-   - Use the date difference calculator tool to input two dates and determine the number of days, months, or years between them.
-
-5. **What is the conversion factor for tonne to kg?**
-   - 1 tonne is equal to 1,000 kilograms.
+3. **How do I convert pound per hour to gram per second?**
+   - Multiply by 0.125998. For example, 5 lb/h = 0.629989 g/s.
 
 By utilizing the Pound per Hour conversion tool, users can effectively manage and analyze mass flow rates, leading to improved efficiency and productivity in their respective fields. For more information and to access the tool, visit [Pound per Hour Conversion Tool](https://www.inayam.co/unit-converter/flow_rate_mass).

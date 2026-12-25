@@ -12,15 +12,15 @@ The concept of electric current dates back to the 19th century when scientists l
 ### Example Calculation
 To illustrate the conversion between units, consider a scenario where you have a current of 2 amperes. To convert this to milliampere, you would use the following calculation:
 
-\[ 
-\text{Current in mA} = \text{Current in A} \times 1000 
-\]
+$$
+\text{Current in mA} = \text{Current in A} \times 1000
+$$
 
 So, 
 
-\[ 
-2 \, \text{A} = 2 \times 1000 = 2000 \, \text{mA} 
-\]
+$$
+2 \, \text{A} = 2 \times 1000 = 2000 \, \text{mA}
+$$
 
 ### Use of the Units
 Electric current units are essential in various fields, including:

@@ -12,9 +12,9 @@ The concept of radians dates back to ancient civilizations, but it was not until
 ### Example Calculation
 To illustrate the use of circular radians, consider a circle with a radius of 5 meters. If an arc length of 5 meters is created, the angle in circular radians can be calculated as follows:
 
-\[ 
-\text{Angle (in crad)} = \frac{\text{Arc Length}}{\text{Radius}} = \frac{5 \text{ m}}{5 \text{ m}} = 1 \text{ crad} 
-\]
+$$
+\text{Angle (in crad)} = \frac{\text{Arc Length}}{\text{Radius}} = \frac{5 \text{ m}}{5 \text{ m}} = 1 \text{ crad}
+$$
 
 ### Use of the Units
 Circular radians are widely used in various fields, including:
@@ -40,7 +40,7 @@ To use the Circular Radian Converter Tool effectively:
    - A circular radian is a unit of angular measurement defined as the angle subtended at the center of a circle by an arc whose length is equal to the radius of that circle.
 
 2. **How do I convert degrees to circular radians?**
-   - To convert degrees to circular radians, multiply the degree value by \(\frac{\pi}{180}\).
+   - To convert degrees to circular radians, multiply the degree value by $\frac{\pi}{180}$.
 
 3. **What is the relationship between circular radians and other angle units?**
    - Circular radians can be converted to degrees, gradians, and other angular units using specific conversion factors.

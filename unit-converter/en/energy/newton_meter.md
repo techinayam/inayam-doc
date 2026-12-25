@@ -14,8 +14,12 @@ The concept of torque has been studied since ancient times, but the formal defin
 ### Example Calculation
 To illustrate the use of the Newton Meter, consider a scenario where a force of 10 N is applied at the end of a 2-meter-long lever arm. The torque can be calculated as follows:
 
-\[ \text{Torque (N·m)} = \text{Force (N)} \times \text{Distance (m)} \]
-\[ \text{Torque} = 10 \, \text{N} \times 2 \, \text{m} = 20 \, \text{N·m} \]
+$$
+\text{Torque (N·m)} = \text{Force (N)} \times \text{Distance (m)}
+$$
+$$
+\text{Torque} = 10 \, \text{N} \times 2 \, \text{m} = 20 \, \text{N·m}
+$$
 
 ### Use of the Units
 Newton Meters are commonly used in various fields, including:

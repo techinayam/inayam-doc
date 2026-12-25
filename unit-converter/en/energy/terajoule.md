@@ -34,19 +34,13 @@ To interact with the Terajoule Unit Converter tool, follow these simple steps:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is 100 miles to km?**
-   - 100 miles is approximately 160.934 kilometers.
+1. **What is measured in terajoules?**
+   - Large amounts of energy, such as the fuel used by a power plant or the natural gas supply of a city. One terajoule is one trillion joules.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000 (1 bar = 100,000 pascal).
+2. **How do I convert terajoule to gigajoule?**
+   - Multiply by 1,000. For example, 5 TJ = 5,000 GJ.
 
-3. **What is the difference between a tonne and a kilogram?**
-   - One tonne is equal to 1,000 kilograms.
-
-4. **How can I calculate the date difference?**
-   - Use the date difference calculator tool to input two dates and find the duration between them.
-
-5. **What is the conversion from megajoules to joules?**
-   - To convert megajoules to joules, multiply the megajoule value by 1,000,000 (1 MJ = 1,000,000 joules).
+3. **How do I convert terajoule to gigawatt hour?**
+   - Multiply by 0.277778. For example, 5 TJ = 1.38889 GWh.
 
 By utilizing the Terajoule Unit Converter tool effectively, users can enhance their understanding of energy measurements and make informed decisions in their respective fields. For more information and to access the tool, visit [Inayam's Energy Unit Converter](https://www.inayam.co/unit-converter/energy).

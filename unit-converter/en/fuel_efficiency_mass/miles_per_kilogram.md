@@ -18,7 +18,9 @@ The concept of measuring fuel efficiency dates back to the early 20th century wh
 
 To illustrate how to use the miles per kilogram converter, consider a vehicle that travels 300 miles on 10 kilograms of fuel. To calculate the fuel efficiency in mi/kg:
 
-\[ \text{Fuel Efficiency} = \frac{\text{Distance Traveled (miles)}}{\text{Fuel Consumed (kg)}} = \frac{300 \text{ miles}}{10 \text{ kg}} = 30 \text{ mi/kg} \]
+$$
+\text{Fuel Efficiency} = \frac{\text{Distance Traveled (miles)}}{\text{Fuel Consumed (kg)}} = \frac{300 \text{ miles}}{10 \text{ kg}} = 30 \text{ mi/kg}
+$$
 
 ### Use of the Units
 

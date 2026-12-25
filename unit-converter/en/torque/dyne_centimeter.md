@@ -14,11 +14,15 @@ The concept of torque has been studied for centuries, with early contributions f
 
 To calculate torque in dyne centimeters, you can use the formula:
 
-\[ \text{Torque (dyn·cm)} = \text{Force (dyn)} \times \text{Distance (cm)} \]
+$$
+\text{Torque (dyn·cm)} = \text{Force (dyn)} \times \text{Distance (cm)}
+$$
 
 For instance, if a force of 50 dynes is applied at a distance of 2 centimeters from the pivot point, the torque would be:
 
-\[ \text{Torque} = 50 \, \text{dyn} \times 2 \, \text{cm} = 100 \, \text{dyn·cm} \]
+$$
+\text{Torque} = 50 \, \text{dyn} \times 2 \, \text{cm} = 100 \, \text{dyn·cm}
+$$
 
 ### Use of the Units
 

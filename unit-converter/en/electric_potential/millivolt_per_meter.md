@@ -12,9 +12,13 @@ The concept of electric potential and its measurement has evolved significantly 
 ### Example Calculation
 To illustrate the use of millivolt per meter, consider an electric field with a potential difference of 50 millivolts across a distance of 10 meters. The electric field strength can be calculated as follows:
 
-\[ \text{Electric Field (E)} = \frac{\text{Potential Difference (V)}}{\text{Distance (d)}} \]
+$$
+\text{Electric Field (E)} = \frac{\text{Potential Difference (V)}}{\text{Distance (d)}}
+$$
 
-\[ E = \frac{50 \, \text{mV}}{10 \, \text{m}} = 5 \, \text{mV/m} \]
+$$
+E = \frac{50 \, \text{mV}}{10 \, \text{m}} = 5 \, \text{mV/m}
+$$
 
 ### Use of the Units
 Millivolt per meter is widely used in various applications, including:

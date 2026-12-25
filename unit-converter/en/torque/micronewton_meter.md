@@ -11,9 +11,13 @@ The concept of torque has been around since the early days of physics, with sign
 
 ### Example Calculation
 To calculate torque in micronewton meters, use the formula:
-\[ \text{Torque (µN·m)} = \text{Force (µN)} \times \text{Distance (m)} \]
+$$
+\text{Torque (µN·m)} = \text{Force (µN)} \times \text{Distance (m)}
+$$
 For instance, if a force of 500 µN is applied at a distance of 0.02 m from the pivot, the torque would be:
-\[ 500 \, \text{µN} \times 0.02 \, \text{m} = 10 \, \text{µN·m} \]
+$$
+500 \, \text{µN} \times 0.02 \, \text{m} = 10 \, \text{µN·m}
+$$
 
 ### Use of the Units
 Micronewton meters are widely used in applications requiring precise torque measurements, such as in the calibration of instruments, testing of mechanical components, and in the design of sensitive equipment where small forces are critical.
@@ -44,8 +48,5 @@ To interact with the micronewton meter tool, follow these steps:
 
 4. **Can I use this tool for larger torque measurements?**
    - While the tool is optimized for micronewton meters, it can also be used for larger torque measurements by converting the input values accordingly.
-
-5. **Is there a way to calculate the date difference in torque applications?**
-   - Yes, you can use our date difference calculator to analyze time-related factors in your torque applications, ensuring comprehensive project management.
 
 By utilizing the micronewton meter tool effectively, you can enhance your understanding of torque measurements and improve your engineering calculations. For more information, visit our [Micronewton Meter Converter](https://www.inayam.co/unit-converter/torque) today!

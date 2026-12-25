@@ -12,9 +12,9 @@ The concept of binary prefixes emerged in the late 20th century as the need for 
 ### Example Calculation
 To illustrate how to convert data transfer rates, consider a scenario where a network transfers 5 PiB of data in 10 seconds. To calculate the transfer rate in PiB/s, you would divide the total data by the time taken:
 
-\[ 
-\text{Transfer Rate} = \frac{5 \text{ PiB}}{10 \text{ seconds}} = 0.5 \text{ PiB/s} 
-\]
+$$
+\text{Transfer Rate} = \frac{5 \text{ PiB}}{10 \text{ seconds}} = 0.5 \text{ PiB/s}
+$$
 
 ### Use of the Units
 Pebibyte per second is particularly useful in contexts where large volumes of data are transmitted, such as in data centers, cloud computing environments, and high-performance computing applications. Understanding this unit can help professionals assess network capabilities and optimize data transfer processes.

@@ -12,13 +12,13 @@ The concept of measuring flow rates dates back to ancient civilizations, where w
 ### Example Calculation
 To illustrate how to use the milliliter per second measurement, consider a scenario where a syringe dispenses 30 mL of medication over a period of 10 seconds. The flow rate can be calculated as follows:
 
-\[ 
-\text{Flow Rate (mL/s)} = \frac{\text{Total Volume (mL)}}{\text{Total Time (s)}} 
-\]
+$$
+\text{Flow Rate (mL/s)} = \frac{\text{Total Volume (mL)}}{\text{Total Time (s)}}
+$$
 
-\[ 
-\text{Flow Rate} = \frac{30 \text{ mL}}{10 \text{ s}} = 3 \text{ mL/s} 
-\]
+$$
+\text{Flow Rate} = \frac{30 \text{ mL}}{10 \text{ s}} = 3 \text{ mL/s}
+$$
 
 ### Use of the Units
 Milliliter per second is widely used in various applications, such as:

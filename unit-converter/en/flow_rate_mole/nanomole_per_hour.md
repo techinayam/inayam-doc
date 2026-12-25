@@ -18,9 +18,9 @@ The concept of measuring substances in moles originated in the early 20th centur
 
 To illustrate the conversion, consider a scenario where a reaction produces 500 nmol of a substance in one hour. To convert this to micromoles per hour (µmol/h), you would divide by 1,000 (since 1 µmol = 1,000 nmol):
 
-\[ 
-500 \, \text{nmol/h} \div 1,000 = 0.5 \, \text{µmol/h} 
-\]
+$$
+500 \, \text{nmol/h} \div 1{,}000 = 0.5 \, \text{µmol/h}
+$$
 
 ### Use of the Units
 

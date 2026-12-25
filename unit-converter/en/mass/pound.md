@@ -9,7 +9,7 @@ Pounds are widely used across the United States, the United Kingdom, and Canada 
 
 ### Quick Pound Conversion Reference Table
 
-Search engines frequently feature quick conversion tables in search snippets. Reference this table for common weight conversions:
+Reference this table for common weight conversions:
 
 | Pounds (lbs) | Kilograms (kg) | Grams (g) | Ounces (oz) | Metric Tonnes (t) | US Stones (st) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -45,10 +45,10 @@ The symbol **lb** originates from the Latin word *libra*, which represented a Ro
 
 ### Related Mass Unit Converters
 Convert weight and mass metrics across international systems:
-- [Kilogram (kg) to Pound Converter](https://www.inayam.co/unit-converter/mass/kilogram) – Convert kilograms to pounds.
-- [Gram (g) to Pound Converter](https://www.inayam.co/unit-converter/mass/gram) – Convert grams to pounds.
-- [Ounce (oz) to Pound Converter](https://www.inayam.co/unit-converter/mass/ounce) – Convert ounces to pounds.
-- [Metric Tonne (t) Converter](https://www.inayam.co/unit-converter/mass/tonne) – Convert tonnes to pounds and kilograms.
+- [Kilogram (kg) to Pound Converter](https://www.inayam.co/unit-converter/mass/kilogram-to-pound) – Convert kilograms to pounds.
+- [Gram (g) to Pound Converter](https://www.inayam.co/unit-converter/mass/gram-to-pound) – Convert grams to pounds.
+- [Ounce (oz) to Pound Converter](https://www.inayam.co/unit-converter/mass/ounce-to-pound) – Convert ounces to pounds.
+- [Metric Tonne (t) Converter](https://www.inayam.co/unit-converter/mass/tonne-to-pound) – Convert tonnes to pounds and kilograms.
 
 ---
 

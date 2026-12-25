@@ -11,9 +11,13 @@ The concept of the candela has evolved significantly since its inception. Initia
 
 ### Example Calculation
 To illustrate the use of the candela, consider a light source that emits a luminous intensity of 100 candelas. If you want to calculate the total luminous flux (in lumens) emitted by this source over a solid angle of 1 steradian, you would use the formula:
-\[ \text{Luminous Flux (lm)} = \text{Intensity (cd)} \times \text{Solid Angle (sr)} \]
+$$
+\text{Luminous Flux (lm)} = \text{Intensity (cd)} \times \text{Solid Angle (sr)}
+$$
 Thus, for our example:
-\[ \text{Luminous Flux} = 100 \, \text{cd} \times 1 \, \text{sr} = 100 \, \text{lm} \]
+$$
+\text{Luminous Flux} = 100 \, \text{cd} \times 1 \, \text{sr} = 100 \, \text{lm}
+$$
 
 ### Use of the Units
 The candela is widely used in various fields, including:

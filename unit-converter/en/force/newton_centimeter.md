@@ -13,10 +13,14 @@ The concept of torque has been utilized since ancient times, but the formalizati
 
 ### Example Calculation
 To calculate torque in Newton Centimeters, you can use the formula:
-\[ \text{Torque (N·cm)} = \text{Force (N)} \times \text{Distance (cm)} \]
+$$
+\text{Torque (N·cm)} = \text{Force (N)} \times \text{Distance (cm)}
+$$
 
 For instance, if a force of 5 N is applied at a distance of 10 cm, the torque would be:
-\[ \text{Torque} = 5 \, \text{N} \times 10 \, \text{cm} = 50 \, \text{N·cm} \]
+$$
+\text{Torque} = 5 \, \text{N} \times 10 \, \text{cm} = 50 \, \text{N·cm}
+$$
 
 ### Use of the Units
 Newton Centimeters are widely used in mechanical engineering, automotive design, and physics laboratories to measure the effectiveness of levers, gears, and various mechanical systems. Understanding torque is essential for ensuring that machines operate efficiently and safely.

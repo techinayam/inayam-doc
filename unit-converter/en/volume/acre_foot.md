@@ -12,9 +12,9 @@ The concept of the acre-foot has its roots in agricultural practices dating back
 ### Example Calculation
 To illustrate the concept of an acre-foot, consider a rectangular field that is 1 acre in size (43,560 square feet). If water is applied to this field to a depth of 1 foot, the total volume of water used would be:
 
-\[ 
-1 \text{ acre} \times 1 \text{ foot} = 1 \text{ acre-foot} 
-\]
+$$
+1 \text{ acre} \times 1 \text{ foot} = 1 \text{ acre-foot}
+$$
 
 This calculation highlights how the acre-foot serves as a practical measure for understanding water volume in relation to land area.
 

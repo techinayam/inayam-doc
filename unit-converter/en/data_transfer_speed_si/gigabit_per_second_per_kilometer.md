@@ -21,7 +21,7 @@ To illustrate the use of Gbps/km, consider a fiber optic cable that can transmit
 - **Data Rate**: 10 Gbps
 - **Distance**: 5 km
 
-The effective data transfer rate would be \( \frac{10 \text{ Gbps}}{5 \text{ km}} = 2 \text{ Gbps/km} \).
+The effective data transfer rate would be $\frac{10 \text{ Gbps}}{5 \text{ km}} = 2 \text{ Gbps/km}$.
 
 ### Use of the Units
 

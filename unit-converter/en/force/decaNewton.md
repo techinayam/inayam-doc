@@ -12,11 +12,15 @@ The concept of force has evolved significantly over the centuries. The newton wa
 ### Example Calculation
 To illustrate the use of the decaNewton, consider an object with a mass of 5 kg. To calculate the force exerted on this object when it accelerates at 2 m/s², you would use the formula:
 
-\[ \text{Force (F)} = \text{mass (m)} \times \text{acceleration (a)} \]
+$$
+\text{Force (F)} = \text{mass (m)} \times \text{acceleration (a)}
+$$
 
 Substituting the values:
 
-\[ F = 5 \, \text{kg} \times 2 \, \text{m/s}² = 10 \, \text{N} \]
+$$
+F = 5 \, \text{kg} \times 2 \, \text{m/s}² = 10 \, \text{N}
+$$
 
 Since 10 N is equivalent to 1 daN, the force exerted is 1 decaNewton.
 

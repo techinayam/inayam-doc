@@ -11,9 +11,9 @@ The concept of measuring energy in terms of power and time has evolved over the 
 
 ### Example Calculation
 To illustrate how to convert megawatt-hours to kilowatt-hours (kWh), consider a power plant that generates 5 MWh of electricity in one hour. To convert this to kilowatt-hours, multiply by 1,000 (since 1 MWh = 1,000 kWh):
-\[ 
-5 \, \text{MWh} \times 1,000 = 5,000 \, \text{kWh} 
-\]
+$$
+5 \, \text{MWh} \times 1{,}000 = 5{,}000 \, \text{kWh}
+$$
 
 ### Use of the Units
 Megawatt-hours are essential in various sectors, including:

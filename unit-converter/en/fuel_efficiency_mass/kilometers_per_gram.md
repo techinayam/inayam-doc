@@ -12,7 +12,9 @@ The concept of measuring fuel efficiency has evolved significantly over the year
 ### Example Calculation
 To illustrate how to use the kilometers per gram metric, consider a vehicle that travels 300 kilometers while consuming 15 grams of fuel. The calculation for fuel efficiency would be:
 
-\[ \text{Fuel Efficiency (km/g)} = \frac{\text{Distance Traveled (km)}}{\text{Fuel Consumed (g)}} = \frac{300 \text{ km}}{15 \text{ g}} = 20 \text{ km/g} \]
+$$
+\text{Fuel Efficiency (km/g)} = \frac{\text{Distance Traveled (km)}}{\text{Fuel Consumed (g)}} = \frac{300 \text{ km}}{15 \text{ g}} = 20 \text{ km/g}
+$$
 
 This means the vehicle travels 20 kilometers for every gram of fuel consumed.
 

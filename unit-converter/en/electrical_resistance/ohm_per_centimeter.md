@@ -11,9 +11,9 @@ The concept of electrical resistance dates back to the early 19th century, with 
 
 ### Example Calculation
 To illustrate the use of ohm per centimeter, consider a wire that has a resistance of 5 Ω over a length of 2 cm. To find the resistance per centimeter, you would divide the total resistance by the length:
-\[ 
-\text{Resistance per cm} = \frac{5 \, \Omega}{2 \, \text{cm}} = 2.5 \, \Omega/\text{cm} 
-\]
+$$
+\text{Resistance per cm} = \frac{5 \, \Omega}{2 \, \text{cm}} = 2.5 \, \Omega/\text{cm}
+$$
 This calculation helps engineers and technicians evaluate the performance of materials in specific applications.
 
 ### Use of the Units

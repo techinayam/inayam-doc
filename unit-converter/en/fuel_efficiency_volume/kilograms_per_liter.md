@@ -12,13 +12,13 @@ The concept of density has been studied for centuries, dating back to ancient ci
 ### Example Calculation
 To illustrate the use of kg/L, consider a liquid with a density of 1.2 kg/L. If you have a volume of 5 liters, the mass can be calculated as follows:
 
-\[ 
-\text{Mass} = \text{Density} \times \text{Volume} 
-\]
+$$
+\text{Mass} = \text{Density} \times \text{Volume}
+$$
 
-\[ 
-\text{Mass} = 1.2 \, \text{kg/L} \times 5 \, \text{L} = 6 \, \text{kg} 
-\]
+$$
+\text{Mass} = 1.2 \, \text{kg/L} \times 5 \, \text{L} = 6 \, \text{kg}
+$$
 
 ### Use of the Units
 Kilograms per liter is commonly used in various industries, including:

@@ -11,9 +11,13 @@ The term "quad" emerged in the late 20th century as the demand for energy measur
 
 ### Example Calculation
 To convert energy from BTUs to quads, you can use the following formula:
-\[ \text{Energy in quads} = \frac{\text{Energy in BTUs}}{1,000,000,000,000,000} \]
+$$
+\text{Energy in quads} = \frac{\text{Energy in BTUs}}{1{,}000{,}000{,}000{,}000{,}000}
+$$
 For example, if you have 2 trillion BTUs:
-\[ \text{Energy in quads} = \frac{2,000,000,000,000}{1,000,000,000,000,000} = 0.002 \text{ quads} \]
+$$
+\text{Energy in quads} = \frac{2{,}000{,}000{,}000{,}000}{1{,}000{,}000{,}000{,}000{,}000} = 0.002 \text{ quads}
+$$
 
 ### Use of the Units
 The quad is particularly useful for energy analysts, policymakers, and researchers who need to assess energy consumption and production on a large scale. It is often used in reports and studies related to energy efficiency, renewable energy sources, and national energy policies.

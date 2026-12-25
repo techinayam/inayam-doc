@@ -20,7 +20,9 @@ To illustrate the use of the concentration (mass) tool, consider the following e
 
 If you have a solution containing 5 kg of salt dissolved in 2 m³ of water, the mass concentration can be calculated as follows:
 
-\[ \text{Concentration (kg/m³)} = \frac{\text{Mass of solute (kg)}}{\text{Volume of solution (m³)}} = \frac{5 \text{ kg}}{2 \text{ m³}} = 2.5 \text{ kg/m³} \]
+$$
+\text{Concentration (kg/m³)} = \frac{\text{Mass of solute (kg)}}{\text{Volume of solution (m³)}} = \frac{5 \text{ kg}}{2 \text{ m³}} = 2.5 \text{ kg/m³}
+$$
 
 ### Use of the Units
 

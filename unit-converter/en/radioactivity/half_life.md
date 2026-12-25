@@ -12,16 +12,20 @@ The concept of half-life was first introduced in the early 20th century as scien
 ### Example Calculation
 To calculate the remaining quantity of a radioactive substance after a certain number of half-lives, you can use the formula:
 
-\[ N = N_0 \times \left(\frac{1}{2}\right)^n \]
+$$
+N = N_0 \times \left(\frac{1}{2}\right)^n
+$$
 
 Where:
-- \( N \) = remaining quantity
-- \( N_0 \) = initial quantity
-- \( n \) = number of half-lives elapsed
+- $N$ = remaining quantity
+- $N_0$ = initial quantity
+- $n$ = number of half-lives elapsed
 
 For example, if you start with 100 grams of a radioactive isotope with a half-life of 3 years, after 6 years (which is 2 half-lives), the remaining quantity would be:
 
-\[ N = 100 \times \left(\frac{1}{2}\right)^2 = 100 \times \frac{1}{4} = 25 \text{ grams} \]
+$$
+N = 100 \times \left(\frac{1}{2}\right)^2 = 100 \times \frac{1}{4} = 25 \text{ grams}
+$$
 
 ### Use of the Units
 The half-life is widely used in various applications, including:
@@ -47,7 +51,7 @@ To use the Half-Life tool effectively, follow these steps:
    - The half-life of Carbon-14 is approximately 5,730 years.
 
 2. **How do I calculate the remaining quantity after multiple half-lives?**
-   - Use the formula \( N = N_0 \times \left(\frac{1}{2}\right)^n \), where \( n \) is the number of half-lives.
+   - Use the formula $N = N_0 \times \left(\frac{1}{2}\right)^n$, where $n$ is the number of half-lives.
 
 3. **Can I use this tool for any radioactive isotope?**
    - Yes, you can input the half-life of any radioactive isotope to calculate its decay.

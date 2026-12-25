@@ -17,16 +17,16 @@ The **Volume & Liquid Measurement Unit Converter** is a comprehensive online too
 
 ### Key Volume Unit Converters in this Category
 Explore detailed guides and instant conversion calculators for all volume metrics:
-- [Liter (L) Converter](https://www.inayam.co/unit-converter/volume/liter) – Convert liters to US gallons, milliliters, and cups.
-- [Gallon (gal) Converter](https://www.inayam.co/unit-converter/volume/gallon) – Convert US and UK Imperial gallons to liters.
-- [Milliliter (mL) Converter](https://www.inayam.co/unit-converter/volume/milliliter) – Convert milliliters to fluid ounces and cups.
-- [Fluid Ounce (fl oz) Converter](https://www.inayam.co/unit-converter/volume/fluid_ounce) – Convert fluid ounces to milliliters and tablespoons.
-- [Cup Converter](https://www.inayam.co/unit-converter/volume/cup) – Convert US customary and metric cups to mL.
-- [Pint (pt) Converter](https://www.inayam.co/unit-converter/volume/pint) – Convert US liquid and UK Imperial pints to mL.
-- [Quart (qt) Converter](https://www.inayam.co/unit-converter/volume/quart) – Convert US quarts to liters and gallons.
-- [Tablespoon (tbsp) Converter](https://www.inayam.co/unit-converter/volume/tablespoon) – Convert tablespoons to teaspoons and mL.
-- [Teaspoon (tsp) Converter](https://www.inayam.co/unit-converter/volume/teaspoon) – Convert teaspoons to mL and tablespoons.
-- [Cubic Meter (m³) Converter](https://www.inayam.co/unit-converter/volume/cubic_meter) – Convert cubic meters to liters and gallons.
+- [Liter (L) Converter](https://www.inayam.co/unit-converter/volume/liter-to-gallon) – Convert liters to US gallons, milliliters, and cups.
+- [Gallon (gal) Converter](https://www.inayam.co/unit-converter/volume/gallon-to-liter) – Convert US and UK Imperial gallons to liters.
+- [Milliliter (mL) Converter](https://www.inayam.co/unit-converter/volume/milliliter-to-fluid_ounce) – Convert milliliters to fluid ounces and cups.
+- [Fluid Ounce (fl oz) Converter](https://www.inayam.co/unit-converter/volume/fluid_ounce-to-milliliter) – Convert fluid ounces to milliliters and tablespoons.
+- [Cup Converter](https://www.inayam.co/unit-converter/volume/cup-to-milliliter) – Convert US customary and metric cups to mL.
+- [Pint (pt) Converter](https://www.inayam.co/unit-converter/volume/pint-to-milliliter) – Convert US liquid and UK Imperial pints to mL.
+- [Quart (qt) Converter](https://www.inayam.co/unit-converter/volume/quart-to-liter) – Convert US quarts to liters and gallons.
+- [Tablespoon (tbsp) Converter](https://www.inayam.co/unit-converter/volume/tablespoon-to-teaspoon) – Convert tablespoons to teaspoons and mL.
+- [Teaspoon (tsp) Converter](https://www.inayam.co/unit-converter/volume/teaspoon-to-milliliter) – Convert teaspoons to mL and tablespoons.
+- [Cubic Meter (m³) Converter](https://www.inayam.co/unit-converter/volume/cubic_meter-to-liter) – Convert cubic meters to liters and gallons.
 
 ---
 

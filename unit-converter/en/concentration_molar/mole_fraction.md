@@ -12,16 +12,20 @@ The concept of mole fraction has evolved significantly since its introduction in
 ### Example Calculation
 To calculate the mole fraction of a component in a mixture, use the formula:
 
-\[ X_A = \frac{n_A}{n_{total}} \]
+$$
+X_A = \frac{n_A}{n_{total}}
+$$
 
 Where:
-- \( X_A \) = mole fraction of component A
-- \( n_A \) = number of moles of component A
-- \( n_{total} \) = total number of moles of all components
+- $X_A$ = mole fraction of component A
+- $n_A$ = number of moles of component A
+- $n_{total}$ = total number of moles of all components
 
 For instance, if you have a mixture containing 2 moles of substance A and 3 moles of substance B, the mole fraction of A would be:
 
-\[ X_A = \frac{2}{2 + 3} = \frac{2}{5} = 0.4 \]
+$$
+X_A = \frac{2}{2 + 3} = \frac{2}{5} = 0.4
+$$
 
 ### Use of the Units
 Mole fraction is widely used in various applications, including:

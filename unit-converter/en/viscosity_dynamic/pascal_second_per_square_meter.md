@@ -14,13 +14,13 @@ The concept of viscosity dates back to the early studies of fluid mechanics in t
 ### Example Calculation
 To illustrate the use of Pa·s/m², consider a fluid with a dynamic viscosity of 5 Pa·s. If you need to calculate the force required to move a fluid layer of 1 m² at a shear rate of 1 s⁻¹, the calculation would be:
 
-\[ 
-Force = Viscosity \times Area \times Shear Rate 
-\]
+$$
+Force = Viscosity \times Area \times Shear Rate
+$$
 
-\[ 
-Force = 5 \, \text{Pa·s} \times 1 \, \text{m²} \times 1 \, \text{s}^{-1} = 5 \, \text{N} 
-\]
+$$
+Force = 5 \, \text{Pa·s} \times 1 \, \text{m²} \times 1 \, \text{s}^{-1} = 5 \, \text{N}
+$$
 
 ### Use of the Units
 The Pa·s/m² unit is widely used in industries such as food processing, pharmaceuticals, and petrochemicals, where understanding fluid behavior is crucial for process design and quality control.

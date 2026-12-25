@@ -12,11 +12,15 @@ The concept of measuring events per minute has evolved significantly over the ye
 ### Example Calculation
 To calculate CPM, one can use the following formula:
 
-\[ \text{CPM} = \frac{\text{Total Counts}}{\text{Total Time in Minutes}} \]
+$$
+\text{CPM} = \frac{\text{Total Counts}}{\text{Total Time in Minutes}}
+$$
 
 For example, if a Geiger counter detects 300 counts in 5 minutes, the CPM would be:
 
-\[ \text{CPM} = \frac{300 \text{ counts}}{5 \text{ minutes}} = 60 \text{ cpm} \]
+$$
+\text{CPM} = \frac{300 \text{ counts}}{5 \text{ minutes}} = 60 \text{ cpm}
+$$
 
 ### Use of the Units
 CPM is used in various applications, including:

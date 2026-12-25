@@ -11,9 +11,9 @@ The concept of electrical resistance dates back to Georg Simon Ohm, who formulat
 
 ### Example Calculation
 To illustrate the use of the gigaohm, consider a scenario where you have a resistor with a resistance of 5 GΩ. If you want to convert this value into ohms, you would multiply by 1 billion:
-\[ 
-5 \, \text{GΩ} = 5 \times 1,000,000,000 \, \text{Ω} = 5,000,000,000 \, \text{Ω} 
-\]
+$$
+5 \, \text{GΩ} = 5 \times 1{,}000{,}000{,}000 \, \text{Ω} = 5{,}000{,}000{,}000 \, \text{Ω}
+$$
 
 ### Use of the Units
 Gigaohms are commonly used in applications involving high-resistance materials, such as insulators in electrical circuits, semiconductor devices, and in testing the insulation resistance of electrical equipment. Understanding and utilizing the gigaohm unit is essential for ensuring safety and performance in electrical systems.

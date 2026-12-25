@@ -18,16 +18,16 @@ The **Length & Distance Unit Converter** is a comprehensive online measurement t
 
 ### Key Length Unit Converters in this Category
 Explore detailed guides and instant conversion calculators for all distance metrics:
-- [Meter (m) Converter](https://www.inayam.co/unit-converter/length/meter) – Convert meters to feet, inches, and yards.
-- [Kilometer (km) Converter](https://www.inayam.co/unit-converter/length/kilometer) – Convert kilometers to miles and meters.
-- [Centimeter (cm) Converter](https://www.inayam.co/unit-converter/length/centimeter) – Convert centimeters to inches and feet.
-- [Millimeter (mm) Converter](https://www.inayam.co/unit-converter/length/millimeter) – Convert millimeters to inches and fractions.
-- [Mile (mi) Converter](https://www.inayam.co/unit-converter/length/mile) – Convert statute miles to kilometers and feet.
-- [Foot (ft) Converter](https://www.inayam.co/unit-converter/length/foot) – Convert feet to meters, inches, and cm.
-- [Inch (in) Converter](https://www.inayam.co/unit-converter/length/inch) – Convert inches to centimeters and mm.
-- [Yard (yd) Converter](https://www.inayam.co/unit-converter/length/yard) – Convert yards to meters and feet.
-- [Micrometer (μm) Converter](https://www.inayam.co/unit-converter/length/micrometer) – Convert micrometers to nanometers.
-- [Nanometer (nm) Converter](https://www.inayam.co/unit-converter/length/nanometer) – Convert nanometers to Angstroms.
+- [Meter (m) Converter](https://www.inayam.co/unit-converter/length/meter-to-foot) – Convert meters to feet, inches, and yards.
+- [Kilometer (km) Converter](https://www.inayam.co/unit-converter/length/kilometer-to-mile) – Convert kilometers to miles and meters.
+- [Centimeter (cm) Converter](https://www.inayam.co/unit-converter/length/centimeter-to-inch) – Convert centimeters to inches and feet.
+- [Millimeter (mm) Converter](https://www.inayam.co/unit-converter/length/millimeter-to-inch) – Convert millimeters to inches and fractions.
+- [Mile (mi) Converter](https://www.inayam.co/unit-converter/length/mile-to-kilometer) – Convert statute miles to kilometers and feet.
+- [Foot (ft) Converter](https://www.inayam.co/unit-converter/length/foot-to-meter) – Convert feet to meters, inches, and cm.
+- [Inch (in) Converter](https://www.inayam.co/unit-converter/length/inch-to-centimeter) – Convert inches to centimeters and mm.
+- [Yard (yd) Converter](https://www.inayam.co/unit-converter/length/yard-to-meter) – Convert yards to meters and feet.
+- [Micrometer (μm) Converter](https://www.inayam.co/unit-converter/length/micrometer-to-nanometer) – Convert micrometers to nanometers.
+- [Nanometer (nm) Converter](https://www.inayam.co/unit-converter/length/nanometer-to-meter) – Convert nanometers to Angstroms.
 
 ---
 

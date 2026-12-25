@@ -12,9 +12,9 @@ The pascal was named after the French mathematician and physicist Blaise Pascal 
 ### Example Calculation
 To convert pressure from pascals to megapascals, simply divide the value in pascals by 1,000,000. For example, if you have a pressure of 5,000,000 Pa, the conversion to MPa would be:
 
-\[ 
-5,000,000 \, \text{Pa} \div 1,000,000 = 5 \, \text{MPa} 
-\]
+$$
+5{,}000{,}000 \, \text{Pa} \div 1{,}000{,}000 = 5 \, \text{MPa}
+$$
 
 ### Use of the Units
 The megapascal is commonly used in various applications, including:

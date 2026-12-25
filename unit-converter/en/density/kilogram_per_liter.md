@@ -12,7 +12,9 @@ The concept of density dates back to ancient civilizations, where it was used to
 ### Example Calculation
 To illustrate how to use the kilogram per liter unit, consider a substance with a mass of 200 kg occupying a volume of 250 liters. The density can be calculated as follows:
 
-\[ \text{Density} = \frac{\text{Mass}}{\text{Volume}} = \frac{200 \text{ kg}}{250 \text{ L}} = 0.8 \text{ kg/L} \]
+$$
+\text{Density} = \frac{\text{Mass}}{\text{Volume}} = \frac{200 \text{ kg}}{250 \text{ L}} = 0.8 \text{ kg/L}
+$$
 
 ### Use of the Units
 The kg/L unit is widely used in various industries, including food and beverage, pharmaceuticals, and materials science. It helps in determining the concentration of solutions, assessing the quality of products, and ensuring compliance with safety standards.

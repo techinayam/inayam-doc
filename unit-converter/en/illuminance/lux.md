@@ -12,9 +12,13 @@ The concept of measuring light has evolved significantly over the years. The ter
 ### Example Calculation
 To illustrate how lux is calculated, consider a scenario where a light source emits 1000 lumens over an area of 10 square meters. The illuminance in lux can be calculated as follows:
 
-\[ \text{Illuminance (lx)} = \frac{\text{Total Lumens}}{\text{Area (m}^2\text{)}} \]
+$$
+\text{Illuminance (lx)} = \frac{\text{Total Lumens}}{\text{Area (m}^2\text{)}}
+$$
 
-\[ \text{Illuminance (lx)} = \frac{1000 \text{ lumens}}{10 \text{ m}^2} = 100 \text{ lx} \]
+$$
+\text{Illuminance (lx)} = \frac{1000 \text{ lumens}}{10 \text{ m}^2} = 100 \text{ lx}
+$$
 
 This calculation shows that the area receives an illuminance of 100 lux.
 
@@ -50,7 +54,9 @@ Lux is the unit of illuminance that measures the amount of light that falls on a
 
 **2. How do I convert lux to lumens?**  
 To convert lux to lumens, multiply the lux value by the area in square meters. The formula is:  
-\[ \text{Lumens} = \text{Lux} \times \text{Area (m}^2\text{)} \]
+$$
+\text{Lumens} = \text{Lux} \times \text{Area (m}^2\text{)}
+$$
 
 **3. What is the difference between lux and foot-candle?**  
 Lux is the metric unit of illuminance, while foot-candle is the imperial unit. One foot-candle is approximately equal to 10.764 lux.

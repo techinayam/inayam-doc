@@ -12,15 +12,19 @@ The concept of angular acceleration has evolved alongside advancements in physic
 ### Example Calculation
 To illustrate the use of rad/s², consider a wheel that accelerates from 0 to 10 rad/s in 5 seconds. The angular acceleration can be calculated using the formula:
 
-\[ \text{Angular Acceleration} = \frac{\Delta \omega}{\Delta t} \]
+$$
+\text{Angular Acceleration} = \frac{\Delta \omega}{\Delta t}
+$$
 
 Where:
-- \( \Delta \omega \) = change in angular velocity (10 rad/s - 0 rad/s)
-- \( \Delta t \) = change in time (5 seconds)
+- $\Delta \omega$ = change in angular velocity (10 rad/s - 0 rad/s)
+- $\Delta t$ = change in time (5 seconds)
 
 Thus, the angular acceleration is:
 
-\[ \text{Angular Acceleration} = \frac{10 \text{ rad/s}}{5 \text{ s}} = 2 \text{ rad/s²} \]
+$$
+\text{Angular Acceleration} = \frac{10 \text{ rad/s}}{5 \text{ s}} = 2 \text{ rad/s²}
+$$
 
 ### Use of the Units
 Radian per second squared is widely used in various applications, including:

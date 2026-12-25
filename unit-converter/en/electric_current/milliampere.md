@@ -9,7 +9,7 @@ Milliamperes are used universally across microelectronics, smartphone battery ca
 
 ### Quick Milliampere Current Conversion Reference Table
 
-Search engines frequently feature electrical reference tables in search snippets:
+Use this table for quick conversions:
 
 | Milliamperes (mA) | Amperes (A) | Microamperes (μA) | Kiloamperes (kA) | Electronics Application |
 | :--- | :--- | :--- | :--- | :--- |
@@ -47,9 +47,9 @@ $$\text{Runtime} = \frac{5,000 \text{ mAh}}{250 \text{ mA}} = 20 \text{ hours}$$
 
 ### Related Electrical Unit Converters
 Convert electrical metrics across physics and engineering standards:
-- [Ampere (A) Converter](https://www.inayam.co/unit-converter/electric_current/ampere) – Convert milliamperes to amperes.
-- [Volt (V) Converter](https://www.inayam.co/unit-converter/electric_potential/volt) – Convert volts.
-- [Watt (W) Converter](https://www.inayam.co/unit-converter/power/watt) – Convert watts.
+- [Ampere (A) Converter](https://www.inayam.co/unit-converter/electric_current/ampere-to-milliampere) – Convert milliamperes to amperes.
+- [Volt (V) Converter](https://www.inayam.co/unit-converter/electric_potential/volt-to-millivolt) – Convert volts.
+- [Watt (W) Converter](https://www.inayam.co/unit-converter/power/watt-to-kilowatt) – Convert watts.
 
 ---
 

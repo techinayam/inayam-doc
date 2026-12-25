@@ -11,9 +11,9 @@ The concept of capacitance dates back to the early 19th century, with the introd
 
 ### Example Calculation
 To illustrate the use of statfarads, consider a capacitor with a capacitance of 2 statF. To convert this to farads, you would use the conversion factor:
-\[ 
-2 \, \text{statF} \times 1.11265 \times 10^{-12} \, \text{F/statF} = 2.2253 \times 10^{-12} \, \text{F} 
-\]
+$$
+2 \, \text{statF} \times 1.11265 \times 10^{-12} \, \text{F/statF} = 2.2253 \times 10^{-12} \, \text{F}
+$$
 This calculation is crucial for engineers working with both CGS and SI units.
 
 ### Use of the Units

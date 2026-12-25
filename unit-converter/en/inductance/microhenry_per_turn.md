@@ -13,9 +13,9 @@ The concept of inductance was first introduced by Michael Faraday in the 19th ce
 
 ### Example Calculation
 For instance, if you have a coil with an inductance of 200 µH and it consists of 50 turns, the inductance per turn can be calculated as follows:
-\[ 
-\text{Inductance per Turn} = \frac{\text{Total Inductance (µH)}}{\text{Number of Turns}} = \frac{200 \, \mu H}{50} = 4 \, \mu H/t 
-\]
+$$
+\text{Inductance per Turn} = \frac{\text{Total Inductance (µH)}}{\text{Number of Turns}} = \frac{200 \, \mu H}{50} = 4 \, \mu H/t
+$$
 
 ### Use of the Units
 Microhenry per Turn is particularly useful in applications involving inductors and transformers, where understanding the inductance relative to the number of turns is crucial for designing efficient circuits. This unit helps engineers optimize the performance of electrical components by allowing for precise calculations and adjustments.
@@ -40,7 +40,7 @@ To interact with the Microhenry per Turn converter tool:
    - Microhenry per turn is a unit of measurement that expresses the inductance of a coil relative to the number of turns of wire in that coil.
 
 2. **How do I convert microhenries per turn to henries?**
-   - To convert µH/t to henries, multiply the value by \(10^{-6}\) and divide by the number of turns.
+   - To convert µH/t to henries, multiply the value by $10^{-6}$ and divide by the number of turns.
 
 3. **Why is inductance important in electrical circuits?**
    - Inductance is crucial for controlling current flow and energy storage in inductors and transformers, which are fundamental components in many electronic devices.

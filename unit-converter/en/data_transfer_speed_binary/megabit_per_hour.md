@@ -16,7 +16,9 @@ To illustrate how to calculate megabits per hour, consider a scenario where a fi
 - Time Taken: 30 minutes (0.5 hours)
 
 **Calculation**: 
-\[ \text{Speed (Mb/h)} = \frac{\text{Total Data (Mb)}}{\text{Time (h)}} = \frac{600 \text{ Mb}}{0.5 \text{ h}} = 1200 \text{ Mb/h} \]
+$$
+\text{Speed (Mb/h)} = \frac{\text{Total Data (Mb)}}{\text{Time (h)}} = \frac{600 \text{ Mb}}{0.5 \text{ h}} = 1200 \text{ Mb/h}
+$$
 
 ### Use of the Units
 Megabits per hour is commonly used by internet service providers (ISPs), network engineers, and IT professionals to evaluate and compare the performance of different data transmission technologies, such as fiber optics, DSL, and wireless networks. It helps users understand the efficiency of their internet connections and make informed decisions regarding upgrades or changes.

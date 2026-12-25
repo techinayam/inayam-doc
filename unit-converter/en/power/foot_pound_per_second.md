@@ -12,9 +12,13 @@ The concept of power has been around since the early days of mechanics, but the 
 ### Example Calculation
 To illustrate how to use the foot-pound per second, consider a scenario where a motor does 100 foot-pounds of work in 5 seconds. The power output can be calculated as follows:
 
-\[ \text{Power (ft·lb/s)} = \frac{\text{Work (ft·lb)}}{\text{Time (s)}} \]
+$$
+\text{Power (ft·lb/s)} = \frac{\text{Work (ft·lb)}}{\text{Time (s)}}
+$$
 
-\[ \text{Power} = \frac{100 \text{ ft·lb}}{5 \text{ s}} = 20 \text{ ft·lb/s} \]
+$$
+\text{Power} = \frac{100 \text{ ft·lb}}{5 \text{ s}} = 20 \text{ ft·lb/s}
+$$
 
 ### Use of the Units
 The foot-pound per second is particularly useful in mechanical contexts, such as calculating the power output of engines, motors, and other machinery. It helps engineers and technicians assess the efficiency and performance of various systems.

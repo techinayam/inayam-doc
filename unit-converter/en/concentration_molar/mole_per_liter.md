@@ -12,11 +12,15 @@ The concept of molarity dates back to the early 19th century when chemists sough
 ### Example Calculation
 To calculate the concentration in mol/L, use the formula:
 
-\[ \text{Concentration (mol/L)} = \frac{\text{Number of moles of solute}}{\text{Volume of solution (L)}} \]
+$$
+\text{Concentration (mol/L)} = \frac{\text{Number of moles of solute}}{\text{Volume of solution (L)}}
+$$
 
 For example, if you dissolve 0.5 moles of sodium chloride (NaCl) in 2 liters of water, the concentration would be:
 
-\[ \text{Concentration} = \frac{0.5 \text{ moles}}{2 \text{ L}} = 0.25 \text{ mol/L} \]
+$$
+\text{Concentration} = \frac{0.5 \text{ moles}}{2 \text{ L}} = 0.25 \text{ mol/L}
+$$
 
 ### Use of the Units
 Mole per liter is essential for various applications, including:

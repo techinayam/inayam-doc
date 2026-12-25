@@ -14,8 +14,12 @@ The cubic foot has been in use since the early 19th century, evolving alongside 
 ### Example Calculation
 To illustrate the use of cubic feet per hour, consider a scenario where a pump is moving water at a rate of 150 ft³/h. If you want to know how much water is pumped in 5 hours, you would multiply the flow rate by the time:
 
-\[ \text{Total Volume} = \text{Flow Rate} \times \text{Time} \]
-\[ \text{Total Volume} = 150 \, \text{ft³/h} \times 5 \, \text{h} = 750 \, \text{ft³} \]
+$$
+\text{Total Volume} = \text{Flow Rate} \times \text{Time}
+$$
+$$
+\text{Total Volume} = 150 \, \text{ft³/h} \times 5 \, \text{h} = 750 \, \text{ft³}
+$$
 
 ### Use of the Units
 Cubic feet per hour is essential in various applications, including:

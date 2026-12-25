@@ -11,13 +11,13 @@ The concept of the speed of light has fascinated scientists for centuries. Early
 
 ### Example Calculation
 To illustrate the use of the speed of light converter, consider the following example: If you want to convert the speed of light from meters per second to kilometers per hour, you can use the conversion factor:
-\[ 
-1 \text{ m/s} = 3.6 \text{ km/h} 
-\]
+$$
+1 \text{ m/s} = 3.6 \text{ km/h}
+$$
 Thus, the speed of light in kilometers per hour is:
-\[ 
-c = 299,792,458 \text{ m/s} \times 3.6 = 1,079,252,848.8 \text{ km/h} 
-\]
+$$
+c = 299{,}792{,}458 \text{ m/s} \times 3.6 = 1{,}079{,}252{,}848.8 \text{ km/h}
+$$
 
 ### Use of the Units
 Understanding the speed of light is essential in various fields, including physics, astronomy, and telecommunications. For example, it plays a crucial role in calculations involving the distance of stars from Earth, the time it takes for light to travel from the Sun to our planet, and the speed of signals in fiber optic cables.

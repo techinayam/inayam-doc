@@ -12,9 +12,13 @@ The concept of measuring concentration dates back to the early days of chemistry
 ### Example Calculation
 To illustrate how to use the gram per liter measurement, consider a scenario where you have 5 grams of salt dissolved in 2 liters of water. The concentration in g/L can be calculated as follows:
 
-\[ \text{Concentration (g/L)} = \frac{\text{mass of solute (g)}}{\text{volume of solution (L)}} \]
+$$
+\text{Concentration (g/L)} = \frac{\text{mass of solute (g)}}{\text{volume of solution (L)}}
+$$
 
-\[ \text{Concentration} = \frac{5 \text{ g}}{2 \text{ L}} = 2.5 \text{ g/L} \]
+$$
+\text{Concentration} = \frac{5 \text{ g}}{2 \text{ L}} = 2.5 \text{ g/L}
+$$
 
 ### Use of the Units
 The g/L unit is commonly used in laboratory settings for preparing solutions, analyzing chemical reactions, and conducting experiments. It is particularly useful in calculating molarity and other concentration-related metrics.
@@ -35,19 +39,13 @@ To use the gram per liter conversion tool effectively, follow these steps:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is 100 miles to km?**
-   - 100 miles is approximately 160.93 kilometers.
+1. **How do I convert g/L to mol/L?**
+   - Divide by the molar mass in g/mol. For table salt (58.44 g/mol), 5.844 g/L is 0.1 mol/L.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000 (1 bar = 100,000 pascal).
+2. **How do I convert gram per liter to milligram per liter?**
+   - Multiply by 1,000. For example, 5 g/L = 5,000 mg/L.
 
-3. **What is the formula to calculate date differences?**
-   - The date difference can be calculated by subtracting the earlier date from the later date, resulting in the number of days between them.
-
-4. **How do I convert 1 tonne to kg?**
-   - 1 tonne is equal to 1,000 kilograms.
-
-5. **What is the relationship between milliampere and ampere?**
-   - 1 milliampere is equal to 0.001 amperes.
+3. **How do I convert gram per liter to microgram per liter?**
+   - Multiply by 1,000,000. For example, 5 g/L = 5,000,000 µg/L.
 
 By utilizing the gram per liter conversion tool, you can enhance your understanding of concentration measurements, streamline your calculations, and ensure accuracy in your scientific endeavors. For more information, visit our [Gram per Liter Conversion Tool](https://www.inayam.co/unit-converter/concentration_molar) today!

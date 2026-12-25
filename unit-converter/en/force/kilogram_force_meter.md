@@ -11,8 +11,12 @@ The concept of torque has been around since ancient times, but the formalization
 
 ### Example Calculation
 To illustrate how to use the kilogram force meter, consider a scenario where a force of 5 kg is applied at a distance of 2 meters from a pivot point. The torque can be calculated as follows:
-\[ \text{Torque (kgf·m)} = \text{Force (kg)} \times \text{Distance (m)} \]
-\[ \text{Torque} = 5 \, \text{kg} \times 2 \, \text{m} = 10 \, \text{kgf·m} \]
+$$
+\text{Torque (kgf·m)} = \text{Force (kg)} \times \text{Distance (m)}
+$$
+$$
+\text{Torque} = 5 \, \text{kg} \times 2 \, \text{m} = 10 \, \text{kgf·m}
+$$
 
 ### Use of the Units
 The kilogram force meter is widely used in mechanical engineering, automotive design, and various industrial applications. It helps engineers and designers understand the torque requirements for machinery, vehicles, and structural components, ensuring safety and efficiency.

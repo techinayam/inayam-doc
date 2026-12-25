@@ -1,7 +1,7 @@
 ## Picosecond (ps) Tool Description
 
 ### Definition
-A picosecond (ps) is a unit of time that represents one trillionth of a second, or \(10^{-12}\) seconds. This incredibly small measurement is often used in fields such as physics, telecommunications, and chemistry, where precise timing is crucial for experiments and technologies.
+A picosecond (ps) is a unit of time that represents one trillionth of a second, or $10^{-12}$ seconds. This incredibly small measurement is often used in fields such as physics, telecommunications, and chemistry, where precise timing is crucial for experiments and technologies.
 
 ### Standardization
 The picosecond is part of the International System of Units (SI) and is standardized as a metric unit of time. It is commonly used in scientific research and engineering applications where rapid events need to be measured accurately.

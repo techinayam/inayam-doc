@@ -12,11 +12,15 @@ The concept of measuring power dates back to the late 18th century when Scottish
 ### Example Calculation
 To understand how to use the foot-pound per second, consider an example where a motor exerts a torque of 10 ft·lb at a rotational speed of 100 revolutions per minute (RPM). To calculate the power output in ft·lb/s, you can use the formula:
 
-\[ \text{Power (ft·lb/s)} = \frac{\text{Torque (ft·lb)} \times \text{RPM} \times 2\pi}{60} \]
+$$
+\text{Power (ft·lb/s)} = \frac{\text{Torque (ft·lb)} \times \text{RPM} \times 2\pi}{60}
+$$
 
 In this case:
 
-\[ \text{Power} = \frac{10 \times 100 \times 2\pi}{60} \approx 104.72 \text{ ft·lb/s} \]
+$$
+\text{Power} = \frac{10 \times 100 \times 2\pi}{60} \approx 104.72 \text{ ft·lb/s}
+$$
 
 ### Use of the Units
 The foot-pound per second is widely used in various fields, including mechanical engineering, automotive engineering, and physics. It helps engineers and technicians assess the performance of engines, motors, and other machinery by providing a clear understanding of power output.

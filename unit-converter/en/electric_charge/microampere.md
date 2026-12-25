@@ -11,10 +11,14 @@ The concept of measuring electric current dates back to the early 19th century w
 
 ### Example Calculation
 To convert microamperes to amperes, you can use the following formula:
-\[ \text{Amperes} = \text{Microamperes} \times 10^{-6} \]
+$$
+\text{Amperes} = \text{Microamperes} \times 10^{-6}
+$$
 
 For example, if you have a current of 500 µA, the conversion to amperes would be:
-\[ 500 \, \text{µA} \times 10^{-6} = 0.0005 \, \text{A} \]
+$$
+500 \, \text{µA} \times 10^{-6} = 0.0005 \, \text{A}
+$$
 
 ### Use of the Units
 Microamperes are particularly useful in applications where precision is essential, such as in medical devices (e.g., pacemakers), low-power electronics, and environmental sensors. By using the microampere unit, engineers can ensure that their designs operate efficiently without drawing excessive power.

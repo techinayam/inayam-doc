@@ -18,9 +18,9 @@ The **Pressure Unit Converter** is an essential engineering tool that provides h
 
 ### Key Pressure Converters in this Category
 Explore detailed guides and instant conversion calculators for all pressure metrics:
-- [Bar Converter](https://www.inayam.co/unit-converter/pressure/bar) – Convert bar to PSI, pascals, and atmospheres.
-- [Pascal (Pa) Converter](https://www.inayam.co/unit-converter/pressure/pascal) – Convert pascals to kilopascals, MPa, and PSI.
-- [Pound per Square Inch (PSI) Converter](https://www.inayam.co/unit-converter/pressure/psi) – Convert PSI to bar and kilopascals.
+- [Bar Converter](https://www.inayam.co/unit-converter/pressure/bar-to-pound_per_square_inch) – Convert bar to PSI, pascals, and atmospheres.
+- [Pascal (Pa) Converter](https://www.inayam.co/unit-converter/pressure/pascal-to-kilopascal) – Convert pascals to kilopascals, MPa, and PSI.
+- [Pound per Square Inch (PSI) Converter](https://www.inayam.co/unit-converter/pressure/pound_per_square_inch-to-bar) – Convert PSI to bar and kilopascals.
 
 ---
 

@@ -12,9 +12,9 @@ The concept of electric current was first introduced in the 19th century, with A
 ### Example Calculation
 To illustrate the use of milliampere, consider a simple circuit where a device operates at 20 mA. If you want to convert this to amperes, you would divide by 1,000:
 
-\[ 
-20 \, \text{mA} = \frac{20}{1000} = 0.02 \, \text{A} 
-\]
+$$
+20 \, \text{mA} = \frac{20}{1000} = 0.02 \, \text{A}
+$$
 
 This conversion is essential for understanding the overall current flow in a circuit and ensuring that components are rated appropriately.
 

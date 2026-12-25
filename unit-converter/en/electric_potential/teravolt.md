@@ -11,9 +11,9 @@ The concept of electric potential emerged in the late 18th century, with pioneer
 
 ### Example Calculation
 To convert teravolts to volts, simply multiply by 1 trillion (10^12). For instance, if you have 2 teravolts:
-\[ 
-2 \, \text{TV} = 2 \times 10^{12} \, \text{V} = 2,000,000,000,000 \, \text{V} 
-\]
+$$
+2 \, \text{TV} = 2 \times 10^{12} \, \text{V} = 2{,}000{,}000{,}000{,}000 \, \text{V}
+$$
 
 ### Use of the Units
 Teravolts are primarily utilized in specialized fields such as high-energy physics, electrical engineering, and telecommunications. They are essential for describing the electric potential in large-scale systems, such as particle accelerators or high-voltage transmission lines, where conventional units may not suffice.

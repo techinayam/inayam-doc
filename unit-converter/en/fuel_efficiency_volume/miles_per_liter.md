@@ -18,9 +18,9 @@ The concept of measuring fuel efficiency has evolved significantly over the year
 
 To illustrate how to use the miles per liter converter, consider a vehicle that can travel 300 miles on 10 liters of fuel. To find the fuel efficiency in miles per liter, divide the distance by the fuel consumed:
 
-\[ 
-\text{Fuel Efficiency} = \frac{300 \text{ miles}}{10 \text{ liters}} = 30 \text{ mi/L} 
-\]
+$$
+\text{Fuel Efficiency} = \frac{300 \text{ miles}}{10 \text{ liters}} = 30 \text{ mi/L}
+$$
 
 ### Use of the Units
 

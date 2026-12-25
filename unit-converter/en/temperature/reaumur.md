@@ -11,9 +11,13 @@ The Reaumur scale was developed in the early 18th century by René Antoine Ferch
 
 ### Example Calculation
 To convert a temperature from Celsius to Reaumur, you can use the formula:
-\[ °Re = °C \times \frac{4}{5} \]
+$$
+°Re = °C \times \frac{4}{5}
+$$
 For instance, if the temperature is 25°C:
-\[ °Re = 25 \times \frac{4}{5} = 20°Re \]
+$$
+°Re = 25 \times \frac{4}{5} = 20°Re
+$$
 
 ### Use of the Units
 While the Reaumur scale is not commonly used today, it can still be found in some industrial applications, particularly in the food industry for measuring fermentation temperatures. Understanding how to convert between Reaumur and other temperature scales can be beneficial for professionals in these fields.

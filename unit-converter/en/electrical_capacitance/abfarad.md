@@ -12,16 +12,20 @@ The concept of capacitance has evolved significantly since the early days of ele
 ### Example Calculation
 To illustrate the use of the abfarad, consider a capacitor with a capacitance of 5 abF. If it stores a charge of 5 coulombs, the potential difference across the capacitor can be calculated using the formula:
 
-\[ V = \frac{Q}{C} \]
+$$
+V = \frac{Q}{C}
+$$
 
 Where:
-- \( V \) is the voltage (in abvolts)
-- \( Q \) is the charge (in coulombs)
-- \( C \) is the capacitance (in abfarads)
+- $V$ is the voltage (in abvolts)
+- $Q$ is the charge (in coulombs)
+- $C$ is the capacitance (in abfarads)
 
 Substituting the values:
 
-\[ V = \frac{5 \, \text{C}}{5 \, \text{abF}} = 1 \, \text{abvolt} \]
+$$
+V = \frac{5 \, \text{C}}{5 \, \text{abF}} = 1 \, \text{abvolt}
+$$
 
 ### Use of the Units
 The abfarad is primarily used in theoretical physics and certain engineering applications where the CGS system is still relevant. However, most practical applications today utilize the farad due to its alignment with the SI system.
@@ -47,7 +51,7 @@ To interact with the abfarad conversion tool on our website, follow these simple
    - The abfarad is a unit of electrical capacitance in the CGS system, representing the ability to store electric charge.
 
 2. **How do I convert abfarads to farads?**
-   - To convert abfarads to farads, multiply the value in abfarads by \(10^{-9}\).
+   - To convert abfarads to farads, multiply the value in abfarads by $10^{-9}$.
 
 3. **What is the relationship between abfarads and coulombs?**
    - One abfarad allows one coulomb of charge to produce a potential difference of one abvolt.

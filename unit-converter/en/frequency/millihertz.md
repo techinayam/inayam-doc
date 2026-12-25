@@ -11,9 +11,9 @@ The concept of frequency dates back to the early 19th century, with the term "he
 
 ### Example Calculation
 To convert 5 Hz to millihertz, you would multiply by 1,000:
-\[ 
-5 \, \text{Hz} \times 1,000 = 5,000 \, \text{mHz} 
-\]
+$$
+5 \, \text{Hz} \times 1{,}000 = 5{,}000 \, \text{mHz}
+$$
 
 ### Use of the Units
 Millihertz is particularly useful in applications where low-frequency measurements are crucial. For instance, it is often used in monitoring heart rates, analyzing seismic activity, and measuring the frequency of low-frequency sound waves.

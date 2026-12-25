@@ -12,15 +12,19 @@ The concept of angular acceleration has evolved significantly since the early st
 ### Example Calculation
 To illustrate the use of angular acceleration, consider a scenario where a wheel rotates from rest to a speed of 180° in 4 seconds. The angular acceleration can be calculated using the formula:
 
-\[ \text{Angular Acceleration} = \frac{\Delta \text{Angular Velocity}}{\Delta \text{Time}} \]
+$$
+\text{Angular Acceleration} = \frac{\Delta \text{Angular Velocity}}{\Delta \text{Time}}
+$$
 
 Where:
-- \(\Delta \text{Angular Velocity} = 180° - 0° = 180°\)
-- \(\Delta \text{Time} = 4 \text{ seconds}\)
+- $\Delta \text{Angular Velocity} = 180° - 0° = 180°$
+- $\Delta \text{Time} = 4 \text{ seconds}$
 
 Thus, the angular acceleration is:
 
-\[ \text{Angular Acceleration} = \frac{180°}{4 \text{ s}} = 45°/s² \]
+$$
+\text{Angular Acceleration} = \frac{180°}{4 \text{ s}} = 45°/s²
+$$
 
 ### Use of the Units
 The degree per second squared is widely used in various applications, including:
@@ -46,7 +50,7 @@ To utilize the Angular Acceleration Tool effectively, follow these steps:
    Angular acceleration measures how quickly an object's angular velocity changes, expressed in degrees per second squared.
 
 2. **How do I convert angular acceleration from radians to degrees?**
-   To convert from radians per second squared to degrees per second squared, multiply by \( \frac{180}{\pi} \).
+   To convert from radians per second squared to degrees per second squared, multiply by $\frac{180}{\pi}$.
 
 3. **What is the significance of angular acceleration in engineering?**
    Angular acceleration is crucial for designing systems that involve rotational motion, such as engines, gears, and robotic systems.

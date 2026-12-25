@@ -11,8 +11,12 @@ The concept of torque has been studied since the early days of physics, with the
 
 ### Example Calculation
 To illustrate the use of the dyne meter, consider a scenario where a force of 10 dynes is applied at the end of a lever arm measuring 5 centimeters. The torque (T) can be calculated using the formula:
-\[ T = \text{Force} \times \text{Distance} \]
-\[ T = 10 \, \text{dynes} \times 5 \, \text{cm} = 50 \, \text{dyn·m} \]
+$$
+T = \text{Force} \times \text{Distance}
+$$
+$$
+T = 10 \, \text{dynes} \times 5 \, \text{cm} = 50 \, \text{dyn·m}
+$$
 This example highlights how the dyne meter quantifies the rotational force applied in a given scenario.
 
 ### Use of the Units

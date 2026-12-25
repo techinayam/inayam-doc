@@ -18,9 +18,9 @@ The grain has a rich history dating back to ancient civilizations, where it was 
 
 To illustrate the use of the grain per second unit, consider a scenario where a grain processing facility needs to determine the flow rate of grains being processed. If 500 grains are processed in 10 seconds, the calculation would be:
 
-\[ 
-\text{Flow Rate} = \frac{500 \text{ grains}}{10 \text{ seconds}} = 50 \text{ gr/s} 
-\]
+$$
+\text{Flow Rate} = \frac{500 \text{ grains}}{10 \text{ seconds}} = 50 \text{ gr/s}
+$$
 
 ### Use of the Units
 

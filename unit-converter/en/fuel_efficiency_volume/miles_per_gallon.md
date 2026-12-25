@@ -18,11 +18,15 @@ The concept of measuring fuel efficiency dates back to the early 20th century, w
 
 To illustrate how to calculate MPG, consider a vehicle that travels 300 miles on 10 gallons of fuel. The MPG can be calculated using the formula:
 
-\[ \text{MPG} = \frac{\text{Distance (miles)}}{\text{Fuel (gallons)}} \]
+$$
+\text{MPG} = \frac{\text{Distance (miles)}}{\text{Fuel (gallons)}}
+$$
 
 Using the example:
 
-\[ \text{MPG} = \frac{300 \text{ miles}}{10 \text{ gallons}} = 30 \text{ MPG} \]
+$$
+\text{MPG} = \frac{300 \text{ miles}}{10 \text{ gallons}} = 30 \text{ MPG}
+$$
 
 ### Use of the Units
 

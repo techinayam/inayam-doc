@@ -12,16 +12,20 @@ The concept of electrical conductance has evolved significantly since the early 
 ### Example Calculation
 To illustrate the use of Siemens per meter, consider a copper wire with a conductance of 5 S/m. If a voltage of 10 V is applied across this wire, the current flowing through it can be calculated using Ohm's Law:
 
-\[ I = V \times G \]
+$$
+I = V \times G
+$$
 
 Where:
-- \( I \) = Current (A)
-- \( V \) = Voltage (V)
-- \( G \) = Conductance (S)
+- $I$ = Current (A)
+- $V$ = Voltage (V)
+- $G$ = Conductance (S)
 
 In this case:
 
-\[ I = 10 V \times 5 S/m = 50 A \]
+$$
+I = 10 V \times 5 S/m = 50 A
+$$
 
 This example highlights how the S/m unit is essential for calculating current in electrical circuits.
 

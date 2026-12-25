@@ -9,7 +9,7 @@ One $\text{m/s}^2$ represents an increase in velocity of 1 meter per second ever
 
 ### Quick Acceleration Conversion Reference Table
 
-Search engines frequently feature acceleration reference tables in search snippets:
+Use this table for quick conversions:
 
 | Acceleration (m/s²) | Standard Gravity ($g$) | Feet per Square Second (ft/s²) | Kilometers per Hour per Second (km/h/s) | Physical Benchmark / Context |
 | :--- | :--- | :--- | :--- | :--- |
@@ -48,9 +48,9 @@ The International Board of Legal Metrology defines standard acceleration of free
 
 ### Related Acceleration & Motion Converters
 Convert motion and velocity metrics across international standards:
-- [Meter per Second (m/s) Converter](https://www.inayam.co/unit-converter/speed_velocity/meter_per_second) – Convert velocity metrics.
-- [Kilometer per Hour (km/h) Converter](https://www.inayam.co/unit-converter/speed_velocity/kilometer_per_hour) – Convert vehicle speed.
-- [Newton (N) Converter](https://www.inayam.co/unit-converter/force/newton) – Convert force metrics ($F = m \times a$).
+- [Meter per Second (m/s) Converter](https://www.inayam.co/unit-converter/speed_velocity/meter_per_second-to-kilometer_per_hour) – Convert velocity metrics.
+- [Kilometer per Hour (km/h) Converter](https://www.inayam.co/unit-converter/speed_velocity/kilometer_per_hour-to-mile_per_hour) – Convert vehicle speed.
+- [Newton (N) Converter](https://www.inayam.co/unit-converter/force/newton-to-kilonewton) – Convert force metrics ($F = m \times a$).
 
 ---
 

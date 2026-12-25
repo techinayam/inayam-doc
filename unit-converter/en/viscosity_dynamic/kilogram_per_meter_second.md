@@ -18,7 +18,9 @@ The concept of viscosity dates back to the 17th century when scientists began to
 
 To illustrate how to use the dynamic viscosity calculator, consider a fluid with a shear stress of 10 N/m² and a shear rate of 5 s⁻¹. The dynamic viscosity can be calculated as follows:
 
-\[ \text{Dynamic Viscosity} = \frac{\text{Shear Stress}}{\text{Shear Rate}} = \frac{10 \, \text{N/m²}}{5 \, \text{s⁻¹}} = 2 \, \text{kg/(m·s)} \]
+$$
+\text{Dynamic Viscosity} = \frac{\text{Shear Stress}}{\text{Shear Rate}} = \frac{10 \, \text{N/m²}}{5 \, \text{s⁻¹}} = 2 \, \text{kg/(m·s)}
+$$
 
 ### 5. Use of the Units
 

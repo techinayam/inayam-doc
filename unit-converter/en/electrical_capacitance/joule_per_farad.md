@@ -18,20 +18,20 @@ The concept of capacitance dates back to the early 18th century, with the invent
 
 To illustrate the use of Joules per Farad, consider a capacitor with a capacitance of 10 microfarads (µF) charged to a voltage of 5 volts. The energy stored in the capacitor can be calculated using the formula:
 
-\[ 
-E = \frac{1}{2} C V^2 
-\]
+$$
+E = \frac{1}{2} C V^2
+$$
 
 Where:
-- \( E \) is the energy in Joules,
-- \( C \) is the capacitance in Farads,
-- \( V \) is the voltage in volts.
+- $E$ is the energy in Joules,
+- $C$ is the capacitance in Farads,
+- $V$ is the voltage in volts.
 
 For this example:
 
-\[ 
-E = \frac{1}{2} \times 10 \times 10^{-6} \, F \times (5 \, V)^2 = 0.000125 \, J \text{ or } 125 \, \mu J 
-\]
+$$
+E = \frac{1}{2} \times 10 \times 10^{-6} \, F \times (5 \, V)^2 = 0.000125 \, J \text{ or } 125 \, \mu J
+$$
 
 ### Use of the Units
 
@@ -60,7 +60,7 @@ To interact with the **Joule per Farad** tool, follow these steps:
    - Joule per Farad is a unit of electrical capacitance that measures the energy stored in a capacitor per unit of voltage.
 
 2. **How do I convert capacitance values to Joules per Farad?**
-   - Use the formula \( E = \frac{1}{2} C V^2 \) to calculate the energy stored in Joules based on the capacitance and voltage.
+   - Use the formula $E = \frac{1}{2} C V^2$ to calculate the energy stored in Joules based on the capacitance and voltage.
 
 3. **What is the significance of knowing the energy stored in a capacitor?**
    - Understanding the energy stored helps in designing efficient circuits and selecting appropriate capacitors for specific applications.

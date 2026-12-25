@@ -12,12 +12,12 @@ The concept of measuring electric charge dates back to the early days of electri
 ### Example Calculation
 To illustrate how to use the milliampere-hour measurement, consider a smartphone battery rated at 3000 mAh. If the phone consumes 300 mA of current during usage, you can calculate the approximate usage time as follows:
 
-\[
+$$
 \text{Usage Time (hours)} = \frac{\text{Battery Capacity (mAh)}}{\text{Current Consumption (mA)}}
-\]
-\[
+$$
+$$
 \text{Usage Time} = \frac{3000 \text{ mAh}}{300 \text{ mA}} = 10 \text{ hours}
-\]
+$$
 
 ### Use of the Units
 The milliampere-hour is crucial for consumers when selecting batteries for devices such as smartphones, tablets, and laptops. Understanding mAh helps users gauge how long their devices can operate on a single charge, enabling informed decisions when purchasing or replacing batteries.

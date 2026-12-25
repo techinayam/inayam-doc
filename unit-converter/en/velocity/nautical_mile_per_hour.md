@@ -11,10 +11,14 @@ The concept of the nautical mile has its roots in ancient navigation, where sail
 
 ### Example Calculation
 To convert speed from kilometers per hour (km/h) to nautical miles per hour (nmi/h), you can use the following formula:
-\[ \text{Speed (nmi/h)} = \text{Speed (km/h)} \times 0.539957 \]
+$$
+\text{Speed (nmi/h)} = \text{Speed (km/h)} \times 0.539957
+$$
 
 For example, if a vessel is traveling at a speed of 20 km/h:
-\[ 20 \text{ km/h} \times 0.539957 = 10.799 \text{ nmi/h} \]
+$$
+20 \text{ km/h} \times 0.539957 = 10.799 \text{ nmi/h}
+$$
 
 ### Use of the Units
 The nautical mile per hour is predominantly used in maritime and aviation industries. It allows for precise navigation and communication between vessels and air traffic control, ensuring that distances and speeds are understood universally.

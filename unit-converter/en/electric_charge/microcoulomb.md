@@ -11,9 +11,9 @@ The concept of electric charge has evolved significantly since its inception. Th
 
 ### Example Calculation
 To convert microcoulombs to coulombs, simply multiply the number of microcoulombs by 1 x 10^-6. For example, if you have 500 µC:
-\[ 
-500 \, \text{µC} \times 1 \times 10^{-6} = 0.0005 \, \text{C} 
-\]
+$$
+500 \, \text{µC} \times 1 \times 10^{-6} = 0.0005 \, \text{C}
+$$
 
 ### Use of the Units
 Microcoulombs are frequently used in applications such as capacitors, batteries, and electronic circuits. They help in quantifying the charge stored or transferred in these devices, making them essential for engineers and scientists working in the field of electronics.

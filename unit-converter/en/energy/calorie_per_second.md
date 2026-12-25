@@ -12,9 +12,9 @@ The concept of the calorie dates back to the 19th century, with the term being c
 ### Example Calculation
 To illustrate the use of the calorie per second, consider an individual who burns 300 calories during a 30-minute workout. To find the rate of energy expenditure in cal/s, divide the total calories burned by the total time in seconds:
 
-\[ 
-\text{Energy expenditure} = \frac{300 \text{ cal}}{30 \text{ min} \times 60 \text{ s/min}} = \frac{300}{1800} = 0.167 \text{ cal/s} 
-\]
+$$
+\text{Energy expenditure} = \frac{300 \text{ cal}}{30 \text{ min} \times 60 \text{ s/min}} = \frac{300}{1800} = 0.167 \text{ cal/s}
+$$
 
 ### Use of the Units
 The calorie per second is widely used in various applications, including:

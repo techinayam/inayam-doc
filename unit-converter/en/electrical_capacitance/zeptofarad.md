@@ -12,9 +12,9 @@ The concept of capacitance has evolved over centuries, with early experiments da
 ### Example Calculation
 To illustrate the use of zeptofarads, consider a capacitor with a capacitance of 50 zF. If you want to convert this value to farads, the calculation would be as follows:
 
-\[ 
-50 \, zF = 50 \times 10^{-21} \, F = 5.0 \times 10^{-20} \, F 
-\]
+$$
+50 \, zF = 50 \times 10^{-21} \, F = 5.0 \times 10^{-20} \, F
+$$
 
 This conversion highlights how small capacitance values can be effectively expressed in zeptofarads.
 

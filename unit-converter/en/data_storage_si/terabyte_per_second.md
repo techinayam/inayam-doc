@@ -12,7 +12,9 @@ The concept of data transfer rates has evolved significantly since the inception
 ### Example Calculation
 To illustrate the use of the TBps metric, consider a scenario where a data center needs to transfer 5 terabytes of data. If the transfer rate is 2 TBps, the time taken for the transfer can be calculated as follows:
 
-\[ \text{Time} = \frac{\text{Data Size}}{\text{Transfer Rate}} = \frac{5 \text{ TB}}{2 \text{ TBps}} = 2.5 \text{ seconds} \]
+$$
+\text{Time} = \frac{\text{Data Size}}{\text{Transfer Rate}} = \frac{5 \text{ TB}}{2 \text{ TBps}} = 2.5 \text{ seconds}
+$$
 
 ### Use of the Units
 The TBps unit is commonly used in various applications, including:

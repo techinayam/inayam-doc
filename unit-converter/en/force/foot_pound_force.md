@@ -12,8 +12,12 @@ The concept of the foot-pound force has its roots in the early days of mechanica
 ### Example Calculation
 To illustrate the use of the foot-pound force, consider lifting a weight of 10 pounds to a height of 3 feet. The work done can be calculated as follows:
 
-\[ \text{Work} = \text{Force} \times \text{Distance} \]
-\[ \text{Work} = 10 \, \text{lbs} \times 3 \, \text{ft} = 30 \, \text{ft·lbf} \]
+$$
+\text{Work} = \text{Force} \times \text{Distance}
+$$
+$$
+\text{Work} = 10 \, \text{lbs} \times 3 \, \text{ft} = 30 \, \text{ft·lbf}
+$$
 
 ### Use of the Units
 The foot-pound force is widely used in various fields, including mechanical engineering, construction, and physics. It helps quantify energy, work, and torque, making it an essential unit for professionals in these industries.

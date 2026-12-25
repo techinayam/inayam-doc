@@ -12,7 +12,9 @@ The concept of electrical resistance dates back to the early studies of electric
 ### Example Calculation
 To illustrate the concept of electrical resistance, consider a circuit with a voltage of 12 volts and a current of 3 amperes. Using Ohm's Law (R = V/I), the resistance can be calculated as follows:
 
-\[ R = \frac{V}{I} = \frac{12 \text{ volts}}{3 \text{ amperes}} = 4 \text{ ohms} \]
+$$
+R = \frac{V}{I} = \frac{12 \text{ volts}}{3 \text{ amperes}} = 4 \text{ ohms}
+$$
 
 ### Use of the Units
 Electrical resistance can be expressed in various units, including:

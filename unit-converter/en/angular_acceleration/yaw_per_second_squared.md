@@ -14,9 +14,9 @@ To illustrate how to calculate yaw per second squared, consider an aircraft that
 
 1. Convert the angle to radians: 90° = π/2 radians.
 2. Use the formula for angular acceleration: 
-   \[
+   $$
    \text{Angular Acceleration} = \frac{\Delta \text{Angle}}{\Delta \text{Time}^2} = \frac{\frac{\pi}{2} \text{ radians}}{(3 \text{ seconds})^2} \approx 0.055 \text{ rad/s²}
-   \]
+   $$
 3. Convert to yaw/s² if necessary.
 
 ### Use of the Units

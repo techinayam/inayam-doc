@@ -11,9 +11,9 @@ The concept of a decade has been utilized for centuries, with its roots tracing 
 
 ### Example Calculation
 To convert decades into years, simply multiply the number of decades by 10. For example, if you have 3 decades, the calculation would be:
-\[ 
-3 \text{ decades} \times 10 = 30 \text{ years} 
-\]
+$$
+3 \text{ decades} \times 10 = 30 \text{ years}
+$$
 
 ### Use of the Units
 Decades are frequently used in various contexts, including:

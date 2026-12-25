@@ -11,9 +11,9 @@ The concept of electrical resistance was first introduced by Georg Simon Ohm in 
 
 ### Example Calculation
 To convert ohms to milliohms, simply multiply the resistance value in ohms by 1,000. For instance, if you have a resistance of 0.5 ohms, the equivalent in milliohms would be:
-\[ 
-0.5 \, \text{ohms} \times 1000 = 500 \, \text{mΩ} 
-\]
+$$
+0.5 \, \text{ohms} \times 1000 = 500 \, \text{mΩ}
+$$
 
 ### Use of the Units
 Milliohms are particularly useful in applications involving low resistance, such as in power cables, connectors, and circuit boards. Accurate measurements in milliohms can help in identifying issues like poor connections or excessive heat generation in electrical components.

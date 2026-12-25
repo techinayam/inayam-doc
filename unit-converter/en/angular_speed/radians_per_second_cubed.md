@@ -12,11 +12,15 @@ The concept of angular velocity and acceleration has been studied since the time
 ### Example Calculation
 To illustrate the use of radians per second cubed, consider a wheel that accelerates from 0 to 10 rad/s in 5 seconds. The angular acceleration can be calculated using the formula:
 
-\[ \text{Angular Acceleration} = \frac{\text{Change in Angular Velocity}}{\text{Time}} \]
+$$
+\text{Angular Acceleration} = \frac{\text{Change in Angular Velocity}}{\text{Time}}
+$$
 
 In this case:
 
-\[ \text{Angular Acceleration} = \frac{10 \text{ rad/s} - 0 \text{ rad/s}}{5 \text{ s}} = 2 \text{ rad/s}^2 \]
+$$
+\text{Angular Acceleration} = \frac{10 \text{ rad/s} - 0 \text{ rad/s}}{5 \text{ s}} = 2 \text{ rad/s}^2
+$$
 
 ### Use of the Units
 Radians per second cubed is commonly used in various applications, including:

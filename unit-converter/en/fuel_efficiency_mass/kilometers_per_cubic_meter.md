@@ -12,9 +12,9 @@ The metric system was developed in France during the late 18th century and has s
 ### Example Calculation
 To illustrate the use of kilometers per cubic meter, consider a scenario where a vehicle consumes 8 liters of fuel to travel 100 kilometers. To convert this to km/m³, you would first convert liters to cubic meters (1 liter = 0.001 m³). Thus, 8 liters = 0.008 m³. The calculation would be:
 
-\[ 
-\text{Fuel Efficiency} = \frac{100 \text{ km}}{0.008 \text{ m³}} = 12,500 \text{ km/m³} 
-\]
+$$
+\text{Fuel Efficiency} = \frac{100 \text{ km}}{0.008 \text{ m³}} = 12{,}500 \text{ km/m³}
+$$
 
 ### Use of the Units
 Kilometers per cubic meter is commonly used in various applications, including:

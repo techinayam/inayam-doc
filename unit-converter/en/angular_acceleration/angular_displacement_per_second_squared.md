@@ -12,19 +12,19 @@ The concept of angular displacement and acceleration has its roots in classical 
 ### Example Calculation
 To illustrate how to calculate angular displacement per second squared, consider a wheel that accelerates from rest to a speed of 10 rad/s in 5 seconds. The angular acceleration can be calculated using the formula:
 
-\[ 
-\text{Angular Acceleration} = \frac{\Delta \omega}{\Delta t} 
-\]
+$$
+\text{Angular Acceleration} = \frac{\Delta \omega}{\Delta t}
+$$
 
 Where:
-- \(\Delta \omega\) = change in angular velocity (10 rad/s - 0 rad/s = 10 rad/s)
-- \(\Delta t\) = change in time (5 s)
+- $\Delta \omega$ = change in angular velocity (10 rad/s - 0 rad/s = 10 rad/s)
+- $\Delta t$ = change in time (5 s)
 
 Thus, the angular acceleration is:
 
-\[ 
-\text{Angular Acceleration} = \frac{10 \text{ rad/s}}{5 \text{ s}} = 2 \text{ rad/s²} 
-\]
+$$
+\text{Angular Acceleration} = \frac{10 \text{ rad/s}}{5 \text{ s}} = 2 \text{ rad/s²}
+$$
 
 ### Use of the Units
 Angular displacement per second squared is widely used in mechanical engineering, robotics, and aerospace applications. It helps engineers design systems that require precise control of rotational motion, such as motors, gears, and robotic arms. Understanding this unit is essential for professionals working in fields that involve rotational dynamics.

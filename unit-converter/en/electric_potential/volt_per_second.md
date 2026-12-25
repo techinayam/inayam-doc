@@ -12,7 +12,9 @@ The concept of voltage and its measurement has evolved significantly since the e
 ### Example Calculation
 To illustrate the use of volt per second, consider a scenario where the voltage across a capacitor increases from 0 volts to 10 volts in 5 seconds. The rate of change of voltage can be calculated as follows:
 
-\[ \text{Rate of change} = \frac{\Delta V}{\Delta t} = \frac{10 \, V - 0 \, V}{5 \, s} = 2 \, V/s \]
+$$
+\text{Rate of change} = \frac{\Delta V}{\Delta t} = \frac{10 \, V - 0 \, V}{5 \, s} = 2 \, V/s
+$$
 
 This means the voltage is increasing at a rate of 2 volts per second.
 

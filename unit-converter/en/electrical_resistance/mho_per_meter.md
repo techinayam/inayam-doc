@@ -12,7 +12,9 @@ The term "mho" is derived from the word "ohm" spelled backward, reflecting its i
 ### Example Calculation
 To illustrate how to convert electrical resistance to conductivity, consider a material with a resistance of 5 ohms per meter. The conductivity in mho per meter can be calculated as follows:
 
-\[ \text{Conductivity (℧/m)} = \frac{1}{\text{Resistance (Ω/m)}} = \frac{1}{5} = 0.2 \, \text{℧/m} \]
+$$
+\text{Conductivity (℧/m)} = \frac{1}{\text{Resistance (Ω/m)}} = \frac{1}{5} = 0.2 \, \text{℧/m}
+$$
 
 ### Use of the Units
 Mho per meter is essential for engineers and scientists when analyzing materials for electrical applications. It helps in determining the suitability of materials for various electrical components, ensuring safety and efficiency in electrical systems.

@@ -11,9 +11,9 @@ The concept of measuring concentrations dates back to the early days of chemistr
 
 ### Example Calculation
 To convert a concentration from grams per liter (g/L) to milligrams per liter (mg/L), simply multiply the value by 1,000. For instance, if a solution has a concentration of 0.5 g/L, the calculation would be:
-\[ 
-0.5 \, \text{g/L} \times 1000 = 500 \, \text{mg/L} 
-\]
+$$
+0.5 \, \text{g/L} \times 1000 = 500 \, \text{mg/L}
+$$
 
 ### Use of the Units
 Milligram per liter is essential in various fields, including:

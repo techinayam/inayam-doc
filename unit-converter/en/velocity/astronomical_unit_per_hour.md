@@ -12,11 +12,15 @@ The concept of the astronomical unit dates back to ancient civilizations, but it
 ### Example Calculation
 To convert a velocity from kilometers per hour (km/h) to astronomical units per hour (AU/h), you can use the following formula:
 
-\[ \text{Velocity (AU/h)} = \frac{\text{Velocity (km/h)}}{149,597,870.7} \]
+$$
+\text{Velocity (AU/h)} = \frac{\text{Velocity (km/h)}}{149{,}597{,}870.7}
+$$
 
 For example, if a spacecraft is traveling at a speed of 300,000 km/h, the calculation would be:
 
-\[ \text{Velocity (AU/h)} = \frac{300,000}{149,597,870.7} \approx 0.00201 \text{ AU/h} \]
+$$
+\text{Velocity (AU/h)} = \frac{300{,}000}{149{,}597{,}870.7} \approx 0.00201 \text{ AU/h}
+$$
 
 ### Use of the Units
 The AU/h unit is primarily used in astrophysics to describe the velocities of spacecraft, comets, and other celestial bodies. It allows astronomers to easily compare speeds and distances in a context that is meaningful within the vastness of space.

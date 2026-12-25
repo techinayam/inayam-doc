@@ -11,13 +11,17 @@ The concept of Planck units was introduced by Max Planck in 1899 as a way to cre
 
 ### Example Calculation
 To convert a given velocity into Planck velocity, you can use the following formula:
-\[ v_{p} = \frac{v}{c} \]
+$$
+v_{p} = \frac{v}{c}
+$$
 Where:
-- \( v \) is the velocity in meters per second.
-- \( c \) is the speed of light (approximately \( 3 \times 10^8 \) m/s).
+- $v$ is the velocity in meters per second.
+- $c$ is the speed of light (approximately $3 \times 10^8$ m/s).
 
 For example, if you have a velocity of 300,000,000 m/s (the speed of light), the calculation would be:
-\[ v_{p} = \frac{300,000,000}{300,000,000} = 1 \text{ (in Planck units)} \]
+$$
+v_{p} = \frac{300{,}000{,}000}{300{,}000{,}000} = 1 \text{ (in Planck units)}
+$$
 
 ### Use of the Units
 Planck velocity is primarily used in theoretical physics to discuss phenomena at the quantum level. It helps physicists understand the limits of speed and the behavior of particles in extreme conditions, such as near black holes or during the early moments of the universe.
@@ -40,7 +44,7 @@ To use the Planck velocity tool effectively, follow these steps:
    Planck velocity is a fundamental unit of velocity in physics, representing the maximum speed at which information or matter can travel, approximately equal to the speed of light.
 
 2. **How do I convert meters per second to Planck velocity?**
-   To convert meters per second to Planck velocity, divide the velocity by the speed of light (approximately \( 3 \times 10^8 \) m/s).
+   To convert meters per second to Planck velocity, divide the velocity by the speed of light (approximately $3 \times 10^8$ m/s).
 
 3. **Why is Planck velocity important in physics?**
    Planck velocity is essential for understanding the limits of speed and the behavior of particles at quantum levels, particularly in high-energy physics and cosmology.

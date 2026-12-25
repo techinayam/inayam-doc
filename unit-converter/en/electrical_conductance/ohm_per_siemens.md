@@ -5,15 +5,19 @@ Electrical conductance is a measure of how easily electricity flows through a ma
 
 ### Standardization
 The siemens is the standard unit of electrical conductance in the International System of Units (SI). One siemens is equivalent to one ampere per volt, and it is denoted by the symbol 'S'. The relationship between resistance (measured in ohms) and conductance is given by the formula:  
-\[ G = \frac{1}{R} \]  
-where \( G \) is the conductance in siemens and \( R \) is the resistance in ohms.
+$$
+G = \frac{1}{R}
+$$
+where $G$ is the conductance in siemens and $R$ is the resistance in ohms.
 
 ### History and Evolution
 The concept of electrical conductance has evolved significantly since the early days of electricity. The term "siemens" was adopted in honor of the German engineer Ernst Werner von Siemens in the late 19th century. As electrical engineering advanced, the need for standardized units became crucial for effective communication and calculation in the field.
 
 ### Example Calculation
 To illustrate the use of ohm per siemens, consider a resistor with a resistance of 5 ohms. The conductance can be calculated as follows:  
-\[ G = \frac{1}{5 \, \text{Ω}} = 0.2 \, \text{S} \]  
+$$
+G = \frac{1}{5 \, \text{Ω}} = 0.2 \, \text{S}
+$$
 Thus, the conductance of the resistor is 0.2 siemens, or 0.2 Ω/S.
 
 ### Use of the Units
@@ -37,7 +41,7 @@ To use the Electrical Conductance tool effectively, follow these steps:
    - Ohm per Siemens is a unit that represents electrical conductance, indicating how easily electricity flows through a material.
 
 2. **How do I convert resistance to conductance?**
-   - To convert resistance (in ohms) to conductance (in siemens), use the formula \( G = \frac{1}{R} \).
+   - To convert resistance (in ohms) to conductance (in siemens), use the formula $G = \frac{1}{R}$.
 
 3. **What is the relationship between resistance and conductance?**
    - Resistance and conductance are inversely related; as resistance increases, conductance decreases, and vice versa.

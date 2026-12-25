@@ -12,11 +12,15 @@ The concept of measuring fuel efficiency has evolved significantly over the year
 ### Example Calculation
 To calculate the grams per 100 kilometers, you can use the following formula:
 
-\[ \text{g/100km} = \left( \frac{\text{Fuel Consumption (in grams)}}{\text{Distance (in kilometers)}} \right) \times 100 \]
+$$
+\text{g/100km} = \left( \frac{\text{Fuel Consumption (in grams)}}{\text{Distance (in kilometers)}} \right) \times 100
+$$
 
 For example, if a vehicle consumes 8,000 grams of fuel over a distance of 100 kilometers, the calculation would be:
 
-\[ \text{g/100km} = \left( \frac{8000 \text{ g}}{100 \text{ km}} \right) = 80 \text{ g/100km} \]
+$$
+\text{g/100km} = \left( \frac{8000 \text{ g}}{100 \text{ km}} \right) = 80 \text{ g/100km}
+$$
 
 ### Use of the Units
 The g/100km unit is crucial for consumers and manufacturers alike. It helps consumers choose vehicles that align with their environmental values and budget. For manufacturers, it serves as a benchmark for improving fuel efficiency and reducing emissions.

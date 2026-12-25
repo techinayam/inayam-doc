@@ -11,13 +11,15 @@ The concept of electric current has evolved significantly since the 19th century
 
 ### Example Calculation
 To illustrate the use of coulomb per second, consider a circuit where a current of 2 A flows for 5 seconds. The total charge (Q) can be calculated using the formula:
-\[ Q = I \times t \]
+$$
+Q = I \times t
+$$
 Where:
-- \( Q \) = Charge in coulombs
-- \( I \) = Current in amperes (2 A)
-- \( t \) = Time in seconds (5 s)
+- $Q$ = Charge in coulombs
+- $I$ = Current in amperes (2 A)
+- $t$ = Time in seconds (5 s)
 
-So, \( Q = 2 \, \text{A} \times 5 \, \text{s} = 10 \, \text{C} \).
+So, $Q = 2 \, \text{A} \times 5 \, \text{s} = 10 \, \text{C}$.
 
 ### Use of the Units
 Coulomb per second is widely used in electrical engineering, physics, and various industries where electric current is a critical parameter. Understanding this unit helps professionals design and analyze electrical systems effectively.

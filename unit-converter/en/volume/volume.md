@@ -11,13 +11,13 @@ The concept of volume measurement dates back to ancient civilizations, where peo
 
 ### Example Calculation
 To illustrate the conversion between units, consider a scenario where you have a container with a volume of 10 liters. To convert this to cubic meters, you would use the conversion factor:  
-\[ 
-1 \, \text{L} = 0.001 \, \text{m}^3 
-\]  
+$$
+1 \, \text{L} = 0.001 \, \text{m}^3
+$$
 Thus,  
-\[ 
-10 \, \text{L} \times 0.001 \, \text{m}^3/\text{L} = 0.01 \, \text{m}^3 
-\]  
+$$
+10 \, \text{L} \times 0.001 \, \text{m}^3/\text{L} = 0.01 \, \text{m}^3
+$$
 This simple calculation showcases the ease of converting between volume units using our Volume Converter tool.
 
 ### Use of the Units

@@ -9,7 +9,7 @@ In electrical systems, 1 watt is produced when a current of 1 ampere flows acros
 
 ### Quick Watt Power Conversion Reference Table
 
-Search engines frequently feature power reference tables in search snippets:
+Use this table for quick conversions:
 
 | Watts (W) | Kilowatts (kW) | Megawatts (MW) | Mechanical Horsepower (hp) | Metric Horsepower (PS) | BTU per Hour (BTU/h) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -49,9 +49,9 @@ The unit was named by the British Association for the Advancement of Science in 
 
 ### Related Power Unit Converters
 Convert power metrics across electrical and mechanical standards:
-- [Kilowatt (kW) Converter](https://www.inayam.co/unit-converter/power/kilowatt) – Convert kilowatts to watts and horsepower.
-- [Horsepower (hp) Converter](https://www.inayam.co/unit-converter/power/horsepower) – Convert mechanical horsepower to watts.
-- [Megawatt (MW) Converter](https://www.inayam.co/unit-converter/power/megawatt) – Convert megawatts to kilowatts.
+- [Kilowatt (kW) Converter](https://www.inayam.co/unit-converter/power/kilowatt-to-watt) – Convert kilowatts to watts and horsepower.
+- [Horsepower (hp) Converter](https://www.inayam.co/unit-converter/power/horsepower-to-watt) – Convert mechanical horsepower to watts.
+- [Megawatt (MW) Converter](https://www.inayam.co/unit-converter/power/megawatt-to-kilowatt) – Convert megawatts to kilowatts.
 
 ---
 

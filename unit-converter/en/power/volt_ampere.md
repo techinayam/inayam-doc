@@ -11,9 +11,13 @@ The concept of apparent power, represented by the volt-ampere, emerged as electr
 
 ### Example Calculation
 To calculate the apparent power in volt-amperes, simply multiply the voltage (V) by the current (I):
-\[ \text{VA} = V \times I \]
+$$
+\text{VA} = V \times I
+$$
 For example, if a circuit operates at 120 volts and draws 5 amperes, the apparent power would be:
-\[ \text{VA} = 120 \, V \times 5 \, A = 600 \, VA \]
+$$
+\text{VA} = 120 \, V \times 5 \, A = 600 \, VA
+$$
 
 ### Use of the Units
 Volt-amperes are crucial in various applications, including:
@@ -40,7 +44,9 @@ To interact with the volt-ampere converter tool, follow these steps:
 
 2. **How do I convert VA to watts?**
    - To convert VA to watts, you need to know the power factor (PF) of the circuit: 
-   \[ \text{W} = \text{VA} \times \text{PF} \]
+   $$
+   \text{W} = \text{VA} \times \text{PF}
+   $$
 
 3. **Can I use the volt-ampere converter for DC circuits?**
    - Yes, while volt-amperes are primarily used for AC circuits, you can use the same calculation for DC circuits since the relationship between voltage and current is the same.

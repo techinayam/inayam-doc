@@ -12,9 +12,13 @@ The concept of mass percentage has evolved over time, originating from the need 
 ### Example Calculation
 To illustrate how to calculate mass percentage, consider a solution containing 10 grams of salt dissolved in 90 grams of water. The total mass of the solution is 100 grams. The mass percentage of salt in the solution is calculated as follows:
 
-\[ \text{Mass Percentage} = \left( \frac{\text{Mass of Solute}}{\text{Total Mass of Solution}} \right) \times 100 \]
+$$
+\text{Mass Percentage} = \left( \frac{\text{Mass of Solute}}{\text{Total Mass of Solution}} \right) \times 100
+$$
 
-\[ \text{Mass Percentage} = \left( \frac{10g}{100g} \right) \times 100 = 10\% \]
+$$
+\text{Mass Percentage} = \left( \frac{10g}{100g} \right) \times 100 = 10\%
+$$
 
 ### Use of the Units
 Mass percentage is widely used in various applications, including:

@@ -11,9 +11,9 @@ The concept of measuring small distances has evolved significantly since the int
 
 ### Example Calculation
 To illustrate the use of micrometers per second, consider an object that travels 500 micrometers in 2 seconds. The velocity can be calculated as follows:
-\[ 
-\text{Velocity (µm/s)} = \frac{\text{Distance (µm)}}{\text{Time (s)}} = \frac{500 \, \text{µm}}{2 \, \text{s}} = 250 \, \text{µm/s} 
-\]
+$$
+\text{Velocity (µm/s)} = \frac{\text{Distance (µm)}}{\text{Time (s)}} = \frac{500 \, \text{µm}}{2 \, \text{s}} = 250 \, \text{µm/s}
+$$
 
 ### Use of the Units
 Micrometer per second is commonly used in laboratories, manufacturing processes, and research environments where precision is paramount. It allows scientists and engineers to quantify the speed of small-scale movements, such as the flow of fluids in microchannels or the motion of microscopic particles.

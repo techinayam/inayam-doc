@@ -11,13 +11,13 @@ The concept of electrical resistance dates back to the early 19th century, with 
 
 ### Example Calculation
 To illustrate how to convert resistance values, consider a resistor rated at 5 kΩ. If you need to express this value in ohms, the calculation is straightforward:
-\[ 
-5 \, kΩ = 5 \times 1,000 \, Ω = 5,000 \, Ω 
-\]
+$$
+5 \, kΩ = 5 \times 1{,}000 \, Ω = 5{,}000 \, Ω
+$$
 Conversely, if you have a resistance of 2,500 Ω and want to convert it to kiloohms:
-\[ 
-2,500 \, Ω = \frac{2,500}{1,000} \, kΩ = 2.5 \, kΩ 
-\]
+$$
+2{,}500 \, Ω = \frac{2{,}500}{1{,}000} \, kΩ = 2.5 \, kΩ
+$$
 
 ### Use of the Units
 Kiloohms are frequently used in various applications, including:

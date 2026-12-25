@@ -11,9 +11,9 @@ The concept of electrical conductance dates back to the early 19th century when 
 
 ### Example Calculation
 To illustrate the use of kilosiemens, consider a conductor with a conductance of 5 kS. This means that the conductor can transmit 5,000 siemens of electrical current. If you need to convert this to siemens, simply multiply by 1,000:
-\[ 
-5 \, \text{kS} = 5 \times 1,000 \, \text{S} = 5,000 \, \text{S} 
-\]
+$$
+5 \, \text{kS} = 5 \times 1{,}000 \, \text{S} = 5{,}000 \, \text{S}
+$$
 
 ### Use of the Units
 Kilosiemens is commonly used in electrical engineering, telecommunications, and other fields where understanding the flow of electricity is essential. It helps engineers and technicians assess the efficiency of electrical components and systems.

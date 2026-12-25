@@ -9,7 +9,7 @@ Kilohertz is used universally to measure human audible acoustic sound frequencie
 
 ### Quick Kilohertz Frequency Conversion Reference Table
 
-Search engines frequently feature frequency reference tables in search snippets:
+Use this table for quick conversions:
 
 | Kilohertz (kHz) | Hertz (Hz) | Megahertz (MHz) | Gigahertz (GHz) | Audio / Radio Application |
 | :--- | :--- | :--- | :--- | :--- |
@@ -44,9 +44,9 @@ In digital signal processing, the Nyquist theorem dictates that to record freque
 
 ### Related Frequency Unit Converters
 Convert frequency metrics across electronics and physics standards:
-- [Hertz (Hz) Converter](https://www.inayam.co/unit-converter/frequency/hertz) – Convert hertz to kilohertz.
-- [Megahertz (MHz) Converter](https://www.inayam.co/unit-converter/frequency/megahertz) – Convert kilohertz to megahertz.
-- [Gigahertz (GHz) Converter](https://www.inayam.co/unit-converter/frequency/gigahertz) – Convert kilohertz to gigahertz.
+- [Hertz (Hz) Converter](https://www.inayam.co/unit-converter/frequency/hertz-to-kilohertz) – Convert hertz to kilohertz.
+- [Megahertz (MHz) Converter](https://www.inayam.co/unit-converter/frequency/megahertz-to-kilohertz) – Convert kilohertz to megahertz.
+- [Gigahertz (GHz) Converter](https://www.inayam.co/unit-converter/frequency/gigahertz-to-kilohertz) – Convert kilohertz to gigahertz.
 
 ---
 

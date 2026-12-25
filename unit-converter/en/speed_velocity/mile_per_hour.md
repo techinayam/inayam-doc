@@ -9,7 +9,7 @@ It is the official unit used for highway speed limits, vehicle speedometers, tra
 
 ### Quick Mile per Hour Conversion Reference Table
 
-Search engines frequently feature speed conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Speed (mph) | Kilometers per Hour (km/h) | Meters per Second (m/s) | Feet per Second (ft/s) | Knots (kt) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -49,9 +49,9 @@ In physics and traffic safety analysis, **60 mph** equals exactly **88 feet per 
 
 ### Related Speed & Velocity Converters
 Convert speed metrics across international standards:
-- [Kilometer per Hour (km/h) Converter](https://www.inayam.co/unit-converter/speed_velocity/kilometer_per_hour) – Convert km/h to mph.
-- [Meter per Second (m/s) Converter](https://www.inayam.co/unit-converter/speed_velocity/meter_per_second) – Convert m/s to mph.
-- [Knot (kt) Converter](https://www.inayam.co/unit-converter/speed_velocity/knot) – Convert nautical knots to mph.
+- [Kilometer per Hour (km/h) Converter](https://www.inayam.co/unit-converter/speed_velocity/kilometer_per_hour-to-mile_per_hour) – Convert km/h to mph.
+- [Meter per Second (m/s) Converter](https://www.inayam.co/unit-converter/speed_velocity/meter_per_second-to-mile_per_hour) – Convert m/s to mph.
+- [Knot (kt) Converter](https://www.inayam.co/unit-converter/speed_velocity/knot-to-mile_per_hour) – Convert nautical knots to mph.
 
 ---
 

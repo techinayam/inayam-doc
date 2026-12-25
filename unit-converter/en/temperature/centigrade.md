@@ -11,10 +11,14 @@ The Celsius scale was developed in 1742 by the Swedish astronomer Anders Celsius
 
 ### Example Calculation
 To convert a temperature from Fahrenheit (°F) to Celsius (°C), you can use the formula:
-\[ °C = (°F - 32) \times \frac{5}{9} \]
+$$
+°C = (°F - 32) \times \frac{5}{9}
+$$
 
 For example, to convert 68 °F to Celsius:
-\[ °C = (68 - 32) \times \frac{5}{9} = 20 °C \]
+$$
+°C = (68 - 32) \times \frac{5}{9} = 20 °C
+$$
 
 ### Use of the Units
 Celsius is predominantly used in most countries around the world for everyday temperature measurements, including weather forecasts, cooking, and scientific research. It is essential for anyone needing to understand temperature variations in a global context.

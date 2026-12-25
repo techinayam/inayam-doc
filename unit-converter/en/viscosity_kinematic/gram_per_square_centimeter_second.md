@@ -12,11 +12,15 @@ The concept of viscosity dates back to the early studies of fluid mechanics in t
 ### Example Calculation
 To illustrate the use of kinematic viscosity in practical scenarios, consider a fluid with a dynamic viscosity of 0.89 mPa·s (millipascal-seconds) and a density of 0.8 g/cm³. The kinematic viscosity can be calculated using the formula:
 
-\[ \text{Kinematic Viscosity} = \frac{\text{Dynamic Viscosity}}{\text{Density}} \]
+$$
+\text{Kinematic Viscosity} = \frac{\text{Dynamic Viscosity}}{\text{Density}}
+$$
 
 Substituting the values:
 
-\[ \text{Kinematic Viscosity} = \frac{0.89 \, \text{mPa·s}}{0.8 \, \text{g/cm³}} = 1.1125 \, \text{g/cm²·s} \]
+$$
+\text{Kinematic Viscosity} = \frac{0.89 \, \text{mPa·s}}{0.8 \, \text{g/cm³}} = 1.1125 \, \text{g/cm²·s}
+$$
 
 ### Use of the Units
 The unit g/cm²·s is commonly used in laboratories and industries where precise measurements of fluid flow are required. Applications include the formulation of paints, lubricants, and other fluids where viscosity plays a critical role in performance.

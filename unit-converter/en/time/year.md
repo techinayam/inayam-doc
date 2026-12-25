@@ -9,7 +9,7 @@ In the modern **Gregorian calendar**, a standard calendar year contains **365 so
 
 ### Quick Year Time Conversion Reference Table
 
-Search engines frequently feature time reference tables in search snippets:
+Use this table for quick conversions:
 
 | Years (yr) | Days (d) | Hours (h) | Minutes (min) | Seconds (s) | Weeks (wk) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -49,9 +49,9 @@ An astronomical **tropical year** (from one vernal equinox to the next) is equal
 
 ### Related Time Unit Converters
 Convert temporal metrics across standard SI units:
-- [Day (d) Converter](https://www.inayam.co/unit-converter/time/day) – Convert days to years.
-- [Week (wk) Converter](https://www.inayam.co/unit-converter/time/week) – Convert weeks to years.
-- [Hour (h) Converter](https://www.inayam.co/unit-converter/time/hour) – Convert hours to years.
+- [Day (d) Converter](https://www.inayam.co/unit-converter/time/day-to-year) – Convert days to years.
+- [Week (wk) Converter](https://www.inayam.co/unit-converter/time/week-to-year) – Convert weeks to years.
+- [Hour (h) Converter](https://www.inayam.co/unit-converter/time/hour-to-year) – Convert hours to years.
 
 ---
 

@@ -11,13 +11,13 @@ The concept of measuring speed dates back to ancient civilizations, but the mile
 
 ### Example Calculation
 To convert 100 miles per hour to kilometers per hour, you can use the following formula:
-\[ 
-\text{Speed in km/h} = \text{Speed in mph} \times 1.60934 
-\]
+$$
+\text{Speed in km/h} = \text{Speed in mph} \times 1.60934
+$$
 For example:
-\[ 
-100 \text{ mph} \times 1.60934 = 160.934 \text{ km/h} 
-\]
+$$
+100 \text{ mph} \times 1.60934 = 160.934 \text{ km/h}
+$$
 
 ### Use of the Units
 Mile per hour is predominantly used in the United States for speed limits on roads and highways. It is also employed in various sports and activities, such as running and cycling, to gauge performance and speed.
@@ -40,16 +40,13 @@ To use the mile per hour converter on our website, follow these simple steps:
 1. **What is the conversion formula for miles per hour to kilometers per hour?**
    - To convert mph to km/h, multiply the speed in mph by 1.60934.
 
-2. **How do I convert 100 miles to kilometers?**
-   - You can convert 100 miles to kilometers by using the formula: 100 miles × 1.60934 = 160.934 kilometers.
-
-3. **What is the significance of using miles per hour?**
+2. **What is the significance of using miles per hour?**
    - Miles per hour is significant in regions like the US and UK for establishing speed limits and ensuring safe travel.
 
-4. **Can I convert mph to other units of speed?**
+3. **Can I convert mph to other units of speed?**
    - Yes, our tool allows you to convert mph to various speed units, including meters per second and knots.
 
-5. **Is there a way to calculate the time taken for a journey at a specific speed?**
+4. **Is there a way to calculate the time taken for a journey at a specific speed?**
    - Yes, you can calculate the time taken by dividing the distance by speed. For example, time = distance (in miles) / speed (in mph).
 
 By utilizing our mile per hour converter, you can enhance your understanding of speed measurements and make informed decisions in your travel and transportation activities. For more conversions, explore our other tools, including the date duration calculator and length converter, to further streamline your planning and calculations.

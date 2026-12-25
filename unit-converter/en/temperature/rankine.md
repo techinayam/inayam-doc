@@ -11,9 +11,9 @@ The Rankine scale was named after the Scottish engineer and physicist William Jo
 
 ### Example Calculation
 To convert a temperature from Fahrenheit to Rankine, simply add 459.67 to the Fahrenheit temperature. For example, if the temperature is 32 °F:
-\[ 
-32 °F + 459.67 = 491.67 °R 
-\]
+$$
+32 °F + 459.67 = 491.67 °R
+$$
 
 ### Use of the Units
 The Rankine scale is predominantly used in engineering disciplines, particularly in the fields of thermodynamics, heat transfer, and fluid mechanics. It is especially relevant in the design and analysis of systems that operate at high temperatures, such as engines and turbines.

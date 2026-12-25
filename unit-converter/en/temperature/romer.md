@@ -12,11 +12,15 @@ The Romer scale was introduced in 1701 by Ole Romer, who was also known for his 
 ### Example Calculation
 To convert a temperature from Celsius to Romer, you can use the following formula:
 
-\[ °Rø = (°C \times \frac{21}{40}) + 7.5 \]
+$$
+°Rø = (°C \times \frac{21}{40}) + 7.5
+$$
 
 For example, to convert 25 °C to Romer:
 
-\[ °Rø = (25 \times \frac{21}{40}) + 7.5 = 43.75 °Rø \]
+$$
+°Rø = (25 \times \frac{21}{40}) + 7.5 = 43.75 °Rø
+$$
 
 ### Use of the Units
 The Romer scale is not commonly used in everyday applications but can be beneficial in specific scientific contexts. It is particularly useful for researchers and professionals who require precise temperature measurements in their work.
@@ -42,7 +46,7 @@ To effectively use the Romer Temperature Converter Tool, follow these simple ste
    The Romer scale is a temperature measurement scale developed by Ole Romer, defined by the freezing and boiling points of water.
 
 2. **How do I convert Celsius to Romer?**
-   You can convert Celsius to Romer using the formula: \( °Rø = (°C \times \frac{21}{40}) + 7.5 \).
+   You can convert Celsius to Romer using the formula: $°Rø = (°C \times \frac{21}{40}) + 7.5$.
 
 3. **Is the Romer scale commonly used today?**
    The Romer scale is not widely used in everyday applications but is valuable in specific scientific contexts.

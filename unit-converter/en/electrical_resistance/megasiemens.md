@@ -12,14 +12,14 @@ The term "siemens" was named after the German engineer Werner von Siemens, who m
 ### Example Calculation
 To illustrate the use of megasiemens, consider a conductor with a conductance of 5 M S. This means that the conductor allows a current of 5 million amperes to flow through it when a voltage of 1 volt is applied. The calculation can be represented as follows:
 
-\[ 
-\text{Conductance (G)} = \frac{\text{Current (I)}}{\text{Voltage (V)}} 
-\]
+$$
+\text{Conductance (G)} = \frac{\text{Current (I)}}{\text{Voltage (V)}}
+$$
 
 Where:
-- \( G = 5 \, M S \)
-- \( I = 5,000,000 \, A \)
-- \( V = 1 \, V \)
+- $G = 5 \, M S$
+- $I = 5{,}000{,}000 \, A$
+- $V = 1 \, V$
 
 ### Use of the Units
 Megasiemens is widely used in various fields, including electrical engineering, power generation, and telecommunications. It helps engineers and technicians evaluate the performance of electrical components, such as transformers, capacitors, and transmission lines. By converting conductance values into megasiemens, users can easily compare and analyze different systems.

@@ -12,7 +12,9 @@ The concept of density has been studied since ancient times, but the metric syst
 ### Example Calculation
 To illustrate the use of grams per decimeter cube, consider a solution with a mass of 200 grams contained in a volume of 2 dm³. The density can be calculated as follows:
 
-\[ \text{Density} = \frac{\text{Mass}}{\text{Volume}} = \frac{200 \, \text{g}}{2 \, \text{dm}^3} = 100 \, \text{g/dm}^3 \]
+$$
+\text{Density} = \frac{\text{Mass}}{\text{Volume}} = \frac{200 \, \text{g}}{2 \, \text{dm}^3} = 100 \, \text{g/dm}^3
+$$
 
 ### Use of the Units
 Grams per decimeter cube is widely used in various applications, including:

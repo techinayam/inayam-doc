@@ -11,9 +11,9 @@ The concept of electric current dates back to the early 19th century, with the a
 
 ### Example Calculation
 To convert milliampere to ampere, simply divide the milliampere value by 1000. For instance, if you have a current of 500 mA, the conversion to amperes would be:
-\[ 
-500 \, \text{mA} = \frac{500}{1000} = 0.5 \, \text{A} 
-\]
+$$
+500 \, \text{mA} = \frac{500}{1000} = 0.5 \, \text{A}
+$$
 
 ### Use of the Units
 The milliampere is widely used in various applications, including:

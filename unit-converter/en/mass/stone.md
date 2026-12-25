@@ -44,19 +44,13 @@ For more detailed conversions, visit our [Stone Converter Tool](https://www.inay
 
 ### Frequently Asked Questions (FAQs)
 
-1. **How do I convert 100 miles to km?**
-   - To convert miles to kilometers, multiply the number of miles by 1.60934. For 100 miles, it would be 100 × 1.60934 = 160.934 km.
+1. **Where is the stone still used?**
+   - The stone is mainly used for body weight in the United Kingdom and Ireland. One stone is exactly 14 pounds.
 
-2. **What is the conversion from bar to pascal?**
-   - 1 bar is equal to 100,000 pascals. To convert bars to pascals, multiply the bar value by 100,000.
+2. **How do I convert stone to kilogram?**
+   - Multiply by 6.35029. For example, 5 st = 31.7515 kg.
 
-3. **How do I calculate the date difference using the date difference calculator?**
-   - Input the two dates in the provided fields, and the calculator will automatically compute the difference in days, months, or years.
-
-4. **What is the conversion factor for tonne to kg?**
-   - 1 tonne is equal to 1,000 kilograms. To convert tonnes to kilograms, simply multiply the tonne value by 1,000.
-
-5. **How can I convert milliampere to ampere?**
-   - To convert milliampere to ampere, divide the milliampere value by 1,000. For example, 500 mA = 500 / 1,000 = 0.5 A.
+3. **How do I convert stone to pound?**
+   - Multiply by 14. For example, 5 st = 70 lb.
 
 By utilizing the Stone Converter and following these guidelines, users can ensure accurate and efficient weight conversions, enhancing their overall experience and understanding of mass measurements.

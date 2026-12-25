@@ -12,15 +12,15 @@ The concept of force has evolved significantly since the days of classical mecha
 ### Example Calculation
 To illustrate the use of ton force, consider a scenario where you need to calculate the force exerted by a 2-ton weight. Using the standard conversion:
 
-\[ 
-\text{Force (N)} = \text{Mass (kg)} \times \text{Gravity (m/s²)} 
-\]
+$$
+\text{Force (N)} = \text{Mass (kg)} \times \text{Gravity (m/s²)}
+$$
 
 For a 2-ton weight:
 
-\[ 
-\text{Force} = 2000 \, \text{kg} \times 9.81 \, \text{m/s²} = 19620 \, \text{N} 
-\]
+$$
+\text{Force} = 2000 \, \text{kg} \times 9.81 \, \text{m/s²} = 19620 \, \text{N}
+$$
 
 This calculation demonstrates how to convert mass into force using the ton force unit.
 

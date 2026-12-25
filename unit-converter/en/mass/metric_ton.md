@@ -9,7 +9,7 @@ Metric tonnes are used globally in commercial freight shipping, industrial raw m
 
 ### Quick Metric Tonne Conversion Reference Table
 
-Search engines frequently feature mass conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Metric Tonnes (t) | Kilograms (kg) | Pounds (lbs) | US Short Tons (ST) | Imperial Long Tons (LT) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -50,9 +50,9 @@ If a freight cargo truck carries **24 metric tonnes** of gravel, convert the pay
 
 ### Related Mass Unit Converters
 Convert mass metrics across international systems:
-- [Kilogram (kg) Converter](https://www.inayam.co/unit-converter/mass/kilogram) – Convert kilograms to metric tonnes.
-- [Gram (g) Converter](https://www.inayam.co/unit-converter/mass/gram) – Convert grams to metric tonnes.
-- [Pound (lb) Converter](https://www.inayam.co/unit-converter/mass/pound) – Convert pounds to metric tonnes.
+- [Kilogram (kg) Converter](https://www.inayam.co/unit-converter/mass/kilogram-to-metric_ton) – Convert kilograms to metric tonnes.
+- [Gram (g) Converter](https://www.inayam.co/unit-converter/mass/gram-to-metric_ton) – Convert grams to metric tonnes.
+- [Pound (lb) Converter](https://www.inayam.co/unit-converter/mass/pound-to-metric_ton) – Convert pounds to metric tonnes.
 
 ---
 

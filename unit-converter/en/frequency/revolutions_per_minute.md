@@ -18,11 +18,15 @@ The concept of measuring rotational speed dates back to the early days of indust
 
 To illustrate the use of the RPM converter, consider an engine that operates at 3000 RPM. To convert this to Hertz (Hz), you would use the formula:
 
-\[ \text{Frequency (Hz)} = \frac{\text{RPM}}{60} \]
+$$
+\text{Frequency (Hz)} = \frac{\text{RPM}}{60}
+$$
 
 So, for 3000 RPM:
 
-\[ \text{Frequency (Hz)} = \frac{3000}{60} = 50 \text{ Hz} \]
+$$
+\text{Frequency (Hz)} = \frac{3000}{60} = 50 \text{ Hz}
+$$
 
 ### Use of the Units
 
@@ -51,19 +55,13 @@ To use the RPM converter tool effectively, follow these simple steps:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is 100 miles to km?**
-   - 100 miles is approximately 160.934 kilometers.
+1. **Can I convert rpm to km/h?**
+   - Only if you know the size of the wheel. Multiply the rpm by the wheel's circumference to get the distance per minute.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the bar value by 100,000 (1 bar = 100,000 pascal).
+2. **How do I convert revolutions per minute to hertz?**
+   - Divide by 60. For example, 5 rpm = 0.0833333 Hz.
 
 3. **What is the formula for converting RPM to Hz?**
    - The formula is: Frequency (Hz) = RPM / 60.
-
-4. **How do I convert tonne to kg?**
-   - To convert tonne to kg, multiply the tonne value by 1000 (1 tonne = 1000 kg).
-
-5. **What is the difference between pascal and bar?**
-   - Pascal is a smaller unit of pressure compared to bar; 1 bar is equal to 100,000 pascal.
 
 For more information and to access the RPM converter tool, visit [Inayam's RPM Converter](https://www.inayam.co/unit-converter/frequency). This tool is designed to enhance your understanding of rotational speeds and provide accurate conversions for your needs.

@@ -35,19 +35,13 @@ To use the furlong converter tool effectively, follow these simple steps:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is 100 miles to km?**
-   - 100 miles is approximately 160.934 kilometers.
+1. **Where is the furlong still used?**
+   - Mainly in horse racing in countries such as the United Kingdom and the United States. One furlong is exactly 220 yards, and 8 furlongs make one mile.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000 (1 bar = 100,000 pascals).
+2. **How do I convert furlong to meter?**
+   - Multiply by 201.168. For example, 5 fur = 1,005.84 m.
 
-3. **How many kilometers are in 100 miles?**
-   - 100 miles is equal to about 160.934 kilometers.
-
-4. **What is the relationship between tonne and kg?**
-   - 1 tonne is equal to 1,000 kilograms.
-
-5. **How can I calculate the date difference?**
-   - Use a date difference calculator to find the number of days between two dates by entering the start and end dates.
+3. **How do I convert furlong to mile?**
+   - Divide by 8. For example, 5 fur = 0.625 mi.
 
 By utilizing the furlong converter tool, you can easily navigate the complexities of length conversions while enhancing your understanding of this unique unit of measurement. Whether you're involved in horse racing or simply curious about distances, this tool is designed to meet your needs efficiently and effectively.

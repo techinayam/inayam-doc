@@ -12,9 +12,9 @@ The concept of angular acceleration has evolved significantly since the early st
 ### Example Calculation
 To illustrate the use of radians per hour squared, consider an object that accelerates from an angular velocity of 0 rad/h to 10 rad/h in 2 hours. The angular acceleration can be calculated as follows:
 
-\[
+$$
 \text{Angular Acceleration} = \frac{\Delta \text{Angular Velocity}}{\Delta \text{Time}} = \frac{10 \, \text{rad/h} - 0 \, \text{rad/h}}{2 \, \text{h}} = 5 \, \text{rad/h}^2
-\]
+$$
 
 ### Use of the Units
 Radians per hour squared is commonly used in various applications, including:

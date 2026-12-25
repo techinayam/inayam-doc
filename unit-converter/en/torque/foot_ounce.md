@@ -12,8 +12,12 @@ The concept of torque dates back to the early days of mechanics, where engineers
 ### Example Calculation
 To illustrate how to use the foot ounce in calculations, consider a scenario where a force of 16 ounces is applied at a distance of 2 feet from a pivot point. The torque can be calculated as follows:
 
-\[ \text{Torque (ft·oz)} = \text{Force (oz)} \times \text{Distance (ft)} \]
-\[ \text{Torque} = 16 \, \text{oz} \times 2 \, \text{ft} = 32 \, \text{ft·oz} \]
+$$
+\text{Torque (ft·oz)} = \text{Force (oz)} \times \text{Distance (ft)}
+$$
+$$
+\text{Torque} = 16 \, \text{oz} \times 2 \, \text{ft} = 32 \, \text{ft·oz}
+$$
 
 This calculation demonstrates how to derive torque using the foot ounce unit effectively.
 

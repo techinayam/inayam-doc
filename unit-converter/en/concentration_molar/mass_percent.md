@@ -10,7 +10,9 @@ Mass percent, often referred to as weight percent, is defined as the mass of a s
 
 In scientific contexts, mass percent is standardized to ensure consistency across various applications. The formula used is:
 
-\[ \text{Mass Percent} = \left( \frac{\text{Mass of Solute}}{\text{Mass of Solution}} \right) \times 100 \]
+$$
+\text{Mass Percent} = \left( \frac{\text{Mass of Solute}}{\text{Mass of Solution}} \right) \times 100
+$$
 
 This standardization allows for reliable comparisons and calculations in both academic and industrial settings.
 
@@ -22,7 +24,9 @@ The concept of mass percent has evolved over centuries as chemistry has advanced
 
 To illustrate how to calculate mass percent, consider a solution containing 5 grams of salt dissolved in 95 grams of water. The total mass of the solution is 100 grams.
 
-\[ \text{Mass Percent} = \left( \frac{5 \text{ g}}{100 \text{ g}} \right) \times 100 = 5\% \]
+$$
+\text{Mass Percent} = \left( \frac{5 \text{ g}}{100 \text{ g}} \right) \times 100 = 5\%
+$$
 
 This means that the solution is 5% salt by mass.
 
@@ -57,7 +61,7 @@ For more detailed calculations, visit our [Mass Percent Tool](https://www.inayam
    - Mass percent is the mass of a solute divided by the total mass of the solution, expressed as a percentage.
 
 2. **How do I calculate mass percent?**
-   - Use the formula: \[ \text{Mass Percent} = \left( \frac{\text{Mass of Solute}}{\text{Mass of Solution}} \right) \times 100 \]
+   - Use the formula: $\text{Mass Percent} = \left( \frac{\text{Mass of Solute}}{\text{Mass of Solution}} \right) \times 100$
 
 3. **What are common applications of mass percent?**
    - It is commonly used in chemical formulations, pharmaceuticals, and environmental science.

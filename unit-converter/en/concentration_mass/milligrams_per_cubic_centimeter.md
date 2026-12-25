@@ -11,9 +11,9 @@ The concept of density has been studied since ancient times, but the specific un
 
 ### Example Calculation
 To illustrate the use of mg/cm³, consider a solution containing 5 grams of salt dissolved in 1 liter of water. To convert grams to milligrams, multiply by 1000 (5 g = 5000 mg). Since 1 liter equals 1000 cubic centimeters, the concentration can be calculated as follows:
-\[ 
-\text{Concentration} = \frac{5000 \text{ mg}}{1000 \text{ cm}³} = 5 \text{ mg/cm}³ 
-\]
+$$
+\text{Concentration} = \frac{5000 \text{ mg}}{1000 \text{ cm}³} = 5 \text{ mg/cm}³
+$$
 
 ### Use of the Units
 Milligrams per cubic centimeter is widely used in various applications, including:

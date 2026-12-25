@@ -12,9 +12,9 @@ The concept of measuring radiation dose has evolved significantly since the earl
 ### Example Calculation
 To illustrate the use of nanoGray, consider a scenario where a patient receives a radiation dose of 0.005 Gy during a medical procedure. To convert this to nanoGray:
 
-\[ 
-0.005 \, \text{Gy} = 0.005 \times 1,000,000,000 \, \text{nGy} = 5,000,000 \, \text{nGy} 
-\]
+$$
+0.005 \, \text{Gy} = 0.005 \times 1{,}000{,}000{,}000 \, \text{nGy} = 5{,}000{,}000 \, \text{nGy}
+$$
 
 This conversion highlights the precision required in medical settings where even the smallest doses can have significant implications.
 

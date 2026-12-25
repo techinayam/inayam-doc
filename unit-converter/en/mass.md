@@ -17,12 +17,12 @@ The **Mass & Weight Unit Converter** is a comprehensive online measurement tool 
 
 ### Key Mass Unit Converters in this Category
 Explore detailed guides and instant conversion calculators for all mass metrics:
-- [Kilogram (kg) Converter](https://www.inayam.co/unit-converter/mass/kilogram) – Convert kilograms to pounds, grams, and ounces.
-- [Gram (g) Converter](https://www.inayam.co/unit-converter/mass/gram) – Convert grams to milligrams, ounces, and pounds.
-- [Pound (lb) Converter](https://www.inayam.co/unit-converter/mass/pound) – Convert pounds to kilograms, grams, and ounces.
-- [Ounce (oz) Converter](https://www.inayam.co/unit-converter/mass/ounce) – Convert avoirdupois ounces to grams and Troy ounces.
-- [Metric Tonne (t) Converter](https://www.inayam.co/unit-converter/mass/metric_ton) – Convert metric tonnes to kilograms, pounds, and US short tons.
-- [Milligram (mg) Converter](https://www.inayam.co/unit-converter/mass/milligram) – Convert milligrams to grams and micrograms.
+- [Kilogram (kg) Converter](https://www.inayam.co/unit-converter/mass/kilogram-to-pound) – Convert kilograms to pounds, grams, and ounces.
+- [Gram (g) Converter](https://www.inayam.co/unit-converter/mass/gram-to-milligram) – Convert grams to milligrams, ounces, and pounds.
+- [Pound (lb) Converter](https://www.inayam.co/unit-converter/mass/pound-to-kilogram) – Convert pounds to kilograms, grams, and ounces.
+- [Ounce (oz) Converter](https://www.inayam.co/unit-converter/mass/ounce-to-gram) – Convert avoirdupois ounces to grams and Troy ounces.
+- [Metric Tonne (t) Converter](https://www.inayam.co/unit-converter/mass/metric_ton-to-kilogram) – Convert metric tonnes to kilograms, pounds, and US short tons.
+- [Milligram (mg) Converter](https://www.inayam.co/unit-converter/mass/milligram-to-gram) – Convert milligrams to grams and micrograms.
 
 ---
 

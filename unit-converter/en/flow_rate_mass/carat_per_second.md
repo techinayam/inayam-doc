@@ -12,9 +12,9 @@ The carat has a rich history dating back to the use of carob seeds as a weight m
 ### Example Calculation
 To illustrate the use of the carat per second measurement, consider a scenario where a jeweler processes 10 carats of diamonds in 5 seconds. The flow rate can be calculated as follows:
 
-\[
+$$
 \text{Flow Rate (ct/s)} = \frac{\text{Total Carats}}{\text{Total Time (seconds)}} = \frac{10 \text{ ct}}{5 \text{ s}} = 2 \text{ ct/s}
-\]
+$$
 
 ### Use of the Units
 The carat per second unit is particularly useful in various contexts, including:

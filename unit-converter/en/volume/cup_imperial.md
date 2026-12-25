@@ -41,19 +41,13 @@ To interact with the Cup Imperial Converter, follow these simple steps:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is 100 miles to km?**
-   - 100 miles is approximately 160.934 kilometers.
+1. **Which cup size should I use for a recipe?**
+   - Check where the recipe comes from. The imperial cup is about 284 mL, the US cup about 237 mL, and the metric cup 250 mL.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000.
+2. **How do I convert cup (imperial) to milliliter?**
+   - Multiply by 284.131. For example, 5 imp cup = 1,420.65 mL.
 
-3. **What is the difference between tonne and kg?**
-   - One tonne is equal to 1,000 kilograms.
-
-4. **How can I calculate the date difference?**
-   - Use our date difference calculator to find the number of days between two dates.
-
-5. **What is the conversion for 1 bar to pascal?**
-   - 1 bar is equal to 100,000 pascals.
+3. **How do I convert cup (imperial) to fluid ounce (imperial)?**
+   - Multiply by 10. For example, 5 imp cup = 50 imp fl oz.
 
 By utilizing the Cup Imperial Converter, you can enhance your cooking and baking precision, ensuring that your culinary creations are always on point. This tool not only simplifies the conversion process but also helps you maintain consistency in your recipes, ultimately leading to better results in the kitchen.

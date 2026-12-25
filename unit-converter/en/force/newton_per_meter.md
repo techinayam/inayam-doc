@@ -14,7 +14,9 @@ The concept of measuring stiffness dates back to the early studies of mechanics.
 ### Example Calculation
 To illustrate the utility of the N/m unit, consider a spring that requires a force of 100 N to stretch it by 0.5 m. The spring constant (k) can be calculated using Hooke's Law:
 
-\[ k = \frac{F}{x} = \frac{100 \, \text{N}}{0.5 \, \text{m}} = 200 \, \text{N/m} \]
+$$
+k = \frac{F}{x} = \frac{100 \, \text{N}}{0.5 \, \text{m}} = 200 \, \text{N/m}
+$$
 
 This means the spring has a stiffness of 200 N/m.
 
@@ -52,6 +54,6 @@ To interact with the **Newton per Meter (N/m)** tool, follow these steps:
    - In engineering, N/m is used to design and analyze systems involving springs, shock absorbers, and other components that require precise measurements of stiffness and elasticity.
 
 5. **Can I calculate the spring constant using N/m?**
-   - Yes, you can calculate the spring constant using the formula \( k = \frac{F}{x} \), where \( F \) is the force applied in Newtons and \( x \) is the displacement in meters.
+   - Yes, you can calculate the spring constant using the formula $k = \frac{F}{x}$, where $F$ is the force applied in Newtons and $x$ is the displacement in meters.
 
 By utilizing the **Newton per Meter (N/m)** tool, users can enhance their understanding of material properties and improve their calculations, ultimately leading to better design and analysis in various scientific and engineering applications.

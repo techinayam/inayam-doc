@@ -12,9 +12,9 @@ The concept of inductance was first introduced by Michael Faraday in the 19th ce
 ### Example Calculation
 To illustrate the use of kH/s, consider an inductive circuit where the inductance changes from 2 kH to 5 kH over a period of 3 seconds. The rate of change can be calculated as follows:
 
-\[
+$$
 \text{Rate of Change} = \frac{\text{Change in Inductance}}{\text{Time}} = \frac{5 kH - 2 kH}{3 s} = \frac{3 kH}{3 s} = 1 kH/s
-\]
+$$
 
 This means the inductance is changing at a rate of 1 kilo henry per second.
 

@@ -12,8 +12,12 @@ The concept of torque has been around since ancient times, but the formalization
 ### Example Calculation
 To illustrate the use of kilonewton meter per second, consider a scenario where a force of 10 kN is applied at a distance of 2 meters from the pivot point. The torque can be calculated as follows:
 
-\[ \text{Torque (kN·m/s)} = \text{Force (kN)} \times \text{Distance (m)} \]
-\[ \text{Torque} = 10 \, \text{kN} \times 2 \, \text{m} = 20 \, \text{kN·m/s} \]
+$$
+\text{Torque (kN·m/s)} = \text{Force (kN)} \times \text{Distance (m)}
+$$
+$$
+\text{Torque} = 10 \, \text{kN} \times 2 \, \text{m} = 20 \, \text{kN·m/s}
+$$
 
 ### Use of the Units
 Kilonewton meter per second is commonly used in various fields, including mechanical engineering, automotive design, and construction. It helps engineers and designers assess the performance and safety of mechanical systems, ensuring they can withstand applied forces without failure.

@@ -12,9 +12,9 @@ The concept of measuring mass flow has evolved significantly over the years. Ini
 ### Example Calculation
 To illustrate how to use the kilogram per hour unit, consider a scenario where a factory produces 500 kg of product in 5 hours. To calculate the flow rate in kg/h, you would divide the total mass by the total time:
 
-\[ 
-\text{Flow Rate} = \frac{500 \text{ kg}}{5 \text{ hours}} = 100 \text{ kg/h} 
-\]
+$$
+\text{Flow Rate} = \frac{500 \text{ kg}}{5 \text{ hours}} = 100 \text{ kg/h}
+$$
 
 ### Use of the Units
 The kg/h unit is widely used in various applications, including:

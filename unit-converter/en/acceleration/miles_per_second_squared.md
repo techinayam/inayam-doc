@@ -12,9 +12,9 @@ The concept of acceleration has been studied since the time of Galileo in the 16
 ### Example Calculation
 To illustrate how to use the miles per second squared unit, consider a car that accelerates from rest to a speed of 60 miles per hour in 3 seconds. To convert this speed into miles per second, we divide 60 by 3600 (the number of seconds in an hour), resulting in 0.01667 mi/s. The acceleration can then be calculated as follows:
 
-\[
+$$
 \text{Acceleration} = \frac{\text{Change in Velocity}}{\text{Time}} = \frac{0.01667 \text{ mi/s}}{3 \text{ s}} \approx 0.00556 \text{ mi/s²}
-\]
+$$
 
 ### Use of the Units
 Miles per second squared is particularly useful in automotive engineering, aerospace applications, and physics experiments where rapid changes in speed are analyzed. This unit allows engineers and scientists to communicate acceleration values clearly and effectively, especially in regions where the imperial system is in use.

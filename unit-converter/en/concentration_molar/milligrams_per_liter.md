@@ -12,15 +12,15 @@ The concept of measuring concentrations in liquids dates back to the early days 
 ### Example Calculation
 To calculate the concentration of a substance in mg/L, you can use the formula:
 
-\[
+$$
 \text{Concentration (mg/L)} = \frac{\text{Mass of solute (mg)}}{\text{Volume of solution (L)}}
-\]
+$$
 
 For example, if you dissolve 50 mg of salt in 2 liters of water, the concentration would be:
 
-\[
+$$
 \text{Concentration} = \frac{50 \text{ mg}}{2 \text{ L}} = 25 \text{ mg/L}
-\]
+$$
 
 ### Use of the Units
 Milligrams per liter is widely used in various applications, including:
@@ -44,19 +44,13 @@ For more detailed calculations and conversions, visit our [Milligrams per Liter 
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is 100 miles to km?**
-   - 100 miles is approximately 160.934 kilometers.
+1. **How do I convert mg/L to mmol/L?**
+   - Divide by the molar mass in g/mol. For glucose (180.16 g/mol), 900.8 mg/L is 5 mmol/L.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000 (1 bar = 100,000 pascal).
+2. **How do I convert milligrams per liter to gram per liter?**
+   - Divide by 1,000. For example, 5 mg/L = 0.005 g/L.
 
-3. **What is the formula for calculating date differences?**
-   - The date difference can be calculated by subtracting the earlier date from the later date, resulting in the number of days between them.
-
-4. **How do I convert tonne to kg?**
-   - To convert tonnes to kilograms, multiply the value in tonnes by 1,000 (1 tonne = 1,000 kg).
-
-5. **What is the difference between milliampere and ampere?**
-   - 1 milliampere (mA) is equal to 0.001 amperes (A), meaning there are 1,000 milliamperes in one ampere.
+3. **How do I convert milligrams per liter to microgram per liter?**
+   - Multiply by 1,000. For example, 5 mg/L = 5,000 µg/L.
 
 By utilizing the milligrams per liter tool effectively, users can ensure accurate measurements and enhance their understanding of concentration levels in various applications. For further inquiries or assistance, please feel free to explore our resources or contact our support team.

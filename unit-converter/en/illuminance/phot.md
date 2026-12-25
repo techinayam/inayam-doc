@@ -11,10 +11,14 @@ The phot was introduced in the early 20th century as a means to quantify light l
 
 ### Example Calculation
 To convert illuminance from lux to phot, you can use the following formula:
-\[ \text{Illuminance in phot} = \text{Illuminance in lux} \times 0.0001 \]
+$$
+\text{Illuminance in phot} = \text{Illuminance in lux} \times 0.0001
+$$
 
 For example, if you have an illuminance level of 500 lux, the equivalent in phot would be:
-\[ 500 \text{ lux} \times 0.0001 = 0.05 \text{ ph} \]
+$$
+500 \text{ lux} \times 0.0001 = 0.05 \text{ ph}
+$$
 
 ### Use of the Units
 The phot is particularly useful in specialized fields such as:
@@ -51,4 +55,4 @@ To use our **Phot Converter Tool**, follow these simple steps:
 5. **Can I convert other units of illuminance using this tool?**
    - Yes, our tool allows for conversions between various units of illuminance, including lux and phot.
 
-By utilizing the **Phot Converter Tool**, users can easily convert illuminance measurements and gain a better understanding of light levels in their specific applications. This tool not only enhances user experience but also contributes to improved SEO rankings by addressing relevant keywords effectively.
+By utilizing the **Phot Converter Tool**, users can easily convert illuminance measurements and gain a better understanding of light levels in their specific applications.

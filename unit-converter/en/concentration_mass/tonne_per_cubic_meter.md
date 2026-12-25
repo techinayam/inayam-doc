@@ -18,11 +18,15 @@ The concept of density has been studied since ancient times, but the formalizati
 
 To calculate the density of a material in t/m³, you can use the formula:
 
-\[ \text{Density (t/m³)} = \frac{\text{Mass (tonnes)}}{\text{Volume (m³)}} \]
+$$
+\text{Density (t/m³)} = \frac{\text{Mass (tonnes)}}{\text{Volume (m³)}}
+$$
 
 For instance, if you have 5 tonnes of a substance occupying a volume of 2 m³, the density would be:
 
-\[ \text{Density} = \frac{5 \text{ tonnes}}{2 \text{ m³}} = 2.5 \text{ t/m³} \]
+$$
+\text{Density} = \frac{5 \text{ tonnes}}{2 \text{ m³}} = 2.5 \text{ t/m³}
+$$
 
 ### Use of the Units
 

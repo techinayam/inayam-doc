@@ -11,10 +11,14 @@ The concept of normality was introduced in the late 19th century as chemists sou
 
 ### Example Calculation
 To calculate normality, use the formula:
-\[ \text{Normality (N)} = \frac{\text{Number of equivalents of solute}}{\text{Volume of solution in liters}} \]
+$$
+\text{Normality (N)} = \frac{\text{Number of equivalents of solute}}{\text{Volume of solution in liters}}
+$$
 
 For instance, if you dissolve 1 mole of sulfuric acid (H₂SO₄) in 1 liter of water, since sulfuric acid can donate 2 protons (H⁺), the normality would be:
-\[ \text{Normality} = \frac{2 \text{ equivalents}}{1 \text{ L}} = 2 N \]
+$$
+\text{Normality} = \frac{2 \text{ equivalents}}{1 \text{ L}} = 2 N
+$$
 
 ### Use of the Units
 Normality is commonly used in titrations and other chemical reactions where the reactivity of the solute is important. It provides a more accurate representation of the concentration when dealing with reactive species compared to molarity.

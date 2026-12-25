@@ -12,9 +12,9 @@ The concept of measuring data rates has evolved significantly since the early da
 ### Example Calculation
 To illustrate the use of Mibps, consider a scenario where a file size is 10 mebibits. If the transfer rate is 5 Mibps, the time taken to transfer the file can be calculated as follows:
 
-\[
+$$
 \text{Time (seconds)} = \frac{\text{File Size (Mib)}}{\text{Transfer Rate (Mibps)}} = \frac{10 \text{ Mib}}{5 \text{ Mibps}} = 2 \text{ seconds}
-\]
+$$
 
 ### Use of the Units
 Mebibit per second is widely used in various applications, including:

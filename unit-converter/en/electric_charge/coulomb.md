@@ -11,14 +11,18 @@ The concept of electric charge dates back to the 18th century, with significant 
 
 ### Example Calculation
 To illustrate the use of the coulomb, consider a simple example: If a circuit carries a current of 2 amperes for 3 seconds, the total charge (Q) can be calculated using the formula:
-\[ Q = I \times t \]
+$$
+Q = I \times t
+$$
 Where:
-- \( Q \) = charge in coulombs (C)
-- \( I \) = current in amperes (A)
-- \( t \) = time in seconds (s)
+- $Q$ = charge in coulombs (C)
+- $I$ = current in amperes (A)
+- $t$ = time in seconds (s)
 
 Substituting the values:
-\[ Q = 2 \, A \times 3 \, s = 6 \, C \]
+$$
+Q = 2 \, A \times 3 \, s = 6 \, C
+$$
 
 ### Use of the Units
 Coulombs are widely used in various applications, including:
@@ -51,7 +55,7 @@ To effectively use the coulomb converter tool available at [Inayam's Electric Ch
    - One coulomb is equivalent to one ampere-second (1 C = 1 A × 1 s), linking the unit of charge to the unit of current.
 
 4. **Can I calculate charge using current and time?**
-   - Yes, you can calculate charge using the formula \( Q = I \times t \), where \( Q \) is charge in coulombs, \( I \) is current in amperes, and \( t \) is time in seconds.
+   - Yes, you can calculate charge using the formula $Q = I \times t$, where $Q$ is charge in coulombs, $I$ is current in amperes, and $t$ is time in seconds.
 
 5. **Why is the coulomb important in electrical engineering?**
    - The coulomb is essential for analyzing electrical circuits, understanding charge interactions, and designing electrical systems. It provides a standardized way to measure and communicate electric charge.

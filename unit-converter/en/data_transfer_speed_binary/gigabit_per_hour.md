@@ -12,11 +12,15 @@ The concept of measuring data transfer speeds has evolved significantly since th
 ### Example Calculation
 To illustrate how to calculate data transfer in gigabits per hour, consider a scenario where a network transfers 10 gigabits in 30 minutes. To find the speed in Gb/h, you would use the formula:
 
-\[ \text{Speed (Gb/h)} = \left( \frac{\text{Total Data (Gb)}}{\text{Time (h)}} \right) \]
+$$
+\text{Speed (Gb/h)} = \left( \frac{\text{Total Data (Gb)}}{\text{Time (h)}} \right)
+$$
 
 In this case:
 
-\[ \text{Speed (Gb/h)} = \left( \frac{10 \text{ Gb}}{0.5 \text{ h}} \right) = 20 \text{ Gb/h} \]
+$$
+\text{Speed (Gb/h)} = \left( \frac{10 \text{ Gb}}{0.5 \text{ h}} \right) = 20 \text{ Gb/h}
+$$
 
 ### Use of the Units
 Gigabit per hour is commonly used in various applications, including:

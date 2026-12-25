@@ -34,19 +34,13 @@ To use the Megawatt Converter Tool effectively:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is 100 miles to km?**
-   - 100 miles is approximately 160.93 kilometers.
+1. **What does one megawatt power?**
+   - A megawatt is 1,000 kilowatts. It is enough to run 500 electric heaters of 2 kW at the same time. Power plants and wind farms are usually rated in megawatts.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000.
+2. **How do I convert megawatt to kilowatt?**
+   - Multiply by 1,000. For example, 5 MW = 5,000 kW.
 
-3. **What is the length converter used for?**
-   - A length converter helps in converting measurements from one unit to another, such as meters to feet or kilometers to miles.
-
-4. **How can I calculate the date difference?**
-   - Use a date difference calculator to find the number of days between two dates by entering the start and end dates.
-
-5. **What is the conversion from tonne to kg?**
-   - One tonne is equal to 1,000 kilograms.
+3. **How do I convert megawatt to gigawatt?**
+   - Divide by 1,000. For example, 5 MW = 0.005 GW.
 
 By utilizing the Megawatt Converter Tool, you can easily navigate the complexities of power measurement, ensuring that you make informed decisions in energy production and consumption. For more information and to access the tool, visit [Inayam's Megawatt Converter](https://www.inayam.co/unit-converter/power).

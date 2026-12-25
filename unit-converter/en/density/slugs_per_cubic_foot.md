@@ -12,11 +12,15 @@ The concept of density has been utilized since ancient times, but the specific u
 ### Example Calculation
 To convert a density measurement from kilograms per cubic meter (kg/m³) to slugs per cubic foot (slug/ft³), you can use the following formula:
 
-\[ \text{Density (slug/ft³)} = \text{Density (kg/m³)} \times 0.06243 \]
+$$
+\text{Density (slug/ft³)} = \text{Density (kg/m³)} \times 0.06243
+$$
 
 For example, if you have a density of 500 kg/m³:
 
-\[ 500 \, \text{kg/m³} \times 0.06243 = 31.215 \, \text{slug/ft³} \]
+$$
+500 \, \text{kg/m³} \times 0.06243 = 31.215 \, \text{slug/ft³}
+$$
 
 ### Use of the Units
 Slugs per cubic foot is commonly used in engineering applications, particularly in aerodynamics and fluid mechanics, where understanding the behavior of materials and fluids under various conditions is essential.

@@ -12,9 +12,9 @@ The concept of viscosity dates back to the early studies of fluid mechanics in t
 ### Example Calculation
 To illustrate the use of square yard per second, consider a fluid with a kinematic viscosity of 2 yd²/s. If you need to convert this to square meters per second, the calculation would be:
 
-\[ 
-2 \, \text{yd²/s} \times 0.836127 \, \text{m²/s per yd²/s} = 1.672254 \, \text{m²/s} 
-\]
+$$
+2 \, \text{yd²/s} \times 0.836127 \, \text{m²/s per yd²/s} = 1.672254 \, \text{m²/s}
+$$
 
 ### Use of the Units
 Square yard per second is particularly useful in industries where fluids are processed or transported, such as in chemical engineering, hydraulics, and environmental science. Understanding the kinematic viscosity of fluids helps engineers design systems that efficiently handle fluid flow.

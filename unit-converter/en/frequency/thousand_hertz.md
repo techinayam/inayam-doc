@@ -12,7 +12,9 @@ The concept of frequency has evolved significantly since the early days of physi
 ### Example Calculation
 To convert a frequency from hertz to kilohertz, simply divide the number of hertz by 1,000. For example, if you have a frequency of 5,000 Hz, the conversion to kilohertz would be:
 
-\[ 5,000 \, \text{Hz} \div 1,000 = 5 \, \text{kHz} \]
+$$
+5{,}000 \, \text{Hz} \div 1{,}000 = 5 \, \text{kHz}
+$$
 
 ### Use of the Units
 Kilohertz is commonly used in various applications, including:

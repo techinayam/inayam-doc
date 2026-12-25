@@ -12,15 +12,19 @@ The concept of electrical conductance has evolved significantly since the early 
 ### Example Calculation
 To illustrate electrical conductance, consider a simple circuit where a resistor has a resistance of 10 ohms. The conductance (G) can be calculated using the formula:
 
-\[ G = \frac{1}{R} \]
+$$
+G = \frac{1}{R}
+$$
 
 Where:
-- \( G \) = conductance in siemens
-- \( R \) = resistance in ohms
+- $G$ = conductance in siemens
+- $R$ = resistance in ohms
 
 For our example:
 
-\[ G = \frac{1}{10} = 0.1 \, \text{S} \]
+$$
+G = \frac{1}{10} = 0.1 \, \text{S}
+$$
 
 ### Use of the Units
 Electrical conductance is crucial in various fields, including electronics, telecommunications, and electrical engineering. It helps in designing circuits, analyzing electrical components, and ensuring safety in electrical systems. Understanding conductance allows engineers to optimize the performance of devices and systems.
@@ -44,7 +48,7 @@ To use the Electrical Conductance tool effectively, follow these steps:
    - Electrical conductance measures how easily electricity flows through a material, quantified in siemens.
 
 2. **How do I convert resistance to conductance?**
-   - Use the formula \( G = \frac{1}{R} \), where \( G \) is conductance and \( R \) is resistance.
+   - Use the formula $G = \frac{1}{R}$, where $G$ is conductance and $R$ is resistance.
 
 3. **What are the common units of electrical conductance?**
    - The primary unit is the siemens (S), with other units including millisiemens (mS) and microsiemens (µS).

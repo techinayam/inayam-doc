@@ -12,9 +12,9 @@ The concept of measuring mass flow rates dates back to the early days of industr
 ### Example Calculation
 To illustrate the use of the tonne per second, consider a factory that produces 200 tonnes of product in 10 seconds. The mass flow rate can be calculated as follows:
 
-\[
+$$
 \text{Flow Rate} = \frac{\text{Total Mass}}{\text{Total Time}} = \frac{200 \text{ tonnes}}{10 \text{ seconds}} = 20 \text{ t/s}
-\]
+$$
 
 ### Use of the Units
 The tonne per second is commonly used in various applications, including:

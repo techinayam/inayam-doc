@@ -12,15 +12,19 @@ The concept of measuring angles in radians dates back to ancient civilizations, 
 ### Example Calculation
 To calculate angular acceleration in radians per minute squared, you can use the formula:
 
-\[ \text{Angular Acceleration} = \frac{\Delta \omega}{\Delta t} \]
+$$
+\text{Angular Acceleration} = \frac{\Delta \omega}{\Delta t}
+$$
 
 Where:
-- \( \Delta \omega \) = change in angular velocity (in rad/min)
-- \( \Delta t \) = change in time (in minutes)
+- $\Delta \omega$ = change in angular velocity (in rad/min)
+- $\Delta t$ = change in time (in minutes)
 
 For example, if an object’s angular velocity increases from 10 rad/min to 30 rad/min in 5 minutes, the angular acceleration would be:
 
-\[ \text{Angular Acceleration} = \frac{30 \, \text{rad/min} - 10 \, \text{rad/min}}{5 \, \text{min}} = \frac{20 \, \text{rad/min}}{5 \, \text{min}} = 4 \, \text{rad/min}^2 \]
+$$
+\text{Angular Acceleration} = \frac{30 \, \text{rad/min} - 10 \, \text{rad/min}}{5 \, \text{min}} = \frac{20 \, \text{rad/min}}{5 \, \text{min}} = 4 \, \text{rad/min}^2
+$$
 
 ### Use of the Units
 Radians per minute squared is primarily used in applications involving rotational motion, such as in the design of gears, motors, and other mechanical systems. It helps engineers and scientists to quantify how quickly an object accelerates in its rotation, which is crucial for ensuring safety and efficiency in various technologies.

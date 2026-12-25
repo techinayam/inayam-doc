@@ -12,9 +12,9 @@ The concept of capacitance dates back to the early 18th century when scientists 
 ### Example Calculation
 To illustrate the use of Ohm per Farad, consider a capacitor with a capacitance of 10 microfarads (10 µF) and a resistance of 5 Ohms (Ω). The calculation would be as follows:
 
-\[
-\text{Ohm per Farad} = \frac{\text{Resistance (Ω)}}{\text{Capacitance (F)}} = \frac{5 \, \Omega}{10 \times 10^{-6} \, F} = 500,000 \, \Omega/F
-\]
+$$
+\text{Ohm per Farad} = \frac{\text{Resistance (Ω)}}{\text{Capacitance (F)}} = \frac{5 \, \Omega}{10 \times 10^{-6} \, F} = 500{,}000 \, \Omega/F
+$$
 
 ### Use of the Units
 Ohm per Farad is particularly useful in the fields of electrical engineering and physics. It helps in analyzing the time constant of RC (resistor-capacitor) circuits, which is critical for understanding how quickly a circuit responds to changes in voltage.

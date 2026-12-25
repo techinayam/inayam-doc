@@ -9,7 +9,7 @@ Ounces are used universally for food package weight labeling, postal mail and pa
 
 ### Quick Ounce Mass Conversion Reference Table
 
-Search engines frequently feature mass conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Ounces (oz) | Grams (g) | Kilograms (kg) | Pounds (lbs) | Troy Ounces (oz t) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -50,9 +50,9 @@ If a postal mail package weighs **12 ounces**, convert the mass to grams and pou
 
 ### Related Mass Unit Converters
 Convert mass metrics across international standards:
-- [Gram (g) Converter](https://www.inayam.co/unit-converter/mass/gram) – Convert grams to ounces.
-- [Pound (lb) Converter](https://www.inayam.co/unit-converter/mass/pound) – Convert pounds to ounces.
-- [Kilogram (kg) Converter](https://www.inayam.co/unit-converter/mass/kilogram) – Convert kilograms to ounces.
+- [Gram (g) Converter](https://www.inayam.co/unit-converter/mass/gram-to-ounce) – Convert grams to ounces.
+- [Pound (lb) Converter](https://www.inayam.co/unit-converter/mass/pound-to-ounce) – Convert pounds to ounces.
+- [Kilogram (kg) Converter](https://www.inayam.co/unit-converter/mass/kilogram-to-ounce) – Convert kilograms to ounces.
 
 ---
 

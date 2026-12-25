@@ -18,11 +18,15 @@ The concept of viscosity dates back to the early 18th century when scientists be
 
 To illustrate how to use the liter per square centimeter per second, consider a fluid with a dynamic viscosity of 0.89 mPa·s (millipascal-seconds) and a density of 1.0 g/cm³. The kinematic viscosity can be calculated using the formula:
 
-\[ \text{Kinematic Viscosity} = \frac{\text{Dynamic Viscosity}}{\text{Density}} \]
+$$
+\text{Kinematic Viscosity} = \frac{\text{Dynamic Viscosity}}{\text{Density}}
+$$
 
 Substituting the values:
 
-\[ \text{Kinematic Viscosity} = \frac{0.89 \text{ mPa·s}}{1.0 \text{ g/cm³}} = 0.89 \text{ L/cm²·s} \]
+$$
+\text{Kinematic Viscosity} = \frac{0.89 \text{ mPa·s}}{1.0 \text{ g/cm³}} = 0.89 \text{ L/cm²·s}
+$$
 
 ### Use of the Units
 

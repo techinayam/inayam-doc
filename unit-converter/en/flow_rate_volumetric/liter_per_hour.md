@@ -18,9 +18,9 @@ The liter was first defined in France in the late 18th century as a measure of v
 
 To illustrate the use of the liter per hour, consider a water pump that delivers 300 liters of water in 2 hours. The flow rate in liters per hour can be calculated as follows:
 
-\[
+$$
 \text{Flow Rate (L/h)} = \frac{\text{Total Volume (L)}}{\text{Total Time (h)}} = \frac{300 \text{ L}}{2 \text{ h}} = 150 \text{ L/h}
-\]
+$$
 
 ### Use of the Units
 
@@ -47,19 +47,13 @@ To use the **Liter per Hour (L/h)** converter effectively, follow these steps:
 
 ### Frequently Asked Questions (FAQs)
 
-1. **What is the conversion of 100 miles to km?**
-   - 100 miles is approximately 160.93 kilometers.
+1. **Where are liters per hour used?**
+   - For slow flows such as drip irrigation, aquarium pumps, heating systems and engine fuel use.
 
-2. **How do I convert bar to pascal?**
-   - To convert bar to pascal, multiply the value in bar by 100,000 (1 bar = 100,000 pascal).
+2. **How do I convert liter per hour to cubic meter per hour?**
+   - Divide by 1,000. For example, 5 L/h = 0.005 m³/h.
 
-3. **What is the difference between a tonne and a kilogram?**
-   - One tonne is equal to 1,000 kilograms.
-
-4. **How can I calculate the date difference?**
-   - Use our date difference calculator to find the number of days between two dates easily.
-
-5. **What is the relationship between milliampere and ampere?**
-   - One milliampere is equal to 0.001 amperes (1 mA = 0.001 A).
+3. **How do I convert liter per hour to liter per second?**
+   - Divide by 3,600. For example, 5 L/h = 0.00138889 L/s.
 
 By utilizing the **Liter per Hour (L/h)** converter, users can efficiently measure and analyze flow rates, enhancing their understanding and application of fluid dynamics in various fields. This tool not only simplifies calculations but also promotes accuracy and efficiency in your projects.

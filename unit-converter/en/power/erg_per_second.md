@@ -1,7 +1,7 @@
 ## Erg Per Second (erg/s) Tool Description
 
 ### Definition
-The erg per second (erg/s) is a unit of power in the centimeter-gram-second (CGS) system, representing the rate at which energy is transferred or converted. One erg is equivalent to \(10^{-7}\) joules, making the erg/s a useful measurement in various scientific fields, particularly in physics and engineering.
+The erg per second (erg/s) is a unit of power in the centimeter-gram-second (CGS) system, representing the rate at which energy is transferred or converted. One erg is equivalent to $10^{-7}$ joules, making the erg/s a useful measurement in various scientific fields, particularly in physics and engineering.
 
 ### Standardization
 The erg/s is standardized within the CGS system, which is often used in scientific literature. While the International System of Units (SI) prefers watts (W) as the primary unit of power, understanding erg/s is essential for researchers and professionals working with CGS measurements.
@@ -11,13 +11,13 @@ The concept of energy and power has evolved significantly since the introduction
 
 ### Example Calculation
 To convert power from watts to erg/s, you can use the following formula:
-\[ 
-1 \text{ W} = 10^7 \text{ erg/s} 
-\]
+$$
+1 \text{ W} = 10^7 \text{ erg/s}
+$$
 For instance, if you have a power output of 5 watts, the equivalent in erg/s would be:
-\[ 
-5 \text{ W} \times 10^7 = 5 \times 10^7 \text{ erg/s} 
-\]
+$$
+5 \text{ W} \times 10^7 = 5 \times 10^7 \text{ erg/s}
+$$
 
 ### Use of the Units
 The erg/s is commonly used in scientific research, particularly in fields such as astrophysics, where energy outputs can be extremely small. Understanding this unit allows researchers to communicate findings effectively, especially when dealing with phenomena that involve minute energy changes.
@@ -42,7 +42,7 @@ To use the erg/s converter tool effectively, follow these steps:
    - Erg per second is a unit of power in the CGS system, representing the rate of energy transfer equivalent to one erg of energy per second.
 
 2. **How do I convert watts to erg/s?**
-   - To convert watts to erg/s, multiply the watt value by \(10^7\). For example, 1 watt equals \(10^7\) erg/s.
+   - To convert watts to erg/s, multiply the watt value by $10^7$. For example, 1 watt equals $10^7$ erg/s.
 
 3. **In what fields is erg/s commonly used?**
    - Erg/s is primarily used in scientific research, particularly in physics, engineering, and astrophysics, where small energy measurements are crucial.

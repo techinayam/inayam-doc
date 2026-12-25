@@ -9,7 +9,7 @@ Nanometers are used universally across semiconductor transistor gate lithography
 
 ### Quick Nanometer Conversion Reference Table
 
-Search engines frequently feature length conversion reference tables in search snippets:
+Use this table for quick conversions:
 
 | Nanometers (nm) | Micrometers (μm) | Angstroms (Å) | Meters (m) | Physical / Molecular Benchmark |
 | :--- | :--- | :--- | :--- | :--- |
@@ -53,9 +53,9 @@ Human eyes perceive electromagnetic radiation as visible light within the **380 
 
 ### Related Nano Length Unit Converters
 Convert microscopic length metrics across physical standards:
-- [Micrometer (μm) Converter](https://www.inayam.co/unit-converter/length/micrometer) – Convert micrometers to nanometers.
-- [Millimeter (mm) Converter](https://www.inayam.co/unit-converter/length/millimeter) – Convert millimeters to nanometers.
-- [Meter (m) Converter](https://www.inayam.co/unit-converter/length/meter) – Convert meters to nanometers.
+- [Micrometer (μm) Converter](https://www.inayam.co/unit-converter/length/micrometer-to-nanometer) – Convert micrometers to nanometers.
+- [Millimeter (mm) Converter](https://www.inayam.co/unit-converter/length/millimeter-to-nanometer) – Convert millimeters to nanometers.
+- [Meter (m) Converter](https://www.inayam.co/unit-converter/length/meter-to-nanometer) – Convert meters to nanometers.
 
 ---
 

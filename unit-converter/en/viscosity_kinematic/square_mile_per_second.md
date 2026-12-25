@@ -18,9 +18,9 @@ The concept of measuring area has evolved significantly over the centuries. The 
 
 To illustrate the use of square miles per second, consider a scenario where a drone covers an area of 5 square miles in 10 seconds. The calculation for speed in square miles per second would be:
 
-\[ 
-\text{Speed} = \frac{\text{Area}}{\text{Time}} = \frac{5 \text{ mi}²}{10 \text{ s}} = 0.5 \text{ mi}²/s 
-\]
+$$
+\text{Speed} = \frac{\text{Area}}{\text{Time}} = \frac{5 \text{ mi}²}{10 \text{ s}} = 0.5 \text{ mi}²/s
+$$
 
 ### Use of the Units
 

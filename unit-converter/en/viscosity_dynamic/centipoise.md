@@ -11,9 +11,9 @@ The concept of viscosity dates back to the early 19th century, with the term "vi
 
 ### Example Calculation
 To convert viscosity from poise to centipoise, simply multiply the value in poise by 100. For instance, if a fluid has a viscosity of 0.5 poise, its viscosity in centipoise would be:
-\[ 
-0.5 \, \text{poise} \times 100 = 50 \, \text{cP} 
-\]
+$$
+0.5 \, \text{poise} \times 100 = 50 \, \text{cP}
+$$
 
 ### Use of the Units
 Centipoise is commonly used in various fields, including:
