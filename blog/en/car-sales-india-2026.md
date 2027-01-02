@@ -1,17 +1,38 @@
 ## Car Sales in India 2026: Month by Month, Brand by Brand
 
 > **Update log**
+> 2 Jan 2027: Added December (cars sent to dealers) and a first count for the full year. FADA's figures for December are not out yet, so its tables below still end in November.
 > 27 Dec 2026: First published, with the figures from January to November 2026.
 
 > ☕ **Chai-break version:**
 > From January to November 2026, buyers in India registered about **49 lakh cars**, 16.3% more than in the same months of 2025.
 > Maruti Suzuki leads with 40.3%. Tata Motors passed Mahindra for second place.
 > Only October was weaker than a year ago, because Diwali moved to November.
-> This page is updated every month.
+> A first count for the full year gives **53.74 lakh cars**, 16.8% more than in 2025 and a record.
+> This page gets its final numbers when FADA publishes December.
 
 How is the car market really doing? One month can fool you: a festival moves, a tax changes, and suddenly the headline says "boom" or "crash". So this page puts the whole year side by side.
 
-All numbers count cars registered by buyers, not cars sent to dealers.
+The numbers count cars registered by buyers. Where a table shows cars sent to dealers, it says so.
+
+## The full year 2026: a first count
+
+FADA, the association of car dealers, has not published December yet. But the government's vehicle register can be read by everyone, and ETV Bharat did so on 1 January [Reported]:
+
+| Full year 2026, cars registered | 2026 | Change on 2025 | Share |
+|---|---:|---:|---:|
+| All brands | 53.74 lakh | +16.8% | 100% |
+| Maruti Suzuki | 21.62 lakh | +17.2% | 40.2% |
+| Tata Motors | 7.44 lakh | +26.5% | 13.8% |
+| Mahindra | 7.20 lakh | +18.0% | 13.4% |
+| Hyundai | 6.30 lakh | +8.6% | 11.7% |
+| Toyota | 3.44 lakh | +6.5% | 6.4% |
+
+It is the first year above 50 lakh cars. 2025 stood at 46.01 lakh in the same count.
+
+Electric cars nearly doubled, from 1.96 lakh to 3.70 lakh. That is 6.9% of all cars, after 4.3% in 2025.
+
+Please don't mix this table with the ones below. They come from FADA's monthly releases, which are counted at another time and end in November. The order of the first four brands is the same in both.
 
 ## How many cars were sold in India in 2026?
 
@@ -53,6 +74,20 @@ One gap stays: January to March are still without Telangana, in both years. The 
 
 These are the numbers as first published, January to April without Telangana in both years. January was the biggest month, with 5,13,475 cars. October is the only one below last year, and it had a hard act to follow: in October 2025, Diwali and lower GST came together and buyers registered 5,92,032 cars.
 
+### And December?
+
+For December only the car makers' own numbers are out. They count cars **sent to dealers**, so they have no place in the table above:
+
+| December 2026, sent to dealers | 2026 | 2025 | Change |
+|---|---:|---:|---:|
+| Maruti Suzuki | 1,29,575 | 1,78,646 | −27.5% |
+| Mahindra | 62,612 | 50,946 | +22.9% |
+| Tata Motors | 58,689 | 50,046 | +17.3% |
+| Hyundai | 46,084 | 42,416 | +8.6% |
+| Toyota | 34,967 | 34,157 | +2.4% |
+
+A fire at a supplier stopped part of Maruti's production. Its dealers sold from stock instead, until they had cars for only about one day left. The whole story is in [car sales in December 2026](/blog/car-sales-india-december-2026).
+
 ## Which brand sold the most cars in 2026?
 
 [table]: # (makers 2026)
@@ -81,7 +116,7 @@ These are the numbers as first published, January to April without Telangana in 
 
 [end]: # (table)
 
-This table adds up the monthly releases, so its total is the first line of the table at the top.
+This table runs from January to November. It adds up the monthly releases, so its total is the first line of the table at the top.
 
 **Tata Motors** grew by 25.8% and took second place from Mahindra, which grew too, by 13.5%. **Kia** grew by 19.6% and is now only about 13,000 cars behind Toyota. Of the ten largest, only Skoda Auto Volkswagen and Honda sold fewer cars than a year ago.
 
@@ -122,36 +157,38 @@ More choice is good for you as a buyer, but the EMI decides. A loan of ₹8 lakh
 
 | When | What |
 |---|---|
-| Early January 2027 | FADA's figures for December, and with them the full year 2026 |
+| Around 5 to 10 January 2027 | FADA's figures for December, and with them the final tables of this page |
 | Early February 2027 | January 2027, often a strong month because buyers want the new year on the papers |
 
 ## My take
 
-*This is my opinion, not a fact.* 2026 is a strong year on ordinary months, not on festivals. Ten of eleven months grew, most of them by more than 10%.
+*This is my opinion, not a fact.* 2026 is a strong year on ordinary months, not on festivals. Ten of the eleven months that FADA has published grew, most of them by more than 10%.
 
 **What would change my mind:** stock. If dealers still have cars for more than 40 days in January, some of this year's growth was bought with discounts, and 2027 will start slower.
 
 ## Questions people ask
 
-**How many cars were sold in India in 2026 so far?**
-About 49.06 lakh from January to November, counted by registrations. The full year will be known in early January 2027.
+**How many cars were sold in India in 2026?**
+About 53.74 lakh, 16.8% more than in 2025, in a first count of the government's vehicle register. FADA's own number for the year is expected in January 2027. From January to November it was about 49.06 lakh.
 
 **Which is the largest car company in India in 2026?**
-Maruti Suzuki, with 19,32,939 cars from January to November and a share of 40.3%.
+Maruti Suzuki, with about 21.62 lakh cars registered in the full year and a share of 40.2%.
 
 **Who is second, Tata or Mahindra?**
-Tata Motors, with 6,70,600 cars against 6,30,985 for Mahindra. In the same months of 2025, Mahindra was ahead.
+Tata Motors, with about 7.44 lakh cars against 7.20 lakh for Mahindra in the full year. In December alone, Mahindra sent more cars to dealers.
 
 ## Your turn
 
 Which brand would you buy today that you wouldn't have looked at three years ago?
 
-*Read on: [car sales in November 2026 in detail](/blog/car-sales-india-november-2026) and [how BYD overtook Tesla](/blog/byd-overtakes-tesla).*
+*Read on: [car sales in December 2026](/blog/car-sales-india-december-2026), [car sales in November 2026 in detail](/blog/car-sales-india-november-2026) and [how BYD overtook Tesla](/blog/byd-overtakes-tesla).*
 
 ## Sources
 
 FADA, vehicle retail data 2026: [February](https://fada.in/images/press-release/169a8f8bd834feFADA%20releases%20February%202026%20Vehicle%20Retail%20Data.pdf), [March](https://fada.in/images/press-release/169d329fc83770FADA%20releases%20FY%202026%20and%20March%202026%20Vehicle%20Retail%20Data.pdf), [April](https://fada.in/images/press-release/169f9644078df6FADA%20Releases%20April%202026%20Vehicle%20Retail%20Data.pdf), [May](https://fada.in/images/press-release/16a26372eac5e2FADA%20Releases%20May%202026%20Vehicle%20Retail%20Data.pdf), [July](https://fada.in/images/press-release/16a7445b80cd73FADA%20Releases%20July%202026%20Vehicle%20Retail%20Data.pdf), [August](https://fada.in/images/press-release/16a9e2ff1d6502FADA%20Releases%20August%202026%20Vehicle%20Retail%20Data.pdf), [September](https://fada.in/images/press-release/16ac46ad2e0388FADA%20Releases%20September%202026%20Vehicle%20Retail%20Data.pdf), [October](https://fada.in/images/press-release/16aed49cca8e14FADA_Press_Release_Oct_26.pdf), [November](https://fada.in/images/press-release/16b1629a8e2526FADA%20Releases%20November%202026%20Vehicle%20Retail%20Data.pdf). For 2025: [FADA, year 2025](https://fada.in/images/press-release/1695cc82c07602FADA%20releases%20CY%202025%20and%20December%202025%20Vehicle%20Retail%20Data.pdf).
 
 FADA's figures for the manufacturers in January and June, as reported by RushLane: [January](https://www.rushlane.com/car-retail-sales-jan-2026-maruti-hyundai-tata-mahindra-toyota-kia-skoda-12539795.html), [June](https://www.rushlane.com/car-retail-sales-june-2026-maruti-tata-mahindra-hyundai-toyota-12550565.html).
+
+Full year 2026, first count: [ETV Bharat, from the government's vehicle register](https://www.etvbharat.com/en/technology/indias-passenger-vehicle-sales-cross-50-lakh-for-first-time-in-2026-ev-demand-jumps-89-percent-enn27010102376). December 2026, sent to dealers: [Maruti Suzuki](https://www.bseindia.com/xml-data/corpfiling/AttachLive/108595ad-b357-4e35-ad82-3e33402b4e77.pdf), [Mahindra](https://www.mahindra.com/news-room/press-release/en/mahindra-auto-clocks-62612-suvs-and-110940-total-vehicle-sales-in-december-2026), [Autocar India](https://www.autocarindia.com/industry/december-2026-car-sales-mahindra-overtakes-tata-maruti-sales-fall-441736).
 
 *This is for information only, not investment advice.*
